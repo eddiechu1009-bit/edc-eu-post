@@ -1,5 +1,155 @@
 [
   {
+    "date": "2026-11-30",
+    "type": "daily",
+    "tags": [
+      "合規"
+    ],
+    "title": "【12/9 適用】德國新產品責任法：境外製造商沒有歐盟進口商時，履約服務商與賣家可被求償，須 1 個月內指認上游",
+    "summary": "歐盟新產品責任指令（2024/2853）在德國的轉換法 12/9 起適用，距今 9 天，商會與律所上週集中提醒：\n        ① 適用範圍（IHK 斯圖加特，11/27 前後）：新法 10/27 公布（BGBl. 2026 I Nr. 321），舊法同日失效。12/8 前投放市場的商品仍適用舊法；「投放」以每一件商品計算，不是以型號計算（labelbeacon 引歐盟 Blue Guide）。\n        ② 求償順序（IHK）：製造商在歐盟境外時，可向進口商與歐盟授權代表求償；兩者都沒有時，可找履約服務商（倉儲、包裝、貼標、出貨四項做兩項以上，單純快遞不算）；仍找不到時，賣家若在被要求後 1 個月內說不出上游，自己要負責。平台的呈現若讓買家以為是平台自己在賣，也適用同樣規則。\n        ③ 責任加重（e-commerce-magazin，11/25）：取消 €8,500 萬的賠償上限與 €500 自負額；軟體與 App 算產品；私人資料毀損也能求償；用自有品牌銷售就是製造商。\n        結論：無過失責任不變，但責任鏈一路延伸到倉儲與賣家，商品來源資料變成免責證據。",
+    "public_impact": "德國依歐盟新產品責任指令（2024/2853）修訂的產品責任法 12 月 9 日起適用，適用於當天起投放市場的每一件商品，之前投放的仍適用舊法。製造商在歐盟境外時，受害者可依序向進口商、歐盟授權代表、提供倉儲與出貨等服務的履約服務商求償；都找不到時，經銷商若在被要求後一個月內無法指認上游，須自行負責。新法取消 8,500 萬歐元賠償上限與 500 歐元自負額，軟體與 App 也算產品，用自有品牌銷售即視為製造商。對境外自有品牌賣家而言，歐盟境內沒有進口商或授權代表的情況，風險最高。",
+    "public_action": "① 逐一確認每個 SKU 的製造商、歐盟進口商或授權代表，以及自己在責任鏈中的角色；② 與保險經紀確認產品責任險是否涵蓋德國、軟體與資料毀損，以及保額是否足夠；③ 保留供應商名稱、地址、採購單與批次紀錄，確保一個月內可以調出；④ 已委任歐盟授權代表的賣家，確認合約中產品責任求償的分擔方式；⑤ 個案責任請洽律師。",
+    "sources": [
+      {
+        "name": "IHK Region Stuttgart：Das neue Produkthaftungsrecht ab 9. Dezember 2026",
+        "url": "https://www.ihk.de/stuttgart/fuer-unternehmen/recht-und-steuern/wirtschaftsrecht/vertragsrecht/produkthaftung-7251550"
+      },
+      {
+        "name": "e-commerce-magazin：Neues Produkthaftungsgesetz 2026（11/25）",
+        "url": "https://www.e-commerce-magazin.de/produkthaftungsgesetz-prodhaftg-2026-wer-nicht-aufpasst-haftet-wie-hersteller-a-2d1391b62bc27d844744db00356420e3/"
+      },
+      {
+        "name": "labelbeacon：Fristen für Online-Händler 2026（11/23 更新）",
+        "url": "https://www.labelbeacon.de/fristen-online-haendler/"
+      },
+      {
+        "name": "Hähnel Assekuranzmakler：Neues Produkthaftungsrecht ab Dezember 2026（11/24）",
+        "url": "https://www.haehnel-am.de/neues-produkthaftungsrecht-ab-dezember-2026-was-unternehmen-jetzt-pruefen-sollten/"
+      }
+    ],
+    "color": "#0369a1"
+  },
+  {
+    "date": "2026-11-30",
+    "type": "daily",
+    "tags": [
+      "平台"
+    ],
+    "title": "【11/26 執委會】Temu 對歐盟承諾整改：拿掉「快賣完」、分清真降價與參考價，14 天內退款，違約最高罰當地營收 4%",
+    "summary": "歐盟消費者保護合作網絡（CPC）11/26 接受 Temu 的承諾，這是 CPC 至今調查項目最多的一案：\n        ① 價格（執委會新聞稿）：區分「真的降價」和「只是跟參考價比較」；結帳前顯示所有稅費；結帳鈕改為「下單並付款」。\n        ② 促購話術（執委會）：首頁與商品頁不再出現「快賣完」；網站、App 與廣告取消「轉盤」等強迫遊戲。\n        ③ 評論與售後（RTÉ）：評論發布前先過假評論偵測，並提供檢舉工具；退款 14 天內處理，撤回表單提供所有歐盟與歐洲經濟區官方語言。\n        ④ 後續（Retail Gazette）：由比利時、德國、愛爾蘭主管機關主導，各國將監督執行；違約最高可罰該國年營收 4% 以上。這與 11/17 的 DSA 商品安全初步認定是兩個不同程序。\n        結論：低價平台靠倒數、假折扣衝轉換的手法，在歐盟被正式要求收手。",
+    "public_impact": "歐盟消費者保護合作網絡 11 月 26 日接受 Temu 的整改承諾，內容包括區分真實降價與參考價比較、結帳前顯示所有稅費、取消「快賣完」等促購訊息與強迫遊戲、假評論偵測、14 天內退款。違約最高可罰當地年營收 4% 以上。承諾依據的不公平商業行為指令、消費者權利指令與價格標示指令適用於所有在歐盟銷售的業者，不只平台本身。執委會 11 月 11 日也已提議強化跨國執法並提出數位公平法，未來對折扣與促購話術的執法可能更一致。",
+    "public_action": "① 在歐盟市場標示降價時，參考價應為降價前 30 天內的最低售價；② 刪除商品標題、描述與圖片中無法證明的「限量」「倒數」字樣；③ 不以贈品換取評論，也不要求買家只留好評；④ 檢查結帳前是否清楚顯示所有稅費與運費。",
+    "sources": [
+      {
+        "name": "European Commission：Temu commits to complying with EU consumer protection rules（IP/26/2594，11/26）",
+        "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2594/IP_26_2594_EN.pdf"
+      },
+      {
+        "name": "RTÉ：Temu commits to making returns and refunds easier in EU（11/26）",
+        "url": "https://www.rte.ie/news/business/2026/1126/1600757-temu-commits-to-changing-some-commercial-practices-in-eu/"
+      },
+      {
+        "name": "Retail Gazette：Temu agrees to drop pressure selling（11/27）",
+        "url": "https://www.retailgazette.co.uk/blog/2026/11/temu-agrees-to-drop-pressure-selling-and-make-discounts-clearer-after-eu-probe/"
+      }
+    ],
+    "color": "#dc2626"
+  },
+  {
+    "date": "2026-11-30",
+    "type": "daily",
+    "tags": [
+      "合規"
+    ],
+    "title": "【11/27 英國國會】下議院委員會要求 2027 黑五前明文禁假折扣：黑五折扣約五分之一為真，CMA 18 個月只罰 £1,200 萬",
+    "summary": "英國下議院商業貿易委員會（BIST）在 Black Friday 當天發布報告，要求政府在 2027 年黑五前修法：\n        ① 五點建議（國會新聞稿）：明文禁止假折扣、捏造的建議售價（RRP）；要求 CMA 12 個月內加強執法、提高罰則；評估把執法權下放給地方 Trading Standards；6 個月內訂出跨部會消費者保護計畫；不論付款方式都有基本保障。\n        ② 修法方式（The Independent）：把各種假價格，特別是「原價／現價」比價，加入 2024 年數位市場、競爭與消費者法（DMCCA）的禁止行為清單。\n        ③ 數據（國會、Retail Gazette）：Which? 追蹤 2025 年黑五 8 家零售商 756 件商品，只有 22% 當天是全年最低價；誤導性定價每年造成消費者約 £106 億損失；CMA 取得新權力 18 個月，調查 20 家、罰款 £1,200 萬。\n        進展：11/20 報過 CMA 滴漏定價、11/25 報過 ASA 監測，本次是國會首度要求修法，政府尚未回應。",
+    "public_impact": "英國下議院商業貿易委員會 11 月 27 日發布報告，要求政府在 2027 年 Black Friday 前明文禁止假折扣與捏造的建議售價，並把「原價／現價」比價等誤導性定價列入數位市場、競爭與消費者法的禁止行為清單；同時要求 CMA 在 12 個月內加強執法與罰則。報告引用 Which? 數據：2025 年黑五追蹤的 756 件商品中，只有 22% 當天是全年最低價。報告本身沒有法律效力，但英國對折扣標示的執法方向已很明確，用建議售價或刪除線價做促銷的賣家，需要能舉證原價確實存在。",
+    "public_action": "① 英國市場有做促銷的賣家，按月保存每個商品的售價與銷售期間，作為原價依據；② 建議售價若從未實際以該價格銷售，不要當作折扣基準；③ 今年旺季結束後，對照折扣幅度與前 30 天售價，先調整容易被質疑的商品；④ 追蹤英國政府對報告的回應與後續修法時程。",
+    "sources": [
+      {
+        "name": "UK Parliament：“Black Fraud-Day”: BIST Committee calls for new rules and enforcement（11/27）",
+        "url": "https://www.parliament.uk/external/committees/news/2026/november/bist_black_friday_report/"
+      },
+      {
+        "name": "The Independent：Black Friday: MPs call for ban on ‘unacceptable’ fake discounts（11/27）",
+        "url": "https://www.independent.co.uk/money/black-friday-deals-2026-2027-mps-b3092322.html"
+      },
+      {
+        "name": "Retail Gazette：MPs call for fake discounts ban by Black Friday 2027（11/27）",
+        "url": "https://www.retailgazette.co.uk/blog/2026/11/mps-call-for-fake-discounts-ban-by-black-friday-2027/"
+      }
+    ],
+    "color": "#ea580c"
+  },
+  {
+    "date": "2026-11-30",
+    "type": "daily",
+    "tags": [
+      "總經"
+    ],
+    "title": "【11/27–11/28】法國 Q3 GDP 下修到 −0.2%、今年連三季萎縮，S&P 展望轉負；11 月 CPI 降到 2.9%",
+    "summary": "法國同時出現衰退確認與信評警訊，但通膨降溫、家庭購買力小幅回升：\n        ① GDP（INSEE，11/27）：Q3 由初值 −0.1% 下修到 −0.2%；出口 −1.6%、投資 −0.9%，家庭消費 +0.3%；家庭購買力每消費單位 +0.2%，儲蓄率 17.4%。ING 指出，加上 Q1 −0.2%、Q2 微幅負成長，法國今年已連三季萎縮；INSEE 國民經濟核算主管說「可以說我們處於衰退」（Euronews）。\n        ② 消費與物價（INSEE）：10 月家庭商品消費持平（9 月 −0.9%），耐久品 +1.3%；11 月 CPI 初值 2.9%（10 月 3.4%），HICP 3.2%，工業製品價格年減。\n        ③ 信評（Euronews，11/28）：S&P 11/27 維持 A+，展望由穩定轉負；預估若不另外撙節，2027 年赤字 5.3%。國民議會已否決 2027 年預算案第一部分，正在參院審議。\n        ④ 預測（ING）：Q4 零成長，今年全年 +0.1%、明年 +0.4%；過去一年受薪就業減 9.4 萬人。\n        結論：法國內需撐不起成長，就業轉弱會壓住明年上半年消費。",
+    "public_impact": "法國統計局 11 月 27 日把第三季 GDP 下修到 −0.2%，加上前兩季，法國今年已連三季萎縮，統計局官員直言處於衰退；S&P 次日維持 A+ 評等，但把展望由穩定轉為負向，2027 年預算案仍卡在國會。消費面沒有崩：第三季家庭消費 +0.3%，10 月商品消費持平；11 月 CPI 初值降到 2.9%，工業製品價格年減。ING 預估法國今年成長 0.1%、明年 0.4%，就業轉弱可能壓抑明年上半年消費，法國市場的高單價耐久品需求恐較弱，漲價空間也有限。",
+    "public_action": "① 法國市場 2027 年第一季的備貨與廣告預算，以持平去年同期作為保守基準；② 商品組合往中低單價、消耗品與替換件傾斜；③ 追蹤 12 月 11 日法國 11 月 CPI 終值、2027 年預算表決與其他信評機構的動作；④ 有歐元收入的賣家可分批換匯，降低法國財政消息帶來的匯率波動。",
+    "sources": [
+      {
+        "name": "INSEE：In Q3 2026, GDP fell (-0.2% after 0.0%)（11/27）",
+        "url": "https://www.insee.fr/en/statistiques/9167414"
+      },
+      {
+        "name": "INSEE：In November 2026, consumer prices should increase by 2.9%（11/27）",
+        "url": "https://www.insee.fr/en/statistiques/9162928"
+      },
+      {
+        "name": "INSEE：Household consumption of goods was stable in October 2026（11/27）",
+        "url": "https://www.insee.fr/en/statistiques/9166718"
+      },
+      {
+        "name": "ING THINK：French economy sinks deeper into gloom（11/27）",
+        "url": "https://think.ing.com/articles/french-economy-sinks-deeper-into-gloom/"
+      },
+      {
+        "name": "Euronews：France's credit outlook cut to negative by S&P（11/28）",
+        "url": "https://www.euronews.com/2026/11/28/frances-credit-outlook-cut-to-negative-by-sp-economy-minister-calls-it-warning"
+      }
+    ],
+    "color": "#7c3aed"
+  },
+  {
+    "date": "2026-11-30",
+    "type": "daily",
+    "tags": [
+      "總經"
+    ],
+    "title": "【11/29】西班牙大選 PP 第一、靠 Vox 過半，右派約 185–187 席；11 月 CPI 降到 4.1%、消費者信心一年最佳",
+    "summary": "11/23 報過選前民調，結果與民調一致；同週的物價與信心數據顯示西班牙需求在 EU5 相對穩：\n        ① 選舉（El País，開票 92%）：PP 得票 32.5%、133 席（少 4 席）；Vox 由 33 席升到 52 席；PSOE 28.9%、116 席。過半門檻 176 席，Sánchez 已致電 Feijóo 祝賀。Euronews 開票 80% 時為 Vox 51 席、右派含 UPN 共 186 席；投票率 78.76%，1982 年以來最高。Vox 是否入閣未定。\n        ② 物價（INE，11/27）：11 月 CPI 初值 4.1%（10 月 4.9%），核心 2.6%，月減 0.6%，主因燃料降價。\n        ③ 信心（執委會調查，Euronews 整理）：西班牙消費者信心 −1.1，一年來最好、高於長期平均；歐元區 −16.9、德國 −14.3、法國 −20.2、義大利 −24.9，義大利大額購買意願由 −40.4 跌到 −46.5。\n        結論：政權輪替確定，但西班牙消費面是 EU5 最穩的一個。",
+    "public_impact": "西班牙 11 月 29 日大選，人民黨以約 133 席居第一，需要 Vox（約 51–52 席）支持才能過半，社會黨的 Sánchez 已承認敗選，投票率創 1982 年以來新高。新政府的政策方向要等組閣，目前沒有針對電商的具體主張。同週數據顯示西班牙消費面相對穩健：11 月 CPI 初值由 4.9% 降到 4.1%，消費者信心 −1.1，是一年來最好；相較之下，義大利消費者對家具、家電、3C 等大額購買的意願降到 −46.5，法國為 −20.2，EU5 之間的需求差異正在擴大。",
+    "public_action": "① 規劃明年進入或加碼歐洲市場時，可把西班牙排在較前面評估；② 已在西班牙銷售的賣家，提前準備 1 月冬季折扣季的庫存；③ 義大利市場高單價品類第一季保守備貨；④ 追蹤西班牙新政府組閣與首份預算，再評估是否影響營運。",
+    "sources": [
+      {
+        "name": "El País：Conservative PP wins Spanish election and will be able to govern with Vox（11/29）",
+        "url": "https://english.elpais.com/spain/2026-11-29/exit-poll-projects-right-wing-majority-in-spain-election.html"
+      },
+      {
+        "name": "Euronews：Spain's Popular Party wins election（11/29）",
+        "url": "https://www.euronews.com/2026/11/29/spains-popular-party-wins-election-secures-majority-with-far-right-vox"
+      },
+      {
+        "name": "INE：Flash estimate of the CPI, November 2026（11/27）",
+        "url": "https://www.ine.es/dyngs/Prensa/en/adIPC1126.htm"
+      },
+      {
+        "name": "European Commission DG ECFIN：Latest business and consumer surveys（11/27）",
+        "url": "https://economy-finance.ec.europa.eu/economic-forecast-and-surveys/business-and-consumer-surveys/latest-business-and-consumer-surveys_en"
+      },
+      {
+        "name": "Euronews：Black Friday: Where in Europe are shoppers the gloomiest?（11/27）",
+        "url": "https://www.euronews.com/2026/11/27/black-friday-where-in-europe-are-shoppers-the-gloomiest"
+      }
+    ],
+    "color": "#0891b2"
+  },
+  {
     "date": "2026-11-27",
     "type": "daily",
     "tags": [
@@ -2321,444 +2471,6 @@
       {
         "name": "EU Perspectives：EU parcel duty bites as Chinese shopping platforms lose sales（10/31）",
         "url": "https://euperspectives.eu/2026/10/eu-parcel-duty-chinese-platforms-sales-fall"
-      }
-    ],
-    "color": "#0891b2"
-  },
-  {
-    "date": "2026-10-30",
-    "type": "daily",
-    "tags": [
-      "平台"
-    ],
-    "title": "【10/29】Amazon Q3 第三方賣家服務 $465 億、+10%：國際部門 +8%（不含匯率），Q4 營收指引 $2,400–2,470 億",
-    "summary": "Amazon 10/29 美股盤後公布 Q3 財報，營收與 EPS 都略低於預期，盤後股價跌約 5–7%：\n        ① 整體（財報）：營收 $2,019 億、年增 12%（預期 $2,021 億）；營業利益 $281 億、利益率 13.9% 創新高；EPS $1.89 低於預期 $1.96。Prime Day 移到 Q2，拖累 Q3 成長約 4 個百分點。\n        ② 賣家相關：第三方賣家服務（含佣金與 FBA 費）$464.9 億、+9%（不含匯率 +10%）；賣家件數佔比 61%（去年 62%）；廣告 $196 億、不含匯率 +12%。\n        ③ 國際部門：營收 $431 億、+5%（不含匯率 +8%），營業利益 $16 億、利益率 3.7%。\n        ④ 成本與指引（財報電話會）：運費 +11%、件數 +12%；CFO 稱 Q4 燃油與幹線運輸通膨高於 Q3。Q4 營收指引 $2,400–2,470 億，廣告成長回到「high teens」。\n        結論：賣家服務成長回到 10% 是 Prime Day 時點效應；旺季物流成本上升，Amazon 自己點名了。",
-    "public_impact": "Amazon 10/29 公布第三季財報，營收 2,019 億美元、年增 12%，略低於市場預期；第三方賣家服務收入（含佣金與物流費）464.9 億美元，不含匯率年增 10%，賣家件數佔全站 61%；廣告收入 196 億美元。包含歐洲站的國際部門營收 431 億美元，不含匯率年增 8%。財務長表示第四季燃油與幹線運輸成本漲幅高於第三季，Amazon 也預期第四季廣告收入成長回到接近兩成。對賣家而言，旺季物流成本與廣告競價都偏向上升。",
-    "public_action": "① 第四季毛利試算把燃油附加費獨立列出，物流成本以 10 月實際費用為底，不預期下降；② 旺季廣告以 10 月實際點擊成本為基準預留上漲空間，主力商品設每日預算上限；③ 人力有限的賣家可先在少數主力商品試用平台的自動補貨與定價工具；④ 黑五與網購星期一後，對比廣告成本與 10 月的差異。",
-    "sources": [
-      {
-        "name": "Amazon：Q3 2026 Earnings Release（10/29，PDF）",
-        "url": "https://s2.q4cdn.com/299287126/files/doc_earnings/2026/q3/earnings-result/AMZN-Q3-2026-Earnings-Release.pdf"
-      },
-      {
-        "name": "wortfilter：Amazon Quartalszahlen Q3 2026: 46,5 Mrd. $ von Händlern kassiert（10/29）",
-        "url": "https://wortfilter.de/amazon-quartalszahlen-q3-2026/"
-      },
-      {
-        "name": "Investing.com：Amazon stock slides after hours as Q3 profit, revenue misses estimates（10/29）",
-        "url": "https://www.investing.com/news/earnings/amazon-shares-slide-almost-7-after-hours-on-quarterly-results-miss-4984953"
-      },
-      {
-        "name": "Investing.com：Earnings call transcript: Amazon Q3 2026（10/29）",
-        "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-amazon-q3-2026-misses-eps-as-shares-fall-after-hours-93CH-4985489"
-      },
-      {
-        "name": "Reuters（Investing.com 轉載）：Amazon burns cash, Intel flags weak PC demand（10/29）",
-        "url": "https://www.investing.com/news/stock-market-news/weak-quarter-for-intel-sends-shivers-through-cooling-chip-stocks-4985272"
-      }
-    ],
-    "color": "#0369a1"
-  },
-  {
-    "date": "2026-10-30",
-    "type": "daily",
-    "tags": [
-      "稅務"
-    ],
-    "title": "【10/28 英國預算案】2027 年 10 月起平台代收本地賣家 VAT，營業稅率「實質凍結」＝+3.5%：最低工資 +3.9%",
-    "summary": "10/27–10/28 日報預告的英國預算案已公布，跟電商最直接相關的是平台代收 VAT：\n        ① 平台代收 VAT（gov.uk）：2027 年 10 月起，線上平台須代收英國本地企業合格銷售的 VAT。ChannelX 引預算文件稱，適用於單一平台銷售逾 £9 萬的英國企業，排除個人、二手與 B2B 交易，稅收用來降低實體店營業稅。海外賣家自 2021 年起已由平台代收。\n        ② 營業稅率（BRC）：零售業稅率「實質凍結」，BRC 換算為名目 +3.5%，明年 4 月多 £2.5 億；另約 7 萬家小店免繳。\n        ③ 人事與能源：最低工資 2027/4/1 起 +3.9% 到 £13.21；雇主國保未降，BRC 估多 £20 億成本。燃油稅減 5p 延長到 2027/7/1，電費 VAT 減免同步延長，2,000 萬戶各發 £100。\n        ④ 個體戶：交易免稅額由 £1,000 提高到 £3,000。\n        結論：平台代收後，英國本地賣家漏報 VAT 的空間變小，海外賣家的價格劣勢縮小。",
-    "public_impact": "英國 10/28 公布 2026 年預算案，宣布 2027 年 10 月起線上平台須代收英國本地企業合格銷售的 VAT。ChannelX 引預算文件指出，適用於在單一平台銷售超過 9 萬英鎊的英國企業，排除個人、二手商品與企業間交易。海外賣家自 2021 年起已由平台代收，新制讓本地與海外賣家的課稅方式趨於一致，本地賣家少報 VAT 的價格空間縮小。英國零售商協會則指出，零售業營業稅率「實質凍結」等於名目上漲 3.5%，加上 2027 年 4 月最低工資上調 3.9%，英國本地零售成本持續上升。",
-    "public_action": "① 在英國站銷售的海外賣家，現行 VAT 代收做法不變；② 評估英國站時，可把 2027 年第四季起的課稅一致化列為中期因素，不必當作短期變化；③ 門檻計算方式與統一稅率制處理細節，留意英國稅務海關總署後續發布的技術文件；④ 關注 11/5 英格蘭銀行利率決議。",
-    "sources": [
-      {
-        "name": "GOV.UK：Budget 2026: breathing space for today, hope for the future（10/28）",
-        "url": "https://www.gov.uk/government/news/budget-2026-breathing-space-for-today-hope-for-the-future"
-      },
-      {
-        "name": "ChannelX：Big Tax changes for Self Employed Marketplace Sellers（10/28）",
-        "url": "https://channelx.world/2026/10/big-tax-changes-for-self-employed-marketplace-sellers/"
-      },
-      {
-        "name": "BRC：No breathing space for retail as Budget keeps costs climbing（10/28）",
-        "url": "https://www.brc.org.uk/news-and-events/news/corporate-affairs/2026/ungated/no-breathing-space-for-retail-as-budget-keeps-costs-climbing/"
-      },
-      {
-        "name": "ING THINK：UK Chancellor sticks to script but leaves more questions than answers（10/28）",
-        "url": "https://think.ing.com/articles/uk-chancellor-sticks-to-script-but-leaves-more-questions-than-answers/"
-      },
-      {
-        "name": "Euronews：UK budget: five key takeaways（10/28）",
-        "url": "https://www.euronews.com/2026/10/28/uk-budget-heres-five-key-takeaways-from-the-chancellors-speech"
-      }
-    ],
-    "color": "#dc2626"
-  },
-  {
-    "date": "2026-10-30",
-    "type": "daily",
-    "tags": [
-      "總經"
-    ],
-    "title": "【10/29 ECB】維持存款利率 2.5%，Lagarde 宣布 2027/2/7 提前卸任：ING 判斷 12 月升息「已在眼前」",
-    "summary": "10/28 日報預期的按兵不動成真，意外的是 Lagarde 同日宣布提前卸任：\n        ① 決議（ECB）：存款利率 2.50%、主要再融資 2.65%、邊際放款 2.90% 不變；能源價格續漲，推升通膨、壓低成長，融資條件收緊；逐次會議決定，不預設路徑，資產負債表持續縮減。\n        ② 卸任（ECB 新聞稿）：Lagarde 2027/2/7 卸任，比任期早約 9 個月，未說明原因，繼任由歐洲理事會提名。Euronews 稱 de Cos 與 Knot 呼聲最高，報導多把時點連到 2027 年 4 月法國大選。\n        ③ 12 月（ING Brzeski）：本次曾討論升息，因融資條件惡化作罷；除非成長前景急轉直下，12 月升息「已在眼前」。\n        ④ 法國（Euronews）：10 年期公債約 5%、對德利差約 155bp；ING 估 9 月以來殖利率上升，對法國的效果接近升息 2 碼。\n        結論：歐元區利率年底前偏升不偏降，2027 年初央行換帥再添變數。",
-    "public_impact": "歐洲央行 10/29 維持存款利率 2.5%，指出能源價格續漲推升通膨、壓低成長，融資條件已收緊，並表示逐次會議決定、不預設利率路徑。ING 解讀本次會議曾討論升息，12 月升息機會很高。總裁 Lagarde 同日宣布將於 2027 年 2 月 7 日卸任，比任期早約 9 個月，繼任人選由歐洲理事會提名。法國 10 年期公債殖利率約 5%，對消費與融資形成額外壓力。歐元區利率年底前偏向上升，歐元計價營收占比高的賣家，資金成本與匯率波動都要納入規劃。",
-    "public_action": "① 年底大量備貨的賣家，把 12 月升息列為基準情境，歐洲端短期融資不要等降息；② 法國站家居與大型家具第四季預估保守，高單價商品以優惠券降低入手門檻；③ 歐元營收占比高者，評估 2027 年第一季央行換帥期間的匯率避險；④ 關注 11/4 歐元區通膨初值與 12 月 ECB 會議。",
-    "sources": [
-      {
-        "name": "ECB：Monetary policy decisions（10/29）",
-        "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html"
-      },
-      {
-        "name": "ECB：President Lagarde to step down on 7 February 2027（10/29）",
-        "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261029~abbb6dc64b.en.html"
-      },
-      {
-        "name": "ING THINK：Lagarde's comments point to a December ECB rate hike（10/29）",
-        "url": "https://think.ing.com/articles/lagarde-comments-point-to-december-ecb-rate-hike/"
-      },
-      {
-        "name": "Euronews：ECB holds rates at 2.5% as Lagarde announces early exit（10/29）",
-        "url": "https://www.euronews.com/2026/10/29/ecb-holds-rates-at-25-as-lagarde-announces-early-exit-with-inflation-near-double-the-targe"
-      }
-    ],
-    "color": "#ea580c"
-  },
-  {
-    "date": "2026-10-30",
-    "type": "daily",
-    "tags": [
-      "物流"
-    ],
-    "title": "【10/28–10/29】歐洲天然氣 TTF 破 €100、2022 年 12 月來首見：歐盟 Q2 每月油料進口 €276 億，年增 56%",
-    "summary": "10/23 日報報過 TTF 破 €90，本期進展是突破 €100 且執委會示警：\n        ① 天然氣（Euronews、ING）：TTF 近月 10/28 盤中 €100.37/MWh、單日漲逾 4%，伊朗戰爭前約 €32；ING 稱收盤 +4.85%。卡達 LNG 延長不可抗力到年底、挪威多處非計畫停機，西北歐下週轉冷。\n        ② 庫存：10/21 儲氣率 75%，往年 11/1 目標 90%；ACER 估戰爭讓歐洲天然氣進口帳單多 €180–330 億。能源執委 Jørgensen：歐洲「再次面臨能源危機」。\n        ③ 油料（Euronews 10/29）：歐盟 Q2 每月油料進口 €276 億，比 2025 年月均多 €99 億（+55.8%），進口量只增 1.2%；柴油均價 10/19 每公升 €2.14，比年初高 38%。執委會預期柴油市場緊到 2027 年。\n        結論：冬季能源成本由油擴到氣，電力、包材與倉儲等上游成本會再墊高。",
-    "public_impact": "歐洲天然氣基準 TTF 近月合約 10/28 盤中升至每 MWh 100.37 歐元，為 2022 年 12 月以來首次突破 100 歐元，伊朗戰爭前約 32 歐元。卡達液化天然氣供應中斷延長、挪威設施停機，加上西北歐轉冷，歐盟儲氣率 10/21 約 75%，低於往年 11 月初 90% 的目標；歐盟能源執委表示歐洲再次面臨能源危機。歐盟第二季每月油料進口支出 276 億歐元，比 2025 年月均多 99 億歐元，柴油零售均價比年初高 38%。電力、包材與倉儲等上游成本可能再上升，家庭暖氣支出也會壓縮其他消費。",
-    "public_action": "① 保暖類商品可在 11 月中前補足歐洲各站庫存，避開旺季入倉高峰；② 在歐洲採購包材或委外加工的賣家，年底前向供應商確認明年第一季報價；③ 自發貨運費年底前維持現價；④ 關注 11/1 歐盟儲氣率、美國期中選舉後中東情勢與 11/4 歐元區通膨初值。",
-    "sources": [
-      {
-        "name": "Euronews：European gas price crosses €100 for first time since 2022 crisis（10/28）",
-        "url": "https://www.euronews.com/2026/10/28/european-gas-price-crosses-100-for-first-time-since-2022-as-eu-warns-of-new-crisis"
-      },
-      {
-        "name": "Euronews：Europe's oil bill: EU pays €10bn more per month than in 2025（10/29）",
-        "url": "https://www.euronews.com/2026/10/29/europes-oil-bill-eu-pays-10bn-more-per-month-than-in-2025"
-      },
-      {
-        "name": "ING THINK：The Commodities Feed: European gas tops €100 as supply fears grow（10/29）",
-        "url": "https://think.ing.com/articles/the-commodities-feed-european-gas-breaks-above-eur100-mwh-as-supply-fears-grow291026/"
-      }
-    ],
-    "color": "#7c3aed"
-  },
-  {
-    "date": "2026-10-30",
-    "type": "daily",
-    "tags": [
-      "總經"
-    ],
-    "title": "【10/27–10/29 德國】GfK 11 月消費氣候 -30.8、購買意願再降：企業破產今年 +8% 達 2013 年來最高",
-    "summary": "10/23 日報報過歐元區消費信心 5 月來最低，本期德國數據顯示壓力擴散到家計與企業兩端：\n        ① 消費氣候（GfK／NIM，Reuters）：11 月預測值 -30.8（前 -30.6、預期 -30.9）；購買意願 -11.9（前 -10.8）、所得預期 -15.7；景氣預期回升到 2.1，儲蓄意願由 21.5 降到 17.2。NIM 的 Bürkl：燃油折扣「顯然沒帶來期待中的紓解」。\n        ② 破產（Allianz Trade 10/27）：德國企業破產 2026 年估 +8% 到 25,900 件，2013 年來最高、比疫情前高約 30%；2027 年持平，運輸物流、營建、餐旅與汽車機械最受衝擊。\n        ③ 歐元區（ING）：10 月經濟景氣指標 ESI 96.9（前 97.5），消費者更擔心個人財務，企業售價預期上升。\n        結論：德國人看好大環境、不看好自己的荷包，大額消費 Q4 仍受壓。",
-    "public_impact": "德國 GfK 與 NIM 10/28 公布 11 月消費氣候預測值 -30.8，比上月再降 0.2 點；購買意願降到 -11.9，所得預期 -15.7，景氣預期則回升到 2.1。NIM 指出消費者看好大環境，但對自己的荷包仍然懷疑，燃油折扣沒有帶來期待中的紓解。信用保險公司 Allianz Trade 預估德國企業破產 2026 年增加 8% 至約 25,900 件，為 2013 年以來最高，2027 年不見緩解，運輸物流、營建與餐旅業最受衝擊。歐元區 10 月經濟景氣指標也降到 96.9。德國站第四季大額消費仍受壓。",
-    "public_action": "① 德國站旺季主推中低單價、非分期型商品，高單價商品以優惠券降低入手門檻；② 使用德國本地物流、海外倉或退貨服務商的賣家，檢查預付費用與押金，盡量改為月結並準備備援；③ 第四季預估以購買意願為主要參考，不因景氣預期回升而上調；④ 關注 11/24 德國 Ifo 與 11/26 GfK 消費氣候。",
-    "sources": [
-      {
-        "name": "Reuters（Investing.com 轉載）：German consumer sentiment slips on inflation fears（10/28）",
-        "url": "https://www.investing.com/news/economic-indicators/german-consumer-sentiment-slips-on-inflation-fears-survey-shows-4977593"
-      },
-      {
-        "name": "wortfilter：Konsumklima November 2026: Kauflaune sinkt auf -30,8 Punkte（10/28）",
-        "url": "https://wortfilter.de/konsumklima-november-2026/"
-      },
-      {
-        "name": "Allianz Trade：Deutsche Insolvenzen steigen 2026 um 8 Prozent（10/27）",
-        "url": "https://www.allianz-trade.de/presse/pressemitteilungen/deutsche-insolvenzen-steigen-2026-um-8-prozent.html"
-      },
-      {
-        "name": "OnlinehändlerNews：Firmenpleiten auf 13-Jahres-Hoch – 2027 wird nicht besser（10/28）",
-        "url": "https://ohn.haendlerbund.de/themen/unternehmen-maerkte/firmenpleiten-13-jahres-hoch-2027-nicht-besser"
-      },
-      {
-        "name": "ING THINK：Eurozone sentiment weakens in October as price expectations tick up（10/29）",
-        "url": "https://think.ing.com/snaps/eurozone-sentiment-weakened-in-october-as-price-expectations-tick-up/"
-      }
-    ],
-    "color": "#0891b2"
-  },
-  {
-    "date": "2026-10-29",
-    "type": "daily",
-    "tags": [
-      "平台"
-    ],
-    "title": "【10/28】eBay Q3 GMV $232 億、+15%：美國 +27%、海外僅 +4%，國際營收佔比一年內 48% → 43%",
-    "summary": "eBay 10/28 美股盤後公布 Q3，營收與全年指引優於預期，10/29 午盤股價漲 3.9%：\n        ① 整體（eBay）：GMV $231.7 億、+15%（不含匯率 +16%，扣除 Depop、Tise 併購 +13%）；營收 $32.1 億、+14%，預期 $31.1 億；non-GAAP EPS $1.51，預期 $1.41。\n        ② 區域：美國 GMV $125.5 億、+27%；國際 $106.2 億、+4%，Q1 +10%、Q2 +6% 後再放緩；國際佔營收比重由 48% 降到 43%。\n        ③ 買家與成本：活躍買家 1.47 億、+10%，扣除併購只 +1%；行銷費用 $7.47 億、+23%（wortfilter 整理）。\n        ④ 歐洲新功能：eBay International Shipping 英、德上線，賣家寄到國內 hub 即可賣到 190 多個市場；德國汽配免費退貨；AI 上架工具擴到英德法義。\n        結論：成長來自美國，國際段停滯；eBay 不揭露德國或歐洲 GMV。",
-    "public_impact": "eBay 10/28 公布第三季財報，商品交易總額 231.7 億美元、年增 15%，營收 32.1 億美元優於市場預期。成長集中在美國，美國交易額年增 27%，國際交易額只增 4%，且連兩季放緩；活躍買家扣除併購後只增 1%，國際營收佔比一年內由 48% 降到 43%。eBay 同季在英國與德國推出國際物流服務，賣家把貨寄到國內轉運中心即可銷往 190 多個市場、由 eBay 處理關務。對歐洲多通路賣家而言，eBay 的國際買家成長有限，但英德本地賣家的跨境門檻正在降低。",
-    "public_action": "① 評估 eBay 作為歐洲第二通路時，把國際買家成長僅約 1% 列入考量，避免高估增量；② 英德賣家可評估 eBay 國際物流服務作為低成本試水外銷市場的方式；③ 旺季站外廣告以 10 月實際點擊成本為基準預留上漲空間；④ 關注 eBay 下季財報的國際交易額成長率。",
-    "sources": [
-      {
-        "name": "eBay Inc.：eBay Inc. Reports Third Quarter 2026 Results（10/28）",
-        "url": "https://www.ebayinc.com/stories/news/ebay-inc-reports-third-quarter-2026-results/"
-      },
-      {
-        "name": "wortfilter：eBay Quartalszahlen Q3 2026: USA +27 %, Ausland nur +4 %（10/29）",
-        "url": "https://wortfilter.de/ebay-quartalszahlen-q3-2026/"
-      },
-      {
-        "name": "OnlinehändlerNews：Ebay steigert Umsatz und erkauft sich neue Kunden（10/29）",
-        "url": "https://ohn.haendlerbund.de/themen/marktplaetze/ebay-steigert-umsatz-neue-kunden"
-      },
-      {
-        "name": "Investing.com：Why is eBay stock rallying today?（10/29）",
-        "url": "https://www.investing.com/news/stock-market-news/why-is-ebay-stock-rallying-today-93CH-4984883"
-      }
-    ],
-    "color": "#0369a1"
-  },
-  {
-    "date": "2026-10-29",
-    "type": "daily",
-    "tags": [
-      "貿易"
-    ],
-    "title": "【10/28–10/29】歐盟對中逆差 €3,600 億：11/23 週赴京談人民幣匯率，12 月提供應鏈分散工具",
-    "summary": "10/19 日報報過執委會擬對汽車以外的中國產業提防衛措施，本期進展是施壓擴到匯率與供應鏈：\n        ① 匯率（SCMP 10/28）：執委會經濟總司長 Verwey 11/23 那週赴京「總體經濟對話」，ECB、歐元集團與執委會三方高層擬年底前後接續訪京，敦促人民幣升值。IMF 估人民幣最多低估 21%；人行總裁潘功勝稱失衡「無法靠匯率解決」。\n        ② 供應鏈（SCMP、Euronews 10/29）：執委會 12 月將提 DiversifyEU 等三項工具，可能用關稅或公共採購誘因要求關鍵產業分散供應商，消息人士稱 12/9 提出；ACEA、BDI 反對強制。\n        ③ 議會（Euronews）：12 名議員 10/26–10/29 訪京，稱逆差已達創紀錄 €3,600 億。\n        ④ 德國（Reuters）：GTAI 估 2026 年對亞太逆差近 €1,460 億，對中機械出口前 7 月 -18%、汽車 -30%。\n        結論：歐盟對中工具從個案調查擴到匯率與採購結構。",
-    "public_impact": "歐盟對中國的貿易施壓從個別產業調查擴到匯率與供應鏈。據 SCMP 報導，執委會經濟總司長將在 11/23 那週赴北京進行總體經濟對話，歐洲央行、歐元集團與執委會高層也擬在年底前後接續訪京，敦促人民幣升值；中國人行總裁則表示失衡無法靠匯率解決。執委會預計 12 月提出包含 DiversifyEU 在內的三項工具，可能要求關鍵產業分散供應商，歐洲車廠與德國工業聯合會反對強制要求。訪京歐洲議員指出歐盟對中逆差已達 3,600 億歐元。若人民幣升值，在中國採購的賣家進貨成本會上升；目前工具對象是稀土、電池與半導體等關鍵產業，一般消費品短期不在範圍。",
-    "public_action": "① 中國採購比重高的賣家，試算人民幣對歐元升值 5% 與 10% 時的進貨成本與售價；② 主打台灣製造的品牌，強調原產地前先確認原產地證明文件齊全；③ 關注 11/23 那週的歐中總體經濟對話、12 月執委會的供應鏈工具提案與 12/17–12/18 歐盟峰會。",
-    "sources": [
-      {
-        "name": "SCMP：EU plans high-level China currency talks as fears of new trade shock mount（10/28）",
-        "url": "https://www.scmp.com/news/china/diplomacy/article/3372373/eu-plans-high-level-china-currency-talks-fears-new-trade-shock-mount"
-      },
-      {
-        "name": "SCMP：Brussels wants industry to ditch Chinese suppliers. Businesses are pushing back（10/29）",
-        "url": "https://www.scmp.com/news/china/diplomacy/article/3372511/brussels-wants-industry-ditch-chinese-suppliers-businesses-are-pushing-back"
-      },
-      {
-        "name": "Euronews：MEPs tell China: Your exports are hurting our industry（10/29）",
-        "url": "https://www.euronews.com/2026/10/29/eu-lawmakers-press-beijing-to-rein-in-exports-during-beijing-visit"
-      },
-      {
-        "name": "Euronews：EU's push to reduce reliance on China could come at a price（10/29）",
-        "url": "https://www.euronews.com/2026/10/29/eus-push-to-reduce-reliance-on-china-could-come-at-a-price"
-      },
-      {
-        "name": "Reuters（Investing.com 轉載）：Germany set for record trade deficit with Asia-Pacific in 2026（10/28）",
-        "url": "https://www.investing.com/news/economic-indicators/germany-set-for-record-trade-deficit-with-asiapacific-in-2026-report-says-4979705"
-      }
-    ],
-    "color": "#dc2626"
-  },
-  {
-    "date": "2026-10-29",
-    "type": "daily",
-    "tags": [
-      "合規"
-    ],
-    "title": "【10/28】Temu 在物流夥伴倉庫設實驗室、出貨前抽檢：Bureau Veritas 稽核，今年合規投入 $2 億",
-    "summary": "10/27 日報報過執委會接受 Temu 的 DSA 整改計畫，本期是 Temu 在產品安全端的新動作：\n        ① 倉內實驗室（ChannelX、RetailDetail）：Temu 在物流夥伴倉庫設檢測實驗室，已開始運作，出貨前抽檢選定商品：家電電氣安全、紡織品性能、玩具安全，RetailDetail 另提飾品的禁限用物質。\n        ② 第三方稽核：Bureau Veritas 評估設備、人員、程序與品管，確認實驗室能依選定的歐洲標準檢測；這不是產品認證，也不取代賣家的合規責任。兩篇都沒說明倉庫所在國與檢測件數。\n        ③ 投入規模（Temu 說法）：2026 年全球合規與品保投入約 $2 億，是 2025 年兩倍；合作檢測機構逾 60 家。\n        結論：低價平台的把關從上架前審文件，延伸到出貨前抽檢實物。",
-    "public_impact": "Temu 宣布在物流夥伴倉庫設立檢測實驗室並已開始運作，出貨前抽檢選定商品，包括家電電氣安全、紡織品性能、玩具安全與飾品禁限用物質。認證機構 Bureau Veritas 稽核後確認實驗室可依選定的歐洲標準檢測，但這不是產品認證，也不取代賣家自身的合規責任。Temu 表示 2026 年全球合規與品保投入約 2 億美元，是去年兩倍。這是 Temu 今年 5 月遭歐盟依數位服務法罰款 2 億歐元後的補強措施。平台把關從上架前審文件延伸到出貨前抽檢，電器、玩具、紡織與飾品賣家被要求提供檢測文件的機會只會增加。",
-    "public_action": "① 電器、玩具、紡織與飾品賣家，旺季前備齊符合性聲明、測試報告與歐盟責任人資訊，確保可隨時提交；② 在多個平台銷售的賣家，以同一套檢測文件因應各平台抽檢，避免重複送測；③ 關注 Temu 整改計畫 2027 年 2 月底到期後的外部稽核結果。",
-    "sources": [
-      {
-        "name": "ChannelX：Temu Strengthens Proactive Product Checks with Bureau Veritas（10/28）",
-        "url": "https://channelx.world/2026/10/temu-strengthens-proactive-product-checks-with-bureau-veritas/"
-      },
-      {
-        "name": "RetailDetail：Temu conducts additional product inspections in warehouses following European fine（10/28，部分付費牆）",
-        "url": "https://www.retaildetail.eu/news/general/temu-conducts-additional-product-inspections-in-warehouses-following-a-fine-in-the-millions/"
-      }
-    ],
-    "color": "#ea580c"
-  },
-  {
-    "date": "2026-10-29",
-    "type": "daily",
-    "tags": [
-      "平台"
-    ],
-    "title": "【10/27–10/29】歐洲垂直平台擴張：zooplus 西班牙開放第三方賣家，Breuninger 線上市場 13 → 24 國",
-    "summary": "寵物與精品時尚兩個垂直平台同週擴張：\n        ① zooplus（ChannelX 10/28）：繼德國（2026/7）、法國後，第三個 marketplace 在西班牙上線，新增 1 萬件商品；德國 marketplace 上線後商品增 3 倍到逾 3 萬件、賣家逾 100 家；冷凍食品是德法最暢銷類別，2027 年擬擴到更多國家。文章未提佣金與入駐條件。\n        ② Breuninger（官方 10/27、Ecommerce News 10/29）：德國百貨 Breuninger 線上商店新增芬蘭、波羅的海三國、愛爾蘭、葡萄牙、希臘等 11 國，由 13 國增至 24 國；新市場為英文介面，以 DHL Paket International 從 Sachsenheim 倉出貨。Marketplace 已在德、奧、荷、波 4 國。\n        結論：歐洲零售商用 marketplace 補品類，用英文介面加單倉出貨低成本試小國市場。",
-    "public_impact": "歐洲寵物電商 zooplus 繼德國與法國後，在西班牙推出第三個第三方賣家市集，新增約 1 萬件商品；德國市集 7 月上線後商品已增至逾 3 萬件、賣家逾 100 家，2027 年計畫擴到更多國家。德國百貨 Breuninger 則把線上商店由 13 國擴至 24 國，新增芬蘭、波羅的海三國、愛爾蘭、葡萄牙、希臘等，以英文介面和德國單一倉配送；其市集已在德、奧、荷、波營運。垂直平台正用市集模式擴品類，寵物與時尚賣家在綜合平台之外多了專業通路，但每多一個平台也多一套包裝回收登記、產品安全與退貨流程。",
-    "public_action": "① 寵物用品賣家可評估 zooplus 市集，先確認入駐條件、佣金與包裝回收登記要求；② 西班牙線上寵物品項變多，標準品的價格競爭可能加劇，旺季前檢查主力商品定價；③ 資源有限的賣家，先評估多開平台帶來的合規與客服成本，再決定是否分散通路。",
-    "sources": [
-      {
-        "name": "ChannelX：zooplus Spanish marketplace launched（10/28）",
-        "url": "https://channelx.world/2026/10/zooplus-spainish-marketplace-launched/"
-      },
-      {
-        "name": "Ecommerce News：Breuninger expands into 11 new markets（10/29）",
-        "url": "https://ecommercenews.eu/breuninger-expands-into-11-new-markets/"
-      },
-      {
-        "name": "Breuninger：Breuninger richtet Breuningerländer strategisch auf die Zukunft aus（10/27）",
-        "url": "https://www.e-breuninger.de/de/medienportal/breuninger-richtet-breuningerlaender-strategisch-auf-die-zukunft-aus/"
-      }
-    ],
-    "color": "#7c3aed"
-  },
-  {
-    "date": "2026-10-29",
-    "type": "daily",
-    "tags": [
-      "總經"
-    ],
-    "title": "【10/28–10/29】歐元區 Q2 家庭實質所得每人僅 +0.1%、儲蓄率降到 14.2%：西班牙 9 月零售 -1.4%",
-    "summary": "家庭收入幾乎沒成長，消費靠降低儲蓄撐：\n        ① 歐元區（Eurostat 10/28）：Q2 每人實質所得 +0.1%（Q1 +0.1%），實質消費 +0.3%；儲蓄率 14.2%、季減 0.2 個百分點。EU 所得 +0.1%、消費 +0.4%、儲蓄率 13.9%。\n        ② 各國儲蓄率（同上）：義大利 -1.2 個百分點、法國與西班牙各 -0.6、荷蘭 -0.5，德國 +0.1。\n        ③ 西班牙（INE 10/29）：9 月零售量（季調）年減 1.4%、月減 0.4%；食品月增 1.1%，非食品月減 0.9%。\n        ④ 購買力差距（Euronews 10/28）：以 2025 年中位所得的 150% 估單身「寬裕生活」月淨所得，荷蘭 €4,308、德國 €3,611、法國 €3,307、義大利 €2,758、西班牙 €2,546。\n        結論：所得停滯、南歐儲蓄緩衝變薄，Q4 非食品消費更看價格。",
-    "public_impact": "歐盟統計局 10/28 公布，歐元區第二季每人實質可支配所得只增 0.1%，實質消費增 0.3%，家庭儲蓄率降到 14.2%；義大利儲蓄率季減 1.2 個百分點、法國與西班牙各減 0.6，德國則微升。西班牙統計局 10/29 公布 9 月零售量年減 1.4%、月減 0.4%，其中食品月增 1.1%、非食品月減 0.9%。Euronews 以中位所得估算，單身者在德國約需每月淨所得 3,611 歐元才算寬裕，西班牙約 2,546 歐元。所得停滯而南歐靠動用儲蓄維持消費，第四季非必需品需求更看價格。",
-    "public_action": "① 在多個歐洲站銷售的賣家，檢查同一商品在義大利、西班牙與德國站的價格差，南歐站轉換偏低時評估分站定價或優惠券；② 西班牙站旺季非食品類主推中低單價商品，高單價商品不追加備貨；③ 關注 10/30 法國第三季 GDP、11/4 歐元區通膨初值與 11/6 歐元區零售數據。",
-    "sources": [
-      {
-        "name": "Eurostat：Household real income per capita slightly increases in both the euro area and the EU（10/28）",
-        "url": "https://ec.europa.eu/eurostat/product?code=2-28102026-ap"
-      },
-      {
-        "name": "INE：Retail Trade Indices, September 2026（10/29）",
-        "url": "https://www.ine.es/dyngs/Prensa/en/ICM0926.htm"
-      },
-      {
-        "name": "Euronews：Living comfortably in Europe: How much net income do you need?（10/28）",
-        "url": "https://www.euronews.com/2026/10/28/cost-of-living-crisis-how-much-net-income-do-you-need-to-live-comfortably-in-europe"
-      }
-    ],
-    "color": "#0891b2"
-  },
-  {
-    "date": "2026-10-28",
-    "type": "daily",
-    "tags": [
-      "平台"
-    ],
-    "title": "【10/27 起】Amazon FBA 在德法義西英開放「免退貨退款」：每件上限 €1–75，不給庫存賠償、仍計入退貨率",
-    "summary": "Amazon 10/27 在德國賣家論壇公告，美國既有的同類機制首度在歐洲上線：\n        ① 運作（Seller Central 論壇）：賣家在「設定 > 亞馬遜物流 > 退貨評估與所有權設定」自行啟用；每筆退貨個別評估，符合條件即自動退款、顧客留下商品。適用 DE、FR、IT、ES、UK。\n        ② 三種模式（wortfilter）：依每件售價上限（€1–€75，預設 €10）、全部 ASIN 加 CSV 排除清單（最多 1 萬筆）、或只限指定 ASIN；只適用啟用後的退貨，變更立即生效。\n        ③ 代價：這類退貨不給庫存賠償、仍計入退貨率；不收高退貨率費，佣金扣管理費後退回。危險品、召回品與大件重貨排除。\n        ④ 反應（OnlinehändlerNews）：論壇賣家諷刺是「自願把商品送給買家」；退款追討服務商預期作業更複雜。\n        結論：退回多半不能再賣的低單價品可能划算；退回多半全新的高單價品，每筆都是整件貨值損失。",
-    "public_impact": "Amazon 10/27 在德國賣家論壇公告，亞馬遜物流（FBA）「免退貨退款」在德、法、義、西與英國站上線。賣家自行啟用後，每筆退貨個別評估，符合條件即自動退款、顧客留下商品；可依每件售價上限（1 至 75 歐元，預設 10 歐元）、全部商品加排除清單，或只限指定商品三種方式設定。這類退貨不給庫存賠償、仍計入退貨率，但不收高退貨率費。退回後多半無法再售的低單價商品可能省下處理與銷毀成本；退回多半全新的高單價商品，每筆都是整件貨值損失，也要留意優惠社群帶來的跟風退款。",
-    "public_action": "① 這是選擇性功能，不啟用就不受影響；② 只對「商品成本低於退貨處理、倉儲與銷毀成本」的商品試用，從指定商品與低上限開始；③ 高單價、退回多可再售的商品放進排除清單，注意新上傳清單會取代舊清單；④ 每週比對退款筆數與啟用前退貨率，數字上升的商品立即移出。",
-    "sources": [
-      {
-        "name": "Amazon Seller Central 賣家論壇：Sparen Sie bei Rücksendungen mit Lösungen ohne Warenrücksendungen bei Versand durch Amazon（10/27）",
-        "url": "https://sellercentral.amazon.de/seller-forums/discussions/t/f9b88fa8-8bb7-452b-8be4-ccbf9c7f21bf"
-      },
-      {
-        "name": "wortfilter：Amazon FBA Erstattung ohne Rücksendung（10/27）",
-        "url": "https://wortfilter.de/amazon-fba-erstattung-ohne-ruecksendung/"
-      },
-      {
-        "name": "OnlinehändlerNews：FBA: Kunde behält die Ware, Händler trägt die Kosten（10/27）",
-        "url": "https://ohn.haendlerbund.de/amazon/marktplatz/fba-kunde-behaelt-ware-haendler-traegt-kosten"
-      },
-      {
-        "name": "My Amazon Guy：Amazon pushes returnless returns（2025/8/18，美國背景）",
-        "url": "https://myamazonguy.com/news/amazon-pushes-returnless-returns/"
-      }
-    ],
-    "color": "#0369a1"
-  },
-  {
-    "date": "2026-10-28",
-    "type": "daily",
-    "tags": [
-      "物流"
-    ],
-    "title": "【10/27–10/28】胡塞稱飛彈擊中沙國最大煉油廠 Ras Tanura，Brent 回升到 $115：柴油價差反跌 7%",
-    "summary": "10/23 日報報過胡塞連襲沙國能源設施，本期進展是煉油廠遇襲，以及原油與柴油走勢分歧：\n        ① 攻擊（Reuters 10/27）：胡塞發言人稱彈道飛彈擊中日煉 55 萬桶的 Ras Tanura 煉油廠並起火；沙國未立即證實，Bloomberg 引消息人士稱碼頭附近火勢已控制。沙國幾乎所有原油出口經 Ras Tanura 與延布港。\n        ② 油價（Reuters 10/28）：10/27 因中東斡旋消息跌近 $2；10/28 亞洲早盤 Brent 回升 $1.48 至 $115.36，WTI $101.12。\n        ③ 柴油（Investing.com 10/27）：新加坡柴油對 Brent 價差單日跌 $5.60 至 $73.90（約 -7%），因俄國煉廠 10 月下半月加工量比月初增 25%；ING 稱 ICE 柴油價差約 $70，10 月初以來最低。\n        ④ 法國：11/1 起從戰略儲備釋出 1,000 萬桶柴油壓低泵價。\n        結論：原油的地緣風險溢價回來了，但柴油價差在收斂，卡車運費壓力沒有再擴大。",
-    "public_impact": "葉門胡塞組織 10/27 稱以飛彈擊中沙烏地阿拉伯日煉 55 萬桶的 Ras Tanura 煉油廠，沙國未立即證實。Brent 10/27 因中東斡旋消息下跌近 2 美元，10/28 亞洲早盤回升至約 115 美元。柴油走勢相反：俄國煉廠加工量回升，新加坡柴油價差單日下跌約 7%，ICE 柴油價差降到 10 月初以來最低；法國 11/1 起釋出 1,000 萬桶戰略柴油儲備。海運與空運燃油附加費年底前應維持高檔，歐洲境內卡車配送成本漲勢則暫時放緩。",
-    "public_action": "① 12 月補貨的頭程預算以油價維持高檔為前提，向貨代確認燃油附加費調整週期；② 自發貨運費年底前維持現價，不因柴油短期回落而調降；③ 關注沙國對煉油廠受損的說明、11/1 OPEC+ 會議與法國柴油釋儲。",
-    "sources": [
-      {
-        "name": "Reuters（Investing.com 轉載）：Yemen's Houthis say they hit Saudi Ras Tanura oil refinery with missile（10/27）",
-        "url": "https://www.investing.com/news/commodities-news/yemens-houthis-say-they-hit-saudi-ras-tanura-oil-refinery-with-missile-4976138"
-      },
-      {
-        "name": "Reuters（Investing.com 轉載）：Oil prices rise after attack on Saudi Arabian refinery reignites supply concerns（10/28）",
-        "url": "https://www.investing.com/news/commodities-news/oil-prices-rise-after-attack-on-saudi-arabian-refinery-reignites-supply-concerns-4977369"
-      },
-      {
-        "name": "Investing.com：Diesel refining margins drop 7% as Russian output rises（10/27）",
-        "url": "https://www.investing.com/news/commodities-news/diesel-refining-margins-drop-7-as-russian-output-rises-93CH-4976638"
-      },
-      {
-        "name": "ING THINK：The Commodities Feed: Oil in wait-and-see mode ahead of US midterms（10/28）",
-        "url": "https://think.ing.com/articles/the-commodities-feed-oil-market-in-wait-and-see-mode281026/"
-      }
-    ],
-    "color": "#dc2626"
-  },
-  {
-    "date": "2026-10-28",
-    "type": "daily",
-    "tags": [
-      "總經"
-    ],
-    "title": "【10/27–10/28 英國】BRC 10 月店頭物價 +2.1%、2024 年 2 月來最高：非食品 +1.7% 翻倍，83% 民眾擔心漲價",
-    "summary": "10/27 日報已把焦點放在 10/28 預算案，本期新增預算案前最後的物價與民調數據：\n        ① 店頭物價（BRC-NIQ，10/1–10/7 採樣）：整體年增 2.1%（9 月 1.4%），2024 年 2 月來最高；食品 2.9%（前 2.5%），常溫食品 3.2%（前 2.2%）；非食品 1.7%（前 0.8%）近三年高，家具、地板與 DIY 漲最多。\n        ② 原因：BRC 執行長 Dickinson 稱零售商吸收兩年的成本「開始潰堤」，點名運輸、能源、人事與包裝稅；NIQ 預期非食品零售商會更依賴促銷。\n        ③ 民調（BRC 委託 Opinium，逾 2,000 人）：83% 擔心食品漲價、82% 擔心通膨。\n        ④ 預算案訴求：BRC 要求取消 2027 年 4 月營業稅率 +3.5%、雇主國保門檻由 £5,000 提高到 £6,000。ING 預期預算案偏「無聊」，緊縮多於擴張。\n        結論：英國零售價格轉為加速，消費者已經在擔心，UK 站 Q4 比價會更激烈。",
-    "public_impact": "英國零售商協會（BRC）10/27 公布 10 月店頭物價年增 2.1%，9 月為 1.4%，創 2024 年 2 月來最高；食品 2.9%，非食品由 0.8% 升到 1.7%，近三年高，家具、地板與 DIY 漲幅最大。BRC 稱零售商過去兩年吸收的運輸、能源、人事與包裝成本開始反映到售價；NIQ 預期非食品零售商會更依賴促銷。BRC 委託 Opinium 的民調顯示 83% 受訪者擔心食品漲價。英國站第四季消費者比價會更激烈，本地零售商的促銷力度可能加大。",
-    "public_action": "① 英國站家居、DIY 類若成本已上升，可小幅調價，參考非食品物價漲幅，避免一次大幅調整；② 旺季促銷價要有競爭力，以近期最低價再往下設計；③ 關注 10/28 預算案、11/5 英格蘭銀行利率決議與 11/20 英國 10 月零售數據。",
-    "sources": [
-      {
-        "name": "BRC：Budget must stop rising costs feeding inflation（10/27）",
-        "url": "https://www.brc.org.uk/news-and-events/news/corporate-affairs/2026/ungated/budget-must-stop-rising-costs-feeding-inflation/"
-      },
-      {
-        "name": "BRC：More than eight in ten Brits fear rising prices（10/28）",
-        "url": "https://www.brc.org.uk/news-and-events/news/corporate-affairs/2026/ungated/more-than-eight-in-ten-brits-fear-rising-prices/"
-      },
-      {
-        "name": "Reuters（Investing.com 轉載）：Britain's retail prices rise at fastest pace in two-and-a-half years（10/27）",
-        "url": "https://www.investing.com/news/economic-indicators/britains-retail-prices-rise-at-fastest-pace-in-twoandahalf-years-93CH-4974222"
-      },
-      {
-        "name": "ING THINK：Rates Spark: Kevin Warsh and John Healey walk into a bar（10/27）",
-        "url": "https://think.ing.com/articles/rates-spark-kevin-warsh-and-john-healey-walk-into-a-bar/"
-      }
-    ],
-    "color": "#ea580c"
-  },
-  {
-    "date": "2026-10-28",
-    "type": "daily",
-    "tags": [
-      "總經"
-    ],
-    "title": "【10/27 ECB】Q3 銀行貸款調查：企業授信淨收緊 9%、中小企業 11%，房貸需求 -27%：10/29 料維持 2.5%",
-    "summary": "10/27 日報報過企業端的 SAFE 調查，本期是銀行端季度調查（BLS），方向一致且更明確：\n        ① 企業授信（ECB，159 家銀行）：Q3 授信標準淨收緊 9%（Q2 7%、銀行原預期 5%），中小企業 11%、大企業 8%；Q4 預期再收緊 7%，企業貸款被拒比例淨增 5%。\n        ② 企業需求：淨 -6%（原預期 +4%），只有中小企業下滑（-8%），大企業持平；ECB 稱主因利率上升。\n        ③ 家庭：消費信貸標準收緊 14%、Q4 預期 16%；房貸需求 -27%，2023 年 Q3 來最弱，Q4 預期 -36%（法國 -88%）；消費信貸需求 Q4 預期 -14%。\n        ④ 利率（ING）：ECB 9 月升息 1 碼到 2.5%，預期 10/29 按兵不動；市場為 12 月定價約 20bp 升息。\n        結論：歐洲中小企業和家庭借錢同時變難，Q4 大額與耐久財消費最先受影響。",
-    "public_impact": "歐洲央行 10/27 公布第三季銀行貸款調查，銀行對企業的授信標準淨收緊 9%，高於預期，中小企業為 11%；企業貸款需求意外下滑，中小企業降幅較大。家庭端消費信貸標準收緊 14%，房貸需求淨減 27%，為 2023 年第三季來最弱；銀行預期第四季消費信貸需求再降 14%，法國房貸需求預期大降 88%。市場預期 ECB 10/29 維持利率 2.5%、12 月可能升息。家具、大家電等常靠分期購買的高單價品類，第四季需求偏弱，法國家居類降溫最明顯。",
-    "public_action": "① 法國站家居、裝修與大型家具的第四季預估保守，不追加備貨；② 高單價商品旺季以優惠券降低入手門檻，主推商品往中低單價傾斜；③ 關注 10/29 ECB 決議、10/30 法國第三季 GDP 與 11/4 歐元區通膨初值。",
-    "sources": [
-      {
-        "name": "ECB：The euro area bank lending survey – Third quarter of 2026（10/27）",
-        "url": "https://www.ecb.europa.eu/stats/ecb_surveys/bank_lending_survey/html/ecb.blssurvey2026q3~c6a731e213.en.html"
-      },
-      {
-        "name": "ING THINK：Eurozone bank lending environment showing first hints of tightening（10/27）",
-        "url": "https://think.ing.com/snaps/eurozone-bank-lending-environment-showing-first-hints-of-tightening/"
-      },
-      {
-        "name": "ING THINK：October ECB cheat sheet: French malaise shouldn't prompt a dovish turn（10/27）",
-        "url": "https://think.ing.com/articles/october-ecb-cheat-sheet-french-malaise-shouldnt-prompt-a-dovish-turn/"
-      }
-    ],
-    "color": "#7c3aed"
-  },
-  {
-    "date": "2026-10-28",
-    "type": "daily",
-    "tags": [
-      "合規"
-    ],
-    "title": "【10/27】歐盟「EU Inc」新公司形態卡關：€1 資本、48 小時線上設立，但議會委員會兩度表決不成",
-    "summary": "執委會 3/18 提案、目標年底完成立法，本期進展是理事會 10/23 定立場，但議會端卡住：\n        ① 內容（Euronews）：可選用的歐盟統一公司形態（「第 28 制度」），經中央介面在一國設立、原則上 48 小時完成，最低資本 €1；設立到清算全程數位、不需公證。勞動與社保依工作地，稅依實際管理地。\n        ② 理事會：10/23 通過立場，簡化架構並加強防護；新創團體則批評初版妥協稿拿掉「單一歐盟登記處」。\n        ③ 議會：法務委員會 10/19 未能表決報告員草案，已兩度湊不到多數；報告員 Repasi 稱勞工權益是最大爭議，工會擔心「制度套利」。\n        ④ 法律基礎（LTO、OnlinehändlerNews）：德國聯邦公證人公會委託前憲法法官 Di Fabio 出具意見，認為以 TFEU 第 114 條立法不合法、預期被撤銷，應改用需全體一致的第 352 條。\n        結論：年底完成立法仍是目標，但內容可能打折，短期不是設立歐盟公司的選項。",
-    "public_impact": "執委會 3 月提出的「EU Inc」是可選用的歐盟統一公司形態，原則上 48 小時線上設立、最低資本 1 歐元、全程數位不需公證，勞動與社保仍依工作地、稅依實際管理地。理事會 10/23 通過立場，但歐洲議會法務委員會已兩度無法表決報告草案，勞工權益是主要爭議；德國聯邦公證人公會委託的法律意見也認為現行立法基礎可能被法院撤銷。年底完成立法仍是目標，但內容可能縮水。對考慮在歐盟設立公司的跨境賣家，短期內還不是可用選項，VAT、EPR 與產品安全義務也不會因公司形態改變。",
-    "public_action": "① 有設立歐盟公司需求者，照現行各國公司形態規劃，不必等待 EU Inc；② 公司形態與稅務居民身分，向當地律師或會計師確認；③ 關注歐洲議會法務委員會表決與年底三方協商結果。",
-    "sources": [
-      {
-        "name": "Euronews：EU Inc: Why the Commission's startup plan might be falling apart（10/27）",
-        "url": "https://www.euronews.com/2026/10/27/eu-inc-why-the-commissions-perfect-startup-plan-might-be-falling-apart"
-      },
-      {
-        "name": "OnlinehändlerNews：Europa plant neue Rechtsform für Start-ups und wachsende Unternehmen（10/26）",
-        "url": "https://ohn.haendlerbund.de/recht/politik-gesetze/europa-neue-rechtsform-start-ups-wachsende-unternehmen"
-      },
-      {
-        "name": "LTO：EU Inc.: Gutachten Di Fabio zur Rechtsgrundlage（10/22）",
-        "url": "https://www.lto.de/recht/nachrichten/n/eu-inc-kommission-gesellschaftsform-rechtsgrundlage-gutachten-di-fabio"
       }
     ],
     "color": "#0891b2"

@@ -1,5 +1,155 @@
 [
   {
+    "date": "2026-11-30",
+    "type": "daily",
+    "tags": [
+      "合規"
+    ],
+    "title": "【12/9 適用】德國新產品責任法：境外製造商沒有歐盟進口商時，履約服務商與賣家可被求償，須 1 個月內指認上游",
+    "summary": "歐盟新產品責任指令（2024/2853）在德國的轉換法 12/9 起適用，距今 9 天，商會與律所上週集中提醒：\n        ① 適用範圍（IHK 斯圖加特，11/27 前後）：新法 10/27 公布（BGBl. 2026 I Nr. 321），舊法同日失效。12/8 前投放市場的商品仍適用舊法；「投放」以每一件商品計算，不是以型號計算（labelbeacon 引歐盟 Blue Guide）。\n        ② 求償順序（IHK）：製造商在歐盟境外時，可向進口商與歐盟授權代表求償；兩者都沒有時，可找履約服務商（倉儲、包裝、貼標、出貨四項做兩項以上，單純快遞不算）；仍找不到時，賣家若在被要求後 1 個月內說不出上游，自己要負責。平台的呈現若讓買家以為是平台自己在賣，也適用同樣規則。\n        ③ 責任加重（e-commerce-magazin，11/25）：取消 €8,500 萬的賠償上限與 €500 自負額；軟體與 App 算產品；私人資料毀損也能求償；用自有品牌銷售就是製造商。\n        結論：無過失責任不變，但責任鏈一路延伸到倉儲與賣家，商品來源資料變成免責證據。",
+    "public_impact": "德國依歐盟新產品責任指令（2024/2853）修訂的產品責任法 12 月 9 日起適用，適用於當天起投放市場的每一件商品，之前投放的仍適用舊法。製造商在歐盟境外時，受害者可依序向進口商、歐盟授權代表、提供倉儲與出貨等服務的履約服務商求償；都找不到時，經銷商若在被要求後一個月內無法指認上游，須自行負責。新法取消 8,500 萬歐元賠償上限與 500 歐元自負額，軟體與 App 也算產品，用自有品牌銷售即視為製造商。對境外自有品牌賣家而言，歐盟境內沒有進口商或授權代表的情況，風險最高。",
+    "public_action": "① 逐一確認每個 SKU 的製造商、歐盟進口商或授權代表，以及自己在責任鏈中的角色；② 與保險經紀確認產品責任險是否涵蓋德國、軟體與資料毀損，以及保額是否足夠；③ 保留供應商名稱、地址、採購單與批次紀錄，確保一個月內可以調出；④ 已委任歐盟授權代表的賣家，確認合約中產品責任求償的分擔方式；⑤ 個案責任請洽律師。",
+    "sources": [
+      {
+        "name": "IHK Region Stuttgart：Das neue Produkthaftungsrecht ab 9. Dezember 2026",
+        "url": "https://www.ihk.de/stuttgart/fuer-unternehmen/recht-und-steuern/wirtschaftsrecht/vertragsrecht/produkthaftung-7251550"
+      },
+      {
+        "name": "e-commerce-magazin：Neues Produkthaftungsgesetz 2026（11/25）",
+        "url": "https://www.e-commerce-magazin.de/produkthaftungsgesetz-prodhaftg-2026-wer-nicht-aufpasst-haftet-wie-hersteller-a-2d1391b62bc27d844744db00356420e3/"
+      },
+      {
+        "name": "labelbeacon：Fristen für Online-Händler 2026（11/23 更新）",
+        "url": "https://www.labelbeacon.de/fristen-online-haendler/"
+      },
+      {
+        "name": "Hähnel Assekuranzmakler：Neues Produkthaftungsrecht ab Dezember 2026（11/24）",
+        "url": "https://www.haehnel-am.de/neues-produkthaftungsrecht-ab-dezember-2026-was-unternehmen-jetzt-pruefen-sollten/"
+      }
+    ],
+    "color": "#0369a1"
+  },
+  {
+    "date": "2026-11-30",
+    "type": "daily",
+    "tags": [
+      "平台"
+    ],
+    "title": "【11/26 執委會】Temu 對歐盟承諾整改：拿掉「快賣完」、分清真降價與參考價，14 天內退款，違約最高罰當地營收 4%",
+    "summary": "歐盟消費者保護合作網絡（CPC）11/26 接受 Temu 的承諾，這是 CPC 至今調查項目最多的一案：\n        ① 價格（執委會新聞稿）：區分「真的降價」和「只是跟參考價比較」；結帳前顯示所有稅費；結帳鈕改為「下單並付款」。\n        ② 促購話術（執委會）：首頁與商品頁不再出現「快賣完」；網站、App 與廣告取消「轉盤」等強迫遊戲。\n        ③ 評論與售後（RTÉ）：評論發布前先過假評論偵測，並提供檢舉工具；退款 14 天內處理，撤回表單提供所有歐盟與歐洲經濟區官方語言。\n        ④ 後續（Retail Gazette）：由比利時、德國、愛爾蘭主管機關主導，各國將監督執行；違約最高可罰該國年營收 4% 以上。這與 11/17 的 DSA 商品安全初步認定是兩個不同程序。\n        結論：低價平台靠倒數、假折扣衝轉換的手法，在歐盟被正式要求收手。",
+    "public_impact": "歐盟消費者保護合作網絡 11 月 26 日接受 Temu 的整改承諾，內容包括區分真實降價與參考價比較、結帳前顯示所有稅費、取消「快賣完」等促購訊息與強迫遊戲、假評論偵測、14 天內退款。違約最高可罰當地年營收 4% 以上。承諾依據的不公平商業行為指令、消費者權利指令與價格標示指令適用於所有在歐盟銷售的業者，不只平台本身。執委會 11 月 11 日也已提議強化跨國執法並提出數位公平法，未來對折扣與促購話術的執法可能更一致。",
+    "public_action": "① 在歐盟市場標示降價時，參考價應為降價前 30 天內的最低售價；② 刪除商品標題、描述與圖片中無法證明的「限量」「倒數」字樣；③ 不以贈品換取評論，也不要求買家只留好評；④ 檢查結帳前是否清楚顯示所有稅費與運費。",
+    "sources": [
+      {
+        "name": "European Commission：Temu commits to complying with EU consumer protection rules（IP/26/2594，11/26）",
+        "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2594/IP_26_2594_EN.pdf"
+      },
+      {
+        "name": "RTÉ：Temu commits to making returns and refunds easier in EU（11/26）",
+        "url": "https://www.rte.ie/news/business/2026/1126/1600757-temu-commits-to-changing-some-commercial-practices-in-eu/"
+      },
+      {
+        "name": "Retail Gazette：Temu agrees to drop pressure selling（11/27）",
+        "url": "https://www.retailgazette.co.uk/blog/2026/11/temu-agrees-to-drop-pressure-selling-and-make-discounts-clearer-after-eu-probe/"
+      }
+    ],
+    "color": "#dc2626"
+  },
+  {
+    "date": "2026-11-30",
+    "type": "daily",
+    "tags": [
+      "合規"
+    ],
+    "title": "【11/27 英國國會】下議院委員會要求 2027 黑五前明文禁假折扣：黑五折扣約五分之一為真，CMA 18 個月只罰 £1,200 萬",
+    "summary": "英國下議院商業貿易委員會（BIST）在 Black Friday 當天發布報告，要求政府在 2027 年黑五前修法：\n        ① 五點建議（國會新聞稿）：明文禁止假折扣、捏造的建議售價（RRP）；要求 CMA 12 個月內加強執法、提高罰則；評估把執法權下放給地方 Trading Standards；6 個月內訂出跨部會消費者保護計畫；不論付款方式都有基本保障。\n        ② 修法方式（The Independent）：把各種假價格，特別是「原價／現價」比價，加入 2024 年數位市場、競爭與消費者法（DMCCA）的禁止行為清單。\n        ③ 數據（國會、Retail Gazette）：Which? 追蹤 2025 年黑五 8 家零售商 756 件商品，只有 22% 當天是全年最低價；誤導性定價每年造成消費者約 £106 億損失；CMA 取得新權力 18 個月，調查 20 家、罰款 £1,200 萬。\n        進展：11/20 報過 CMA 滴漏定價、11/25 報過 ASA 監測，本次是國會首度要求修法，政府尚未回應。",
+    "public_impact": "英國下議院商業貿易委員會 11 月 27 日發布報告，要求政府在 2027 年 Black Friday 前明文禁止假折扣與捏造的建議售價，並把「原價／現價」比價等誤導性定價列入數位市場、競爭與消費者法的禁止行為清單；同時要求 CMA 在 12 個月內加強執法與罰則。報告引用 Which? 數據：2025 年黑五追蹤的 756 件商品中，只有 22% 當天是全年最低價。報告本身沒有法律效力，但英國對折扣標示的執法方向已很明確，用建議售價或刪除線價做促銷的賣家，需要能舉證原價確實存在。",
+    "public_action": "① 英國市場有做促銷的賣家，按月保存每個商品的售價與銷售期間，作為原價依據；② 建議售價若從未實際以該價格銷售，不要當作折扣基準；③ 今年旺季結束後，對照折扣幅度與前 30 天售價，先調整容易被質疑的商品；④ 追蹤英國政府對報告的回應與後續修法時程。",
+    "sources": [
+      {
+        "name": "UK Parliament：“Black Fraud-Day”: BIST Committee calls for new rules and enforcement（11/27）",
+        "url": "https://www.parliament.uk/external/committees/news/2026/november/bist_black_friday_report/"
+      },
+      {
+        "name": "The Independent：Black Friday: MPs call for ban on ‘unacceptable’ fake discounts（11/27）",
+        "url": "https://www.independent.co.uk/money/black-friday-deals-2026-2027-mps-b3092322.html"
+      },
+      {
+        "name": "Retail Gazette：MPs call for fake discounts ban by Black Friday 2027（11/27）",
+        "url": "https://www.retailgazette.co.uk/blog/2026/11/mps-call-for-fake-discounts-ban-by-black-friday-2027/"
+      }
+    ],
+    "color": "#ea580c"
+  },
+  {
+    "date": "2026-11-30",
+    "type": "daily",
+    "tags": [
+      "總經"
+    ],
+    "title": "【11/27–11/28】法國 Q3 GDP 下修到 −0.2%、今年連三季萎縮，S&P 展望轉負；11 月 CPI 降到 2.9%",
+    "summary": "法國同時出現衰退確認與信評警訊，但通膨降溫、家庭購買力小幅回升：\n        ① GDP（INSEE，11/27）：Q3 由初值 −0.1% 下修到 −0.2%；出口 −1.6%、投資 −0.9%，家庭消費 +0.3%；家庭購買力每消費單位 +0.2%，儲蓄率 17.4%。ING 指出，加上 Q1 −0.2%、Q2 微幅負成長，法國今年已連三季萎縮；INSEE 國民經濟核算主管說「可以說我們處於衰退」（Euronews）。\n        ② 消費與物價（INSEE）：10 月家庭商品消費持平（9 月 −0.9%），耐久品 +1.3%；11 月 CPI 初值 2.9%（10 月 3.4%），HICP 3.2%，工業製品價格年減。\n        ③ 信評（Euronews，11/28）：S&P 11/27 維持 A+，展望由穩定轉負；預估若不另外撙節，2027 年赤字 5.3%。國民議會已否決 2027 年預算案第一部分，正在參院審議。\n        ④ 預測（ING）：Q4 零成長，今年全年 +0.1%、明年 +0.4%；過去一年受薪就業減 9.4 萬人。\n        結論：法國內需撐不起成長，就業轉弱會壓住明年上半年消費。",
+    "public_impact": "法國統計局 11 月 27 日把第三季 GDP 下修到 −0.2%，加上前兩季，法國今年已連三季萎縮，統計局官員直言處於衰退；S&P 次日維持 A+ 評等，但把展望由穩定轉為負向，2027 年預算案仍卡在國會。消費面沒有崩：第三季家庭消費 +0.3%，10 月商品消費持平；11 月 CPI 初值降到 2.9%，工業製品價格年減。ING 預估法國今年成長 0.1%、明年 0.4%，就業轉弱可能壓抑明年上半年消費，法國市場的高單價耐久品需求恐較弱，漲價空間也有限。",
+    "public_action": "① 法國市場 2027 年第一季的備貨與廣告預算，以持平去年同期作為保守基準；② 商品組合往中低單價、消耗品與替換件傾斜；③ 追蹤 12 月 11 日法國 11 月 CPI 終值、2027 年預算表決與其他信評機構的動作；④ 有歐元收入的賣家可分批換匯，降低法國財政消息帶來的匯率波動。",
+    "sources": [
+      {
+        "name": "INSEE：In Q3 2026, GDP fell (-0.2% after 0.0%)（11/27）",
+        "url": "https://www.insee.fr/en/statistiques/9167414"
+      },
+      {
+        "name": "INSEE：In November 2026, consumer prices should increase by 2.9%（11/27）",
+        "url": "https://www.insee.fr/en/statistiques/9162928"
+      },
+      {
+        "name": "INSEE：Household consumption of goods was stable in October 2026（11/27）",
+        "url": "https://www.insee.fr/en/statistiques/9166718"
+      },
+      {
+        "name": "ING THINK：French economy sinks deeper into gloom（11/27）",
+        "url": "https://think.ing.com/articles/french-economy-sinks-deeper-into-gloom/"
+      },
+      {
+        "name": "Euronews：France's credit outlook cut to negative by S&P（11/28）",
+        "url": "https://www.euronews.com/2026/11/28/frances-credit-outlook-cut-to-negative-by-sp-economy-minister-calls-it-warning"
+      }
+    ],
+    "color": "#7c3aed"
+  },
+  {
+    "date": "2026-11-30",
+    "type": "daily",
+    "tags": [
+      "總經"
+    ],
+    "title": "【11/29】西班牙大選 PP 第一、靠 Vox 過半，右派約 185–187 席；11 月 CPI 降到 4.1%、消費者信心一年最佳",
+    "summary": "11/23 報過選前民調，結果與民調一致；同週的物價與信心數據顯示西班牙需求在 EU5 相對穩：\n        ① 選舉（El País，開票 92%）：PP 得票 32.5%、133 席（少 4 席）；Vox 由 33 席升到 52 席；PSOE 28.9%、116 席。過半門檻 176 席，Sánchez 已致電 Feijóo 祝賀。Euronews 開票 80% 時為 Vox 51 席、右派含 UPN 共 186 席；投票率 78.76%，1982 年以來最高。Vox 是否入閣未定。\n        ② 物價（INE，11/27）：11 月 CPI 初值 4.1%（10 月 4.9%），核心 2.6%，月減 0.6%，主因燃料降價。\n        ③ 信心（執委會調查，Euronews 整理）：西班牙消費者信心 −1.1，一年來最好、高於長期平均；歐元區 −16.9、德國 −14.3、法國 −20.2、義大利 −24.9，義大利大額購買意願由 −40.4 跌到 −46.5。\n        結論：政權輪替確定，但西班牙消費面是 EU5 最穩的一個。",
+    "public_impact": "西班牙 11 月 29 日大選，人民黨以約 133 席居第一，需要 Vox（約 51–52 席）支持才能過半，社會黨的 Sánchez 已承認敗選，投票率創 1982 年以來新高。新政府的政策方向要等組閣，目前沒有針對電商的具體主張。同週數據顯示西班牙消費面相對穩健：11 月 CPI 初值由 4.9% 降到 4.1%，消費者信心 −1.1，是一年來最好；相較之下，義大利消費者對家具、家電、3C 等大額購買的意願降到 −46.5，法國為 −20.2，EU5 之間的需求差異正在擴大。",
+    "public_action": "① 規劃明年進入或加碼歐洲市場時，可把西班牙排在較前面評估；② 已在西班牙銷售的賣家，提前準備 1 月冬季折扣季的庫存；③ 義大利市場高單價品類第一季保守備貨；④ 追蹤西班牙新政府組閣與首份預算，再評估是否影響營運。",
+    "sources": [
+      {
+        "name": "El País：Conservative PP wins Spanish election and will be able to govern with Vox（11/29）",
+        "url": "https://english.elpais.com/spain/2026-11-29/exit-poll-projects-right-wing-majority-in-spain-election.html"
+      },
+      {
+        "name": "Euronews：Spain's Popular Party wins election（11/29）",
+        "url": "https://www.euronews.com/2026/11/29/spains-popular-party-wins-election-secures-majority-with-far-right-vox"
+      },
+      {
+        "name": "INE：Flash estimate of the CPI, November 2026（11/27）",
+        "url": "https://www.ine.es/dyngs/Prensa/en/adIPC1126.htm"
+      },
+      {
+        "name": "European Commission DG ECFIN：Latest business and consumer surveys（11/27）",
+        "url": "https://economy-finance.ec.europa.eu/economic-forecast-and-surveys/business-and-consumer-surveys/latest-business-and-consumer-surveys_en"
+      },
+      {
+        "name": "Euronews：Black Friday: Where in Europe are shoppers the gloomiest?（11/27）",
+        "url": "https://www.euronews.com/2026/11/27/black-friday-where-in-europe-are-shoppers-the-gloomiest"
+      }
+    ],
+    "color": "#0891b2"
+  },
+  {
     "date": "2026-11-27",
     "type": "daily",
     "tags": [
