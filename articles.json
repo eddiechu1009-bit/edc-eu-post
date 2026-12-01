@@ -1,5 +1,151 @@
 [
   {
+    "date": "2026-12-01",
+    "type": "daily",
+    "tags": [
+      "合規"
+    ],
+    "title": "【11/26 歐盟法院】Amazon 義大利的分揀、配送調度與置物櫃可能屬「郵政服務」：只做其中一段也算，各國可要求許可",
+    "summary": "歐盟法院 11/26 對 Amazon 義大利三家子公司做出先決裁判，德國媒體 11/30 討論對德國的影響：\n        ① 案由（歐盟法院新聞稿 172/26）：義大利通訊管理局 AGCOM 2018 年以未取得郵政許可為由，處罰 Amazon Italia Logistica、Transport、Services；義大利國務委員會請歐盟法院解釋「郵政服務」定義（C-535/25 至 C-537/25）。\n        ② 判準（同上）：做到收件、分揀、投遞其中一段，且對象是已寫好地址的包裹，就算郵政服務；純運輸不算。包裝後分配給不同物流商屬「分揀」；由獨立運輸公司送貨，但送貨條件由該公司決定，也算「投遞」；置物櫃在包裹被領走或退回前持續監控，也算投遞。\n        ③ 尚未定案：三家公司是否符合，由義大利法院認定；各國可要求許可，但須出於保密、網路安全、勞動條件、資料保護等必要理由，並符合比例原則。\n        ④ 德國（heise、OnlinehändlerNews）：德國郵政法沿用歐盟架構、定義寬，聯邦網路局可能更注意履約服務商、市集與 DHL 以外的置物櫃業者。\n        結論：倉儲物流與郵政監管的界線被拉近，受影響的是平台與物流業者的合規成本，不是賣家的直接義務。",
+    "public_impact": "歐盟法院 11 月 26 日在 Amazon 義大利三家物流子公司的案件中指出，只要提供收件、分揀或投遞其中一段服務、且處理的是已寫好地址的包裹，就可能屬於郵政服務，各國可在有正當理由且符合比例原則時要求取得許可。包裝後分配給不同物流商算分揀；即使由獨立運輸公司送貨，只要送貨條件由該業者決定也算投遞；置物櫃在包裹被領走或退回前持續監控也算投遞。個案是否成立仍待義大利法院認定。判決的規範對象是物流業者，不是把貨交給物流商的賣家；德國郵政法沿用歐盟架構，履約服務商與置物櫃業者未來可能面對較多監管要求，相關成本有轉嫁到服務費的可能。",
+    "public_action": "① 判決沒有新增賣家義務，不需要立即調整營運；② 使用第三方倉或履約服務商的賣家，可向服務商確認是否已依當地郵政法完成登記，以及遺失與延遲的責任約定；③ 留意義大利法院重審結果與德國主管機關是否發布分類指引；④ 若未來服務商調整費率，比較不同配送方案的總成本。",
+    "sources": [
+      {
+        "name": "歐盟法院新聞稿 No 172/26：C-535/25 等 Amazon Italia 案（11/26）",
+        "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2026-11/cp260172en.pdf"
+      },
+      {
+        "name": "heise online：Von der Logistik zum Postdienst?（11/26）",
+        "url": "https://www.heise.de/news/Von-der-Logistik-zum-Postdienst-EuGH-zieht-neue-Grenzen-fuer-Amazon-11539677.html"
+      },
+      {
+        "name": "OnlinehändlerNews：Ist Amazons Logistik schon ein Postdienst?（11/30）",
+        "url": "https://ohn.haendlerbund.de/recht/politik-gesetze/eugh-urteil-amazons-logistik-postdienst"
+      }
+    ],
+    "color": "#0369a1"
+  },
+  {
+    "date": "2026-12-01",
+    "type": "daily",
+    "tags": [
+      "稅務"
+    ],
+    "title": "【11/27–11/30】歐盟擬對大型市集課 3% 數位服務稅：von der Leyen 稱「廣泛支持」，仍需 27 國一致同意",
+    "summary": "歐盟 2028–2034 長期預算談判把數位服務稅推上檯面，11/30 業界與美方相繼表態：\n        ① 官方表態（執委會聲明，11/27）：特別歐洲理事會後，von der Leyen 稱最新談判框架在新財源上有進展，「數位服務稅獲得廣泛支持」，但「還有很多工作要做」。\n        ② 提案內容（Ecommerce News，11/30；提案官方原文未核對）：依理事會主席 Costa 的提案，大型市集與數位服務商就撮合銷售、廣告、使用者資料變現三類營收課 3%；門檻為全球年營收 €7.5 億以上、且歐盟境內應稅營收 €5,000 萬以上；稅收歸歐盟預算。執委會 2018 年曾提 3% 未果，法、義等國已各自開徵。\n        ③ 反對聲音：德國數位產業協會 Bitkom（11/26）稱平台會透過價格與手續費轉嫁，依賴平台的新創與中小企業也會受影響；美國駐歐盟使團 11/30 對 Euronews 表示反對。\n        結論：稅務案須全體會員國一致同意，尚未定案；但課稅基礎正是市集佣金與廣告收入。",
+    "public_impact": "歐盟正在 2028–2034 長期預算談判中討論對大型線上市集與數位服務商課徵 3% 數位服務稅，課稅基礎為撮合銷售、廣告與使用者資料變現的營收，據媒體報導門檻為全球年營收 7.5 億歐元以上、歐盟境內應稅營收 5,000 萬歐元以上，稅收歸歐盟預算。執委會主席 11 月 27 日表示此稅「獲得廣泛支持」，但稅務案需全體會員國一致同意，目前尚未定案。賣家本身不是納稅義務人，但德國數位產業協會指出平台可能透過手續費與廣告價格轉嫁；法國開徵國家數位稅後，曾有平台調高當地賣家費用的前例。美國政府已表態反對，可能成為美歐貿易談判的爭點。",
+    "public_action": "① 目前是提案階段，不需要調整營運；② 在法國、義大利銷售的賣家，可在利潤試算中加入佣金與廣告費上升 3% 的情境；③ 留意 12 月歐盟峰會的預算談判進度；④ 平台若宣布費率調整，比較各站費用差異後再決定站點配置。",
+    "sources": [
+      {
+        "name": "歐盟執委會 STATEMENT/26/2603：特別歐洲理事會後聲明（11/27）",
+        "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/statement_26_2603/STATEMENT_26_2603_EN.pdf"
+      },
+      {
+        "name": "Ecommerce News：Broad EU support for digital services tax on marketplaces（11/30）",
+        "url": "https://ecommercenews.eu/broad-eu-support-for-digital-services-tax-on-marketplaces/"
+      },
+      {
+        "name": "Bitkom：Digitalsteuer belastet Europas Wettbewerbsfähigkeit（11/26）",
+        "url": "https://www.bitkom.org/Presse/Presseinformation/Digitalsteuer-belastet-Europas-Wettbewerbsfaehigkeit"
+      },
+      {
+        "name": "Euronews：美國駐歐盟使團反對歐盟數位稅（11/30）",
+        "url": "https://www.euronews.com/2026/11/30/eu-tells-washington-not-to-impose-its-china-chip-restrictions-on-europe"
+      }
+    ],
+    "color": "#dc2626"
+  },
+  {
+    "date": "2026-12-01",
+    "type": "daily",
+    "tags": [
+      "總經"
+    ],
+    "title": "【11/30】德國 11 月通膨降到 2.6%、義大利持平 5.5%；德國 10 月進口物價 +12.2%，電子零件 +19.4%",
+    "summary": "歐元區 11 月通膨快估公布前，德、義先出爐：消費端降溫，進口端續漲：\n        ① 德國 CPI（Destatis）：11 月 2.6%（10 月 2.8%），低於共識 2.7%（Trading Economics）；月減 0.5%；核心 2.2%、服務 2.6%，各升 0.1 點；能源 9.6%（10 月 12.7%）。ING 指服飾、休閒娛樂價格月減，預期油品退稅年底結束後通膨回升。\n        ② 義大利 CPI（ING 引 Istat 快估）：5.5% 持平，低於共識 5.6%；能源 +32.4%，核心降到 1.8%、服務降到 2.5%。\n        ③ 德國進口物價（Destatis）：10 月年增 12.2%，2022 年 11 月以來最高；能源 +77.9%，扣除能源 +6.1%；初級塑膠 +21.6%、銅 +35.5%、電子零件 +19.4%。\n        ④ 歐元區（ING）：市場預期核心 2.6%、整體約 4%。\n        結論：消費物價放緩，上游成本續漲；ING 認為企業難以轉嫁，毛利會被擠壓。",
+    "public_impact": "德國 11 月消費者物價年增 2.6%，低於市場預期的 2.7%，核心通膨 2.2%；義大利持平在 5.5%，核心降到 1.8%。但德國 10 月進口物價年增 12.2%，為 2022 年 11 月以來最高，扣除能源仍有 6.1%，其中電子零件上漲 19.4%、初級塑膠 21.6%、銅 35.5%。消費端放緩、上游成本續漲，研究機構認為企業難以把成本轉嫁給消費者，毛利會被擠壓。德國服飾與休閒娛樂價格出現月減，旺季後價格競爭可能延續；義大利能源通膨仍高，非必需品需求偏弱。",
+    "public_action": "① 3C 配件與小家電賣家可比對主要競品近 30 天價格，若競品調漲，評估維持售價爭取份額；② 服飾與玩具類在 12 月底前規劃清庫，避免 1 月再降價；③ 重新計算採購成本中電子零件與塑膠的占比，評估明年報價；④ 留意 12 月 1 日歐元區通膨快估、12 月 10 日德國 CPI 終值與 12 月中旬 ECB 會議。",
+    "sources": [
+      {
+        "name": "Destatis：Inflation rate of +2.6% expected in November 2026（11/30）",
+        "url": "https://www.destatis.de/EN/Press/2026/11/PE26_417_611.html"
+      },
+      {
+        "name": "Destatis：Import prices in October 2026: +12.2%（11/30）",
+        "url": "https://www.destatis.de/EN/Press/2026/11/PE26_414_614.html"
+      },
+      {
+        "name": "ING THINK：Inflationary pressure fades further in Germany（11/30）",
+        "url": "https://think.ing.com/snaps/inflationary-pressure-fades-further-in-germany/"
+      },
+      {
+        "name": "ING THINK：Italian inflation holds at 5.5%（11/30）",
+        "url": "https://think.ing.com/snaps/italian-inflation-stays-at-55-but-the-underlying-pressures-ease/"
+      },
+      {
+        "name": "ING THINK：Rates Spark: Can core CPI stabilise?（11/30）",
+        "url": "https://think.ing.com/articles/rates-spark-can-core-cpi-stabilise/"
+      },
+      {
+        "name": "Trading Economics：Germany Inflation Rate（共識值）",
+        "url": "https://tradingeconomics.com/germany/inflation-cpi"
+      },
+      {
+        "name": "Trading Economics：Italy Inflation Rate（共識值）",
+        "url": "https://tradingeconomics.com/italy/inflation-cpi"
+      }
+    ],
+    "color": "#ea580c"
+  },
+  {
+    "date": "2026-12-01",
+    "type": "daily",
+    "tags": [
+      "平台"
+    ],
+    "title": "【11/26–11/30】eBay Live 德國上線一年：月交易額 1–10 月成長逾 7 倍，調查 44% 偏好由專業賣家主持",
+    "summary": "eBay 公布德國直播購物一週年數據，並發表委託 IFH Köln 做的調查：\n        ① 平台數據（eBay 11/26 新聞稿，公司內部數據、未公布絕對金額）：2025 年 11 月上線，2026 年 1–10 月月交易額成長逾 7 倍，直播場次約 8 倍、互動近 9 倍；累計觀看數百萬小時；單筆最高約 €7 萬的名錶；Dyson、Eufy、Liqui Moly 等品牌開過直播。\n        ② 消費者（IFH 調查，1,081 名 18–69 歲消費者與 152 家賣家，9/28–10/14）：74% 知道直播購物，其中四成看過或買過；看過的人 60% 沒有特定購買意圖、62% 用來看清商品細節。\n        ③ 誰來主持：44% 偏好專業賣家、36% 產品專家，網紅 18%、名人 19%；最看重商品狀態誠實說明（85%）、買家保障（84%）、正品保證（75%）。\n        結論：德國直播購物從實驗走向常態，信任來自懂產品的賣家，不是名人。",
+    "public_impact": "eBay 表示德國直播購物功能上線一年，2026 年 1 到 10 月月交易額成長逾 7 倍，直播場次成長約 8 倍，但未公布絕對金額。eBay 委託 IFH Köln 的調查顯示，74% 德國消費者知道直播購物，其中四成看過或買過；看過的人有 62% 用直播看清商品細節。消費者偏好由專業賣家（44%）或產品專家（36%）主持，明顯高於網紅（18%）與名人（19%），最重視商品狀態的誠實說明、買家保障與正品保證。Dyson、Eufy 等 3C 品牌已參與，德國消費者對影音商品說明的接受度正在提高。",
+    "public_action": "① 盤點主力商品在德國市場的影片內容，優先補功能示範影片；② 直播或影片出鏡以懂產品的員工或工程師為主，強調誠實說明商品狀態；③ 平台數據為業者自報倍數，評估新通路時先小規模測試；④ 若銷售二手或翻新商品，直播可降低消費者對商品狀態的疑慮。",
+    "sources": [
+      {
+        "name": "eBay Deutschland（Presseportal）：Ein Jahr eBay Live in Deutschland（11/26）",
+        "url": "https://www.presseportal.de/pm/6657/6398358"
+      },
+      {
+        "name": "IFH Köln：Das digitale Verkaufsgespräch（調查頁）",
+        "url": "https://www.ifhkoeln.de/produkt/das-digitale-verkaufsgespraech-warum-live-shopping-in-deutschland-an-bedeutung-gewinnt/"
+      },
+      {
+        "name": "Ecommerce News：eBay Live in Germany: trading volume has septupled（11/30）",
+        "url": "https://ecommercenews.eu/ebay-live-in-germany-trading-volume-has-septupled/"
+      }
+    ],
+    "color": "#7c3aed"
+  },
+  {
+    "date": "2026-12-01",
+    "type": "daily",
+    "tags": [
+      "貿易"
+    ],
+    "title": "【11/30 貿易部長會議】歐盟向美方表態：反對 MATCH 法案逼歐盟跟進對中晶片管制，法國稱不排除反制",
+    "summary": "歐盟 27 國貿易部長 11/30 在布魯塞爾開會，午餐時與美國貿易代表 Greer 視訊：\n        ① 議程（歐盟理事會）：美歐貿易關係現況、經濟安全與貿易多元化、與 CPTPP 的關係。\n        ② 晶片管制（Euronews）：美國國會審議中的 MATCH 法案，會限制未跟進美方對中出口管制的國家取得美國晶片設備，衝擊荷蘭 ASML。執委 Šefčovič 稱「盟友間的管制要協商、不能強加」「沒有外洩」；法國貿易部長 Forissier 上週表示，法案若通過「不排除任何選項」。\n        ③ 301 關稅（Euronews）：Šefčovič 拒絕美方「歐洲是產能過剩來源」的說法。該報寫 15% 新關稅「已加徵」，但 USTR 11/25 公告為擬議、2027/1/5 截止意見（見 11/26 日報），本報以擬議為準。\n        ④ 數位稅：美國駐歐盟使團同日表態反對歐盟數位稅（見第 2 則）。\n        結論：美歐摩擦從關稅擴及科技管制與數位稅，雙方談判籌碼都在增加。",
+    "public_impact": "歐盟貿易部長 11 月 30 日開會並與美國貿易代表視訊，反對美國國會審議中的 MATCH 法案。該法案會限制未跟進美方對中出口管制的國家取得美國晶片設備，荷蘭 ASML 首當其衝；歐盟貿易執委表示盟友間的管制應協商而非強加，法國貿易部長表示若法案通過不排除任何反制選項。歐盟也拒絕美方以「產能過剩」為由的 301 關稅擬議，美方另表態反對歐盟數位稅。這些措施目前都未生效，但美歐貿易摩擦範圍擴大，同時銷售美國與歐洲市場的賣家，政策不確定性升高。",
+    "public_action": "① 同時銷售美歐市場的賣家，可評估明年兩地的庫存與預算配置；② 美國 301 擬議關稅的書面意見截止日為 2027 年 1 月 5 日，可留意最終稅率；③ 追蹤 MATCH 法案與 12 月歐盟峰會的對美立場；④ 歐盟反制措施尚未公布，不宜提前調整定價。",
+    "sources": [
+      {
+        "name": "Euronews：EU tells Washington not to impose its China chip restrictions on Europe（11/30）",
+        "url": "https://www.euronews.com/2026/11/30/eu-tells-washington-not-to-impose-its-china-chip-restrictions-on-europe"
+      },
+      {
+        "name": "歐盟理事會：Foreign Affairs Council (Trade), 30 November 2026（議程）",
+        "url": "https://www.consilium.europa.eu/en/meetings/fac/2026/11/30/"
+      }
+    ],
+    "color": "#0891b2"
+  },
+  {
     "date": "2026-11-30",
     "type": "daily",
     "tags": [
