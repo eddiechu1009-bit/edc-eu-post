@@ -1,5 +1,143 @@
 [
   {
+    "date": "2026-12-02",
+    "type": "daily",
+    "tags": [
+      "稅務"
+    ],
+    "title": "【12/1 暫定協議】CBAM 擴及 417 項鋼鋁下游品、2028/1/1 適用；2028/7/1 起涵蓋商品的遠距銷售不論金額，由賣家繳碳憑證",
+    "summary": "歐盟理事會與歐洲議會 12/1 凌晨就碳邊境調整機制（CBAM）修法達成暫定政治協議：\n        ① 範圍擴大（理事會新聞稿）：CBAM 現行幾乎只涵蓋原物料；協議把 417 項含大量鋼、鋁、只經簡單加工或組裝的下游商品納入，2028/1/1 起適用。\n        ② 選品標準（執委會 IP/26/2634）：碳成本占總成本 ≥5%、進口占歐盟市場量 ≥10%、生產排放 ≥15 萬噸 CO₂；入選品平均含鋼鋁近 80%，多為工業供應鏈產品。涵蓋進口值每年由 €1,110 億增至 €2,650 億。\n        ③ 遠距銷售（理事會）：為防境外賣家經線上平台拆成小包規避，2028/7/1 起 CBAM 涵蓋商品的所有遠距銷售都要繳回 CBAM 憑證、不論金額，責任在賣家而非歐盟消費者。\n        ④ 尚未定案：雙方仍須正式通過；含 417 項清單的法律全文待技術定稿後公布，刊登公報 20 天後生效。\n        結論：CBAM 首度直接規範跨境電商，但哪些商品入列要等清單。",
+    "public_impact": "歐盟理事會與歐洲議會 12 月 1 日就碳邊境調整機制（CBAM）修法達成暫定協議，2028 年 1 月 1 日起把 417 項含大量鋼、鋁的下游商品納入。協議另規定，2028 年 7 月 1 日起，CBAM 涵蓋商品的所有遠距銷售都要繳回 CBAM 憑證、不論金額，責任由賣家承擔，不是歐盟消費者；目的是防止境外賣家透過線上平台把大貨拆成小包規避。執委會表示入選商品平均含鋼鋁近 80%，以工業供應鏈產品為主。417 項清單與法律全文尚未公布，協議也還須雙方正式通過。2028 年 7 月 1 日同時是 IOSS 取消 €150 上限的日子，境外直送小包的合規成本會在同一天增加。",
+    "public_action": "① 清單公布前不必調整營運，但可先整理高含鋼鋁比例商品（五金、工具、金屬家具、車用零件）的 CN 編碼；② 清單公布後立即比對，確認商品是否在 417 項內；③ 以境外直送歐盟消費者為主的賣家，規劃 2028 年物流模式時，把 CBAM 憑證成本與 IOSS 改制一起納入評估；④ 留意法律全文公布、議會與理事會正式通過及公報刊登日期。",
+    "sources": [
+      {
+        "name": "歐盟理事會：CBAM: Council and Parliament strike deal on stronger rules（12/1）",
+        "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/carbon-border-adjustment-mechanism-council-and-parliament-strike-deal-on-stronger-rules/"
+      },
+      {
+        "name": "歐盟執委會 IP/26/2634：Commission welcomes political agreement on CBAM（12/1）",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2634"
+      },
+      {
+        "name": "SteelOrbis：CBAM extension to 417 downstream products from 2028（12/1）",
+        "url": "https://www.steelorbis.com/steel-news/latest-news/eu-council-and-parliament-reach-agreement-on-cbam-extension-to-417-downstream-products-from-2028-1494832.htm"
+      }
+    ],
+    "color": "#0369a1"
+  },
+  {
+    "date": "2026-12-02",
+    "type": "daily",
+    "tags": [
+      "總經"
+    ],
+    "title": "【12/1 Eurostat】歐元區 11 月通膨快估 3.7%、低於預期 3.9%：核心降到 2.4%、能源 18.1%；英國店頭物價升到 2.2%",
+    "summary": "歐元區通膨連升四個月後首度回落，降幅大於預期：\n        ① 整體（Eurostat 快估）：11 月 HICP 年增 3.7%，10 月 4.0%，月減 0.6%；Euronews 稱經濟學家原估 3.9%。\n        ② 分項（Eurostat）：能源 18.1%（10 月 21.0%）、服務 3.1%（3.3%）、食品菸酒 1.7%（1.5%，未加工食品 5.1%）、非能源工業品 1.1%（1.2%）；扣除能源與食品菸酒的核心 2.4%（2.6%）。\n        ③ EU5（Eurostat）：德國 2.7%、法國 3.2%、義大利 5.6%、西班牙 4.1%、荷蘭 3.0%。\n        ④ 解讀（ING）：核心回到 2 月中東戰事前水準，第二輪效應「至今為零」，企業多把成本吞進毛利；ING 認為 ECB 本月仍傾向升息。\n        ⑤ 英國（BRC-NIQ，11/1–11/7）：店頭物價年增 2.2%（10 月 2.1%），食品 3.3%、非食品 1.6%；BRC 稱黑五提前促銷讓電子、手錶與珠寶降價。\n        結論：降溫主要靠油價，核心也鬆動；但 ECB 12 月會議前利率路徑未變。",
+    "public_impact": "Eurostat 快估歐元區 11 月通膨 3.7%，低於 10 月的 4.0%，也低於市場預期的 3.9%；扣除能源與食品菸酒的核心通膨降到 2.4%。能源年增 18.1% 仍是主要推手，非能源工業品只漲 1.1%。ING 指出企業多把成本吸收在毛利裡，消費品漲價空間有限；同時 ING 認為 ECB 12 月仍傾向升息，資金成本短期不會下降。EU5 之中義大利 5.6% 最高、西班牙 4.1%，德國 2.7%、荷蘭 3.0%、法國 3.2%。英國方面，BRC 店頭物價 11 月升到 2.2%，食品 3.3%、非食品 1.6%。",
+    "public_action": "① Q1 定價以溫和調整為主，消費品端的漲價接受度有限；② 義大利、西班牙等通膨較高的市場，可用折價券與限時優惠維持轉換率，避免直接調高標價；③ 進口成本上升的賣家，重新試算 Q1 毛利與資金需求；④ 留意 12 月 16–17 日 ECB 會議、12 月 17 日歐元區 HICP 終值與 12 月 16 日英國 CPI。",
+    "sources": [
+      {
+        "name": "Eurostat：Euro area annual inflation down to 3.7%（12/1）",
+        "url": "https://ec.europa.eu/eurostat/product?code=2-01122026-ap"
+      },
+      {
+        "name": "Euronews：Eurozone inflation drops to 3.7%（12/1）",
+        "url": "https://www.euronews.com/2026/12/01/eurozone-inflation-drops-to-37-where-did-inflation-ease-most"
+      },
+      {
+        "name": "ING THINK：Eurozone inflation dropped in November（12/1）",
+        "url": "https://think.ing.com/snaps/eurozone-inflation-dropped-in-november-with-core-inflation-slipping-back/"
+      },
+      {
+        "name": "BRC：Food prices push inflation higher in November（12/1）",
+        "url": "https://www.brc.org.uk/news-and-events/news/corporate-affairs/2026/ungated/food-prices-push-inflation-higher-in-november/"
+      }
+    ],
+    "color": "#dc2626"
+  },
+  {
+    "date": "2026-12-02",
+    "type": "daily",
+    "tags": [
+      "物流"
+    ],
+    "title": "【11/23 申請、12/1 揭露】DHL 2028 再漲價：私人客戶小包 S 櫃台 €5.29、線上 €4.59，2 kg 與 5 kg 包裹線上各 +€0.20",
+    "summary": "11/16 日報報過 DHL 2027 漲價，新進展是 2028 年價格也已送審並公開：\n        ① 申請（聯邦網路局 BK5-26-023）：Deutsche Post 11/23 申請核准 2027/1/1 起的受管制價格，附件 2 同列 2027、2028 兩年；主管機關尚未核准。\n        ② 2028 價格（同上附件 2）：小包 S 線上 €4.59（2027 為 €4.49）、櫃台 €5.29；小包 M 線上 €5.39；包裹 2 kg 線上 €6.39、5 kg €7.89，各比 2027 貴 €0.20。wortfilter 算出小包 S 櫃台價比 2026 年的 €4.19 貴約 26%。\n        ③ 不變的部分（wortfilter、OnlinehändlerNews）：5 kg 以上包裹與國際 2–8 區 2028 年維持 2027 價格；國際 1 區線上漲 €0.50–1.00。\n        ④ 適用範圍（wortfilter）：只限私人客戶牌價；企業客戶合約價不在價格上限程序內，DHL 另行調整。DHL 11/13 已預告漲幅分兩年實施。\n        結論：德國小包運費連兩年上調，但有企業合約的賣家不直接適用。",
+    "public_impact": "Deutsche Post 11 月 23 日向德國聯邦網路局申請核准 2027 年起的受管制價格，附件同時列出 2028 年價格，12 月 1 日起受德國電商媒體關注。2028 年小包 S 線上 €4.59、櫃台 €5.29，比 2026 年的 €4.19 貴約 26%（櫃台價）；包裹 2 kg、5 kg 線上各比 2027 年再貴 €0.20；5 kg 以上包裹與國際 2–8 區維持 2027 年價格。這些價格只適用私人客戶牌價，企業客戶合約價另行調整，主管機關也尚未核准。以一般牌價寄件的小型自配賣家受影響最大。",
+    "public_action": "① 確認自己是用 DHL 一般牌價還是企業合約價，前者可先把 2027、2028 價格納入運費預算；② 改用線上購買標籤或寄到 Packstation，可避開櫃台價差；③ 比較自配與平台倉儲配送的總成本；④ 平台上的自配運費設定在 2027 年 1 月 1 日前先更新一次；⑤ 留意聯邦網路局的核准決定。",
+    "sources": [
+      {
+        "name": "聯邦網路局 BK5-26-023：Deutsche Post 價格核准申請（11/23）",
+        "url": "https://www.bundesnetzagentur.de/DE/Beschlusskammern/1_GZ/BK5-GZ/2026/BK5-26-0023/BK5-26-0023_Antrag.html"
+      },
+      {
+        "name": "DHL Group：Deutsche Post 2027 私人客戶包裹價格調整（11/13）",
+        "url": "https://group.dhl.com/de/presse/pressemitteilungen/2026/deutsche-post-ag-passt-paketpreise-fuer-privatkunden-zum-1-januar-2027-moderat-an.html"
+      },
+      {
+        "name": "wortfilter：DHL Paketpreise 2028（12/1）",
+        "url": "https://wortfilter.de/dhl-paketpreise-2028/"
+      },
+      {
+        "name": "OnlinehändlerNews：DHL erhöht 2028 erneut die Paketpreise（12/1）",
+        "url": "https://ohn.haendlerbund.de/logistik/paketdienste/dhl-erhoeht-2028-erneut-paketpreise-so-teuer-versand"
+      }
+    ],
+    "color": "#ea580c"
+  },
+  {
+    "date": "2026-12-02",
+    "type": "daily",
+    "tags": [
+      "合規"
+    ],
+    "title": "【12/2 起】AI 生成內容浮水印寬限期結束：8/2 前上市的生成工具也須機器可讀標記，義務在工具「提供者」",
+    "summary": "AI Act 第 50 條生成內容標記義務的寬限期今天到期：\n        ① 時程（歐洲議會 6/16 新聞稿）：數位綜合法案把 2026/8/2 前上市系統的浮水印義務延到 2026/12/2；之後上市者自上市起適用。生成未經同意私密影像的 AI 系統，同日起全歐禁止。\n        ② 義務內容（執委會數位策略頁、wortfilter）：第 50 條第 2 項要求提供者以機器可讀方式標記 AI 生成的圖、文、影、音，不要求可見 logo；執委會實務守則屬自願，可用來證明合規。只做一般修圖、不實質改變輸入的功能不在此限（wortfilter）。\n        ③ 誰是提供者（wortfilter）：以自己名義提供 AI 系統者，例如網店對顧客提供自有 AI 圖案產生器、虛擬試穿；只用他人生成器做商品圖的賣家屬「部署者」，適用第 50 條第 4 項深偽標示，8/2 起已適用。\n        ④ 罰則（wortfilter，官方原文未核對）：違反第 50 條最高 €1,500 萬或全球營業額 3%。\n        結論：多數賣家不是提供者，今天的期限不直接適用。",
+    "public_impact": "歐盟 AI Act 第 50 條第 2 項的生成內容標記義務，對 2026 年 8 月 2 日前已上市的 AI 系統給了寬限期，12 月 2 日到期。從今天起，這些系統產生的圖片、文字、影片與音訊都要以機器可讀方式標記為 AI 生成，不要求可見 logo。義務對象是 AI 工具的提供者：以自己名義對顧客提供 AI 設計、試穿或產圖工具的網店也算提供者。只用他人生成器製作商品圖的賣家屬於部署者，義務是寫實人物、地點或事件的深偽內容要可見標示，這部分 8 月 2 日起已經適用。執委會的實務守則屬自願，可用來證明合規。",
+    "public_action": "① 先確認自己是提供者還是部署者：只用他人 AI 工具做商品圖屬部署者，今天的期限不直接適用；② 若在自有網站對顧客提供 AI 生成功能，確認輸出檔含機器可讀標記，並檢查圖片壓縮流程沒有刪掉 metadata；③ 寫實人物或場景的 AI 圖加上可見標示；④ 要求外掛或軟體供應商書面確認其 AI 輸出已標記。",
+    "sources": [
+      {
+        "name": "歐洲議會：AI Act: EP approves simplification measures and nudifier app ban（6/16）",
+        "url": "https://www.europarl.europa.eu/news/en/press-room/20260611IPR45207/ai-act-ep-approves-simplification-measures-and-nudifier-app-ban"
+      },
+      {
+        "name": "歐盟執委會：Code of Practice on Transparency of AI-generated Content",
+        "url": "https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content"
+      },
+      {
+        "name": "wortfilter：Wasserzeichenpflicht KI: Schonfrist vorbei（12/2）",
+        "url": "https://wortfilter.de/wasserzeichenpflicht-ki/"
+      }
+    ],
+    "color": "#7c3aed"
+  },
+  {
+    "date": "2026-12-02",
+    "type": "daily",
+    "tags": [
+      "合規"
+    ],
+    "title": "【11/19 判決、12/1 解讀】漢堡地院禁 Pfanni「永續種植」宣稱：包裝上要說明具體標準與約束措施，只附網址不夠",
+    "summary": "德國法院把「永續」宣稱的說明門檻拉到與「氣候中和」相同：\n        ① 判決（漢堡司法新聞稿）：漢堡地方法院 11/19（Az. 327 O 449/25）禁止某消費品大廠在馬鈴薯丸麵團包裝寫「Kartoffeln aus nachhaltigem Anbau」並只附網址；援引聯邦最高法院 2024 年「klimaneutral」判決（I ZR 98/23），認定兩者誤導風險相當。\n        ② 要件（同上）：必須具體說明哪些因素使種植永續，以及確保遵守的具約束力措施；網站連到的英文原則並非強制規範。低價日用品同樣適用。\n        ③ 當事人（NDR）：原告德國環境救助協會（DUH），被告 Unilever；Unilever 表示接受判決，5 月起已不再使用該標示。判決未確定，送達後一個月內可上訴。\n        ④ 電商意涵（OnlinehändlerNews，12/1）：依不正競爭法 §5 構成誤導，網店做永續宣稱時，說明要放在宣稱本身旁邊。\n        結論：環保宣稱沒有附上標準與約束力，在德國就可能被要求停止使用。",
+    "public_impact": "漢堡地方法院 11 月 19 日（案號 327 O 449/25）禁止一家消費品大廠在馬鈴薯丸麵團包裝上使用「馬鈴薯來自永續種植」並只附網址的宣稱，理由是消費者無法得知「永續」具體指什麼。法院援引德國聯邦最高法院 2024 年的「氣候中和」判決，要求永續宣稱必須說明具體因素，以及確保遵守的具約束力措施；網站上的非強制原則不算數，低價日用品也一樣。判決尚未確定，但被告已表示接受。賣家在商品頁、包裝上使用「永續」「環保」等字樣時，若沒有具體依據，在德國可能被要求停止使用並收到警告函。",
+    "public_action": "① 檢查德國站商品標題、描述與包裝中的「nachhaltig」「umweltfreundlich」「eco-friendly」「sustainable」等字樣；② 沒有具體依據的宣稱先刪除；③ 保留的宣稱改寫成可驗證的事實，例如再生材料比例、認證名稱與編號，並放在宣稱旁邊；④ 不要只用「詳見官網」作為說明。",
+    "sources": [
+      {
+        "name": "漢堡司法新聞處：Nachhaltigkeitswerbung für Kartoffelklöße irreführend（11/19 判決）",
+        "url": "https://justiz.hamburg.de/gerichte/oberlandesgericht/gerichtspressestelle/nachhaltigkeitswerbung-fuer-kartoffelkloesse-irrefuehrend-1242640"
+      },
+      {
+        "name": "NDR：Pfanni-Kloßteig: Gericht untersagt Nachhaltigkeitswerbung（11/21）",
+        "url": "https://www.ndr.de/nachrichten/hamburg/pfanni-klossteig-gericht-untersagt-nachhaltigkeitswerbung,kurzehh-4960.html"
+      },
+      {
+        "name": "OnlinehändlerNews：Warum „nachhaltig“ allein abmahngefährdet ist（12/1）",
+        "url": "https://ohn.haendlerbund.de/recht/urteile-entscheidungen/umweltwerbung-warum-nachhaltig-allein-abmahngefaehrdet"
+      }
+    ],
+    "color": "#0891b2"
+  },
+  {
     "date": "2026-12-01",
     "type": "daily",
     "tags": [
