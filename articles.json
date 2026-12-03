@@ -1,5 +1,155 @@
 [
   {
+    "date": "2026-12-03",
+    "type": "daily",
+    "tags": [
+      "合規"
+    ],
+    "title": "【12/1 暫定協議】PPWR 授權代表義務暫停到 2032：僅限歐盟境內業者、單一國年包裝不到 1 噸",
+    "summary": "歐洲議會與理事會 12/1 就包裝法規（PPWR）第 45(3) 條達成暫定協議，境外賣家不在豁免範圍：\n        ① 豁免條件（執委會 IP/26/2610、理事會）：歐盟境內設立的生產者，在某會員國一年投放包裝不到 1 噸，就不必在該國指派授權代表；門檻按國別、按日曆年計算。各國可再選擇豁免所有微型企業。\n        ② 期限與生效（理事會）：暫停到 2032/1/1，除非循環經濟法先訂出整體 EPR 規則；雙方還要正式通過，刊登公報 3 天後生效。\n        ③ 境外業者（Resource Recycling）：理事會版本只涵蓋歐盟境內生產者；美國公司直接賣給德、法消費者，不論量多少仍須每國指派代表。\n        ④ 其他義務不變：各國 EPR 註冊、申報與繳費照舊。Packaging Europe 估註冊每國逾 €500、代表每國 €200–800；CCIA 批評 1 噸上限，稱業者付給中間商最高每年 €60,000。\n        結論：歐盟小賣家減負，境外賣家成本結構不變。",
+    "public_impact": "歐洲議會與理事會 12 月 1 日就包裝法規（PPWR）第 45(3) 條達成暫定協議：在歐盟境內設立的生產者，若在某會員國一年投放的包裝不到 1 噸，就不必在該國指派授權代表，暫停到 2032 年 1 月 1 日。協議只涵蓋歐盟境內設立的生產者；在歐盟沒有據點、直接賣給歐盟消費者的境外賣家，仍須在每個銷售國指派代表。各國的 EPR 註冊、申報與繳費義務都不變。協議還須正式通過，刊登公報 3 天後才生效。",
+    "public_action": "① 境外賣家不要因「小賣家免指派代表」的報導而取消代表合約；② 檢查每個銷售國的包裝 EPR 註冊號與授權代表是否有效；③ 在歐盟設有公司的賣家，請顧問確認包裝生產者是哪個主體，再判斷能否適用 1 噸豁免；④ 留意協議正式通過與公報刊登日期。",
+    "sources": [
+      {
+        "name": "歐盟執委會 IP/26/2610：Commission welcomes political agreement suspending authorised representative requirement（12/1）",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2610"
+      },
+      {
+        "name": "歐盟理事會：Council and Parliament strike deal to cut red tape for small packaging producers（12/1）",
+        "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/simplification-council-and-parliament-strike-deal-to-cut-red-tape-for-small-packaging-producers/"
+      },
+      {
+        "name": "Resource Recycling：EU pauses packaging EPR rule for some sellers（12/2）",
+        "url": "https://resource-recycling.com/policy-now/2026/12/02/eu-pauses-packaging-epr-rule-for-some-sellers"
+      },
+      {
+        "name": "Packaging Europe（12/2）",
+        "url": "https://www.packagingeurope.com/eu-council-and-parliament-simplify-ppwrs-authorized-representative-rules"
+      },
+      {
+        "name": "PPC Land（12/2）",
+        "url": "https://ppc.land/eu-deal-spares-low-volume-sellers-a-packaging-representative-in-each-country"
+      },
+      {
+        "name": "CCIA Europe 聲明（12/2）",
+        "url": "https://ccianet.org/news/2026/12/eu-packaging-red-tape-continues-to-undermine-single-market-despite-epr-exemption-deal"
+      }
+    ],
+    "color": "#0369a1"
+  },
+  {
+    "date": "2026-12-03",
+    "type": "daily",
+    "tags": [
+      "合規"
+    ],
+    "title": "【12/1 Amazon 公告】EUDR 12/30 起適用：首次把商品投放歐盟市場的業者須送盡職調查聲明，否則海關可拒入境",
+    "summary": "Amazon 12/1 在賣家論壇發布 EUDR（歐盟毀林條例）提醒，距適用剩 27 天：\n        ① 誰要申報（Amazon 公告）：商品含牛、可可、咖啡、棕櫚油、橡膠、大豆或木材成分並運入歐盟時，首次把商品投放歐盟市場的業者，要透過歐盟資訊系統提交盡職調查聲明（DDS）；未遵守時歐盟海關可拒絕入境。\n        ② 適用日（執委會、Regulation (EU) 2025/2650）：大中型業者 12/30；2024 年底前已設立的微型與小型業者 2027/6/30。Legacy Transport 整理：受歐盟木材法規涵蓋的木材與紙類，小微業者也從 12/30 起適用。\n        ③ Amazon 特別提醒：即使屬小微業者，貨件若經 Amazon 歐盟合作報關行 Lily Maas 清關，仍適用 12/30。\n        ④ 範圍調整（Legacy Transport）：皮革與翻新輪胎 9/18 起移出清單；只用來承載其他商品的棧板不在範圍。\n        結論：木製家具、紙製品、橡膠製品賣家要在 12/30 前備好資料。",
+    "public_impact": "歐盟毀林條例（EUDR）12 月 30 日起對大中型業者適用；2024 年底前已設立的微型與小型業者延到 2027 年 6 月 30 日，但受歐盟木材法規涵蓋的木材與紙類產品，小微業者也從 12 月 30 日起適用。首次把含牛、可可、咖啡、棕櫚油、橡膠、大豆或木材成分的商品投放歐盟市場的業者，須提交盡職調查聲明，否則海關可拒絕入境。Amazon 12 月 1 日公告另指出，經其歐盟合作報關行 Lily Maas 清關的貨件，即使屬小微業者也適用 12 月 30 日。木製家具、紙製品與天然橡膠製品的賣家最需留意。",
+    "public_action": "① 用 HS 編碼比對 EUDR 附件一，確認哪些商品在範圍內；② 確認進口人是誰、經哪家報關行清關，判斷適用 12 月 30 日還是 2027 年 6 月 30 日；③ 向供應商索取生產國、產地座標、數量與未毀林證明，並保存 5 年；④ 依執委會 EUDR Implementation Hub 與官方 FAQ 準備，不確定時請顧問確認。",
+    "sources": [
+      {
+        "name": "Amazon 賣家論壇（News_Amazon）：Submit EUDR due diligence statements by 30 December 2026（12/1）",
+        "url": "https://sellercentral.amazon.co.uk/seller-forums/discussions/t/86a97203-aade-429c-a536-accc1ff40032"
+      },
+      {
+        "name": "歐盟執委會：Regulation on deforestation-free products（適用日期）",
+        "url": "https://environment.ec.europa.eu/topics/forests/deforestation/regulation-deforestation-free-products_en"
+      },
+      {
+        "name": "EUR-Lex：Regulation (EU) 2025/2650",
+        "url": "https://eur-lex.europa.eu/eli/reg/2025/2650/oj/eng"
+      },
+      {
+        "name": "Legacy Transport：EUDR 2026（11/29）",
+        "url": "https://www.legacytransport.pl/en/blog/eudr-deforestation-regulation"
+      },
+      {
+        "name": "Acumen：EUDR 2026 for Amazon sellers（11/30）",
+        "url": "https://acumenibc.com/eudr-2026-amazon-sellers"
+      }
+    ],
+    "color": "#dc2626"
+  },
+  {
+    "date": "2026-12-03",
+    "type": "daily",
+    "tags": [
+      "平台"
+    ],
+    "title": "【12/2 IMRG】英國黑五線上營收 −6.4%、2021 年來最差；Cyber Monday +10.5% 創六年最佳",
+    "summary": "英國電商協會 IMRG 12/2 公布旺季週追蹤，兩組數據方向相反：\n        ① IMRG（155 家零售商、黑五當天營收逾 £2 億）：黑五線上營收年減 6.4%，2021 年來最差（去年 +1.3%）；黑五前幾天也大幅下滑。Cyber Monday +10.5%，六年來最高，扭轉整週表現；IMRG 原預估八天旺季週 −1%，最終數字未公布。\n        ② 全年：IMRG 年初預估 2026 線上銷售 0% 成長，年初至今 +0.3%，11 月前三週都是正成長。策略總監 Mulcahy：買氣可能因黑五檔期拉太長而分散，「旺季週可能已經過了高峰」。\n        ③ Adobe 對照（Beyond the Basket 整理）：Adobe 統計英國黑五線上消費 £13 億、+9.1%，四天到 Cyber Monday 共 £41.2 億、+8.6%；Ingrid 稱黑五週末同店訂單 −9%。\n        結論：總額成長、中型零售商衰退，買氣往大平台集中。",
+    "public_impact": "英國電商協會 IMRG 12 月 2 日公布，155 家零售商黑五當天線上營收年減 6.4%，是 2021 年來最差；Cyber Monday 則成長 10.5%，六年來最高，扭轉整週表現。Adobe 統計英國黑五線上消費 £13 億、成長 9.1%，四天到 Cyber Monday 共 £41.2 億、成長 8.6%。兩組數據樣本不同，媒體解讀為成長集中在大型零售商與平台。IMRG 指出，黑五檔期拉長，買氣可能被分散。",
+    "public_action": "① 復盤旺季時把黑五與 Cyber Monday 分開看，並分開比較訂單數與銷售額；② 明年把 Cyber Monday 當獨立高峰規劃廣告與庫存；③ 引用數據時註明樣本來源，IMRG 與 Adobe 數字不可直接比較；④ 留意 IMRG 最終數字與 12 月 18 日英國官方零售數據。",
+    "sources": [
+      {
+        "name": "Logistics Matters：Cyber Monday rescues UK online retailers（12/2）",
+        "url": "https://www.logisticsmatters.co.uk/news/cyber-monday-rescues-uk-online-retailers-after-weakest-black-friday-since-2021"
+      },
+      {
+        "name": "Furniture News：Black Friday ecommerce rescued by Cyber Monday, says IMRG（12/2）",
+        "url": "https://furniturenews.net/news/black-friday-ecommerce-rescued-by-cyber-monday-says-imrg"
+      },
+      {
+        "name": "Beyond the Basket：Black Friday spend hit a record（12/2）",
+        "url": "https://beyondthebasket.co.uk/black-friday-spend-hit-a-record-but-the-data-suggests-the-bigger-players-took-most-of-it"
+      }
+    ],
+    "color": "#ea580c"
+  },
+  {
+    "date": "2026-12-03",
+    "type": "daily",
+    "tags": [
+      "總經"
+    ],
+    "title": "【12/2 Eurostat】歐元區 10 月失業率意外升到 6.6%、一年多 50.7 萬人；西班牙 10.3%、法國 8.3%",
+    "summary": "Eurostat 12/2 公布 10 月失業率，高於市場預期：\n        ① 總數（Eurostat）：歐元區經季調失業率 6.6%，9 月 6.5%、去年同期 6.3%；失業人數 1,163.2 萬，月增 4.7 萬、年增 50.7 萬。歐盟 6.2% 持平。\n        ② EU5（Eurostat）：西班牙 10.3%、法國 8.3%、義大利 6.5%（去年 5.7%）、德國 4.1%（去年 3.8%）、荷蘭 4.0%。\n        ③ 青年：歐元區 25 歲以下失業率 15.7%，9 月 15.6%。\n        ④ 市場解讀（Yahoo Finance）：經濟學家原預期持平 6.5%。ING 的 Colijn 表示，薪資成長已低於通膨，家戶消費未來幾季可能持續低迷；勞動市場放緩對 ECB 2027 年利率是偏鴿訊號。\n        結論：義、德失業率一年內明顯上升，消費需求面臨壓力。",
+    "public_impact": "Eurostat 12 月 2 日公布，歐元區 10 月失業率升到 6.6%，高於預期的 6.5%，失業人數比去年同期多 50.7 萬人。EU5 中，西班牙 10.3%、法國 8.3%、義大利 6.5%、德國 4.1%、荷蘭 4.0%；義大利與德國一年內上升最明顯。ING 經濟學家指出，薪資成長已低於通膨，家戶消費未來幾季可能持續低迷。對賣家而言，2027 上半年德、義兩國的高單價非必需品需求可能承壓。",
+    "public_action": "① 2027 第一季德、義站的選品與備貨以中價位、必需型商品為主；② 高單價商品先觀察第一季轉換率再決定是否加碼；③ 歐元收入占比高的賣家，在 12 月 16–17 日 ECB 會議前檢視匯兌安排；④ 留意 12 月 7 日 GDP 第三次估計與 12 月 17 日 HICP 終值。",
+    "sources": [
+      {
+        "name": "Eurostat：Euro area unemployment at 6.6%（12/2）",
+        "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/3-02122026-ap"
+      },
+      {
+        "name": "Yahoo Finance：Eurozone jobless rate rises to 6.6%（12/2）",
+        "url": "https://finance.yahoo.com/economy/articles/eurozone-jobless-rate-rises-6-154842869.html"
+      },
+      {
+        "name": "MLQ.ai（12/2）",
+        "url": "https://mlq.ai/news/euro-zone-unemployment-rises-to-66-in-october-up-from-63-a-year-ago"
+      },
+      {
+        "name": "TradingView／Seeking Alpha（12/2）",
+        "url": "https://www.tradingview.com/news/seekingalpha:80004f775094b:0-euro-area-october-unemployment-at-6-6"
+      }
+    ],
+    "color": "#7c3aed"
+  },
+  {
+    "date": "2026-12-03",
+    "type": "daily",
+    "tags": [
+      "物流"
+    ],
+    "title": "【12/1–12/2】英國聖誕最後寄件日：Royal Mail 寄德法荷西 12/15、其他歐洲 12/11，DHL Express 寄歐洲 12/18",
+    "summary": "英國各物流商公布 2026 聖誕最後寄件日，寄歐洲比國內早一週以上：\n        ① 寄歐洲（MoneySavingExpert 整理 Royal Mail）：比利時、法國、德國、愛爾蘭、荷蘭、西班牙、瑞士 12/15；其他歐洲國家 12/11；希臘 12/9、賽普勒斯 12/10。DHL Express 寄歐洲 12/18，DHL 表示只是建議日期、不保證送達。\n        ② 英國國內（MSE、InYourArea）：Royal Mail 二等郵件 12/18、Tracked 48 12/19、一等與 Tracked 24 12/21、Special Delivery 12/23；Evri 次日達 12/21 上午 11 點前；DPD 12/21；Parcelforce Express 24 12/22。\n        ③ 來源說明：Royal Mail 官網日期頁為動態載入，本報未直接讀到原頁；國內日期兩家媒體一致，歐洲日期只見於 MSE。\n        結論：從英國自配寄歐盟的訂單，12/11–12/15 是最後窗口。",
+    "public_impact": "英國各物流商已公布 2026 年聖誕最後寄件日。據 MoneySavingExpert 整理，Royal Mail 寄比利時、法國、德國、愛爾蘭、荷蘭、西班牙、瑞士的最後寄件日是 12 月 15 日，其他歐洲國家 12 月 11 日；DHL Express 寄歐洲 12 月 18 日，但只是建議日期、不保證送達。英國國內方面，Royal Mail Tracked 48 是 12 月 19 日、Tracked 24 是 12 月 21 日。從英國自行出貨到歐盟的賣家，最後窗口落在 12 月 11 日至 15 日。",
+    "public_action": "① 從英國自行出貨到歐盟的賣家，在 12 月 11 日前檢查各站配送時間設定；② 過了最後寄件日的訂單，主動在商品頁或訂單溝通中說明到貨時間；③ 英國國內件以 Tracked 48（12 月 19 日）與 Tracked 24（12 月 21 日）安排出貨；④ 寄件前以物流商官網確認最新日期。",
+    "sources": [
+      {
+        "name": "MoneySavingExpert：Last posting dates for Christmas 2026（12/1）",
+        "url": "https://www.moneysavingexpert.com/shopping/christmas-last-posting-dates"
+      },
+      {
+        "name": "InYourArea：Royal Mail, Evri and DPD Christmas posting dates for 2026（11/28）",
+        "url": "https://www.inyourarea.co.uk/news/royal-mail-evri-and-dpd-christmas-posting-dates-you-need-to-know-for-2026"
+      }
+    ],
+    "color": "#0891b2"
+  },
+  {
     "date": "2026-12-02",
     "type": "daily",
     "tags": [
