@@ -1,5 +1,159 @@
 [
   {
+    "date": "2026-12-04",
+    "type": "daily",
+    "tags": [
+      "平台"
+    ],
+    "title": "【12/3 Amazon 公告】2027 歐洲費用 1/15 生效：英國配送費降，瑞典以外歐洲站小件與低價 FBA 每件平均 +€0.05–0.11",
+    "summary": "Amazon 12/3 在德、英賣家論壇公告 2027 歐洲佣金與 FBA 費用，多數 2027/1/15 生效，降漲並存：\n        ① 全歐站降費：先前排除的 7 個品類（食品、美妝個護、辦公用品、廚具、書籍等）售價 ≤£20/€20 改適用低價 FBA；家紡與地毯 ≤€20 佣金 15%→8%；虛擬多件組或「買 X 送 Y」且折扣 ≥5% 的多件訂單，每件配送費約減 £0.48/€0.44；超大件分級 5 段併 4 段，平均每件減 £0.16/€0.13。\n        ② 英國降、其他站漲：英國信封、小包、標準包平均每件減 £0.12、£0.21、£0.22；瑞典以外的歐洲站，低價 FBA、信封、小包平均每件加 €0.10、€0.11、€0.05。\n        ③ 不變與後續：燃油物流附加費維持 2%；4/1 起取消倉儲使用率附加費，庫齡附加費併入按庫齡計的單一月倉儲費（費率未公布）；Pan-EU 低庫存費改為供貨不到 28 天才收。\n        結論：英國站成本下降、歐盟站小件成本小幅上升，淨影響看商品尺寸與價格分布。",
+    "public_impact": "Amazon 12 月 3 日公布 2027 年歐洲費用調整，多數 2027 年 1 月 15 日生效。英國站信封、小包、標準包的配送費平均每件下降 £0.12 至 £0.22；瑞典以外的歐洲站，低價 FBA、信封與小包平均每件上調 €0.05 至 €0.11。所有歐洲站另有降費：先前排除的食品、美妝個護、辦公用品、廚具、書籍等品類售價 €20 以下改適用低價 FBA，家紡與地毯 €20 以下佣金由 15% 降到 8%，折扣 5% 以上的多件訂單每件配送費約減 €0.44。燃油物流附加費維持 2%；2027 年 4 月 1 日起倉儲費改按庫齡計單一月費，費率尚未公布。",
+    "public_action": "① 1 月 15 日前用 Seller Central 的費用比較工具，算出主力 SKU 的費用差額；② 家紡、地毯售價略高於 €20 的商品，評估降價到 €20 以下是否划算；③ 耗材類商品可評估折扣 5% 以上的多件組；④ 庫齡超過 6 個月的庫存在 3 月底前處理；⑤ 只賣歐盟的賣家，可把英國配送費下降納入開站評估。",
+    "sources": [
+      {
+        "name": "Amazon.de 賣家論壇：2027 Updates to European Referral and Fulfillment by Amazon Fees（12/3）",
+        "url": "https://sellercentral.amazon.de/seller-forums/discussions/t/5c6acdb1-f7a8-49b5-b945-191b1acb1c23"
+      },
+      {
+        "name": "Amazon.co.uk 賣家論壇（同一公告，12/3）",
+        "url": "https://sellercentral.amazon.co.uk/seller-forums/discussions/t/5c6acdb1-f7a8-49b5-b945-191b1acb1c23"
+      },
+      {
+        "name": "PPC Land：Amazon cuts UK fulfillment fees for 2027 as EU small-parcel fees rise（12/3）",
+        "url": "https://ppc.land/amazon-cuts-uk-fulfillment-fees-for-2027-as-eu-small-parcel-fees-rise"
+      },
+      {
+        "name": "Ecommerce News Europe：Amazon announces new seller fees in Europe（12/3）",
+        "url": "https://ecommercenews.eu/amazon-announces-new-seller-fees-in-europe"
+      }
+    ],
+    "color": "#0369a1"
+  },
+  {
+    "date": "2026-12-04",
+    "type": "daily",
+    "tags": [
+      "總經"
+    ],
+    "title": "【12/3】歐元區 10 月 PPI 年增 13.1%、能源 +36.7%；11 月綜合 PMI 終值 51.9，德國 55.9 創 63 個月新高",
+    "summary": "11/23 PMI 快估之後的新數據：終值上修，上游成本仍高，德強法弱：\n        ① PPI（Eurostat 12/3）：10 月歐元區工業生產者價格月增 1.7%（9 月 2.6%），年增 13.1%（歐盟 12.7%），高於市場預期 12.6%（investingLive）；能源年增 36.7%、中間財 7.4%、耐久消費品 3.1%，扣除能源 3.9%。\n        ② PMI 終值（S&P Global／HCOB）：歐元區服務業 51.4、綜合 51.9（10 月 51.7）；德國綜合 55.9（快估 55.0）為 63 個月新高、服務 55.1；法國綜合 47.1 仍萎縮，S&P 稱法國 Q4 技術性衰退機率升高；英國服務業 53.3，高於快估 52.0。\n        ③ 匯率與央行：EUR/USD 12/3 盤中跌到約 1.0812、20 個月新低，後回到 1.08 以上（FXStreet）；ECB 管委 Stournaras 稱 12 月可能升息、2027 路徑未定（Bloomberg）。\n        結論：成本面仍在漲，需求面德國最強，歐元偏弱。",
+    "public_impact": "Eurostat 12 月 3 日公布，歐元區 10 月工業生產者價格年增 13.1%，其中能源年增 36.7%、中間財 7.4%、耐久消費品 3.1%。11 月 PMI 終值顯示德國綜合指數 55.9、為 63 個月新高，法國 47.1 仍在萎縮。EUR/USD 12 月 3 日盤中跌到約 1.0812、20 個月新低。對非歐元區賣家，歐元營收換回本國貨幣變少；歐盟本地製造商的能源與原料成本上升較多，亞洲採購商品的價格競爭力相對改善。",
+    "public_action": "① 2027 年第一季定價試算改用目前匯率，並準備歐元續貶的情境；② 新品與廣告預算可優先放在需求較強的德國；③ 留意 12 月 7 日歐元區 GDP、12 月 16–17 日 ECB 會議與 12 月 17 日通膨終值。",
+    "sources": [
+      {
+        "name": "Eurostat：Industrial producer prices up by 1.7% in both the euro area and the EU（12/3）",
+        "url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/4-03122026-ap"
+      },
+      {
+        "name": "investingLive：Eurozone October PPI vs expected（12/3）",
+        "url": "https://investinglive.com/news/eurozone-october-ppi-1-7-vs-1-5-m-m-expected"
+      },
+      {
+        "name": "MLQ.ai（引 S&P Global PMI 新聞稿）：Euro zone services PMI holds at 51.4（12/3）",
+        "url": "https://mlq.ai/news/euro-zone-services-pmi-holds-at-514-as-germany-hits-a-63-month-high"
+      },
+      {
+        "name": "FXStreet：Euro picks up from 20-month lows（12/3）",
+        "url": "https://www.fxstreet.com/news/euro-hits-fresh-20-month-lows-at-10812-despite-bright-german-services-data-202612030933"
+      },
+      {
+        "name": "Bloomberg：ECB's Stournaras says December hike likely（12/3，付費牆）",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-03/ecb-s-stournaras-says-december-hike-likely-2027-path-unsure"
+      }
+    ],
+    "color": "#dc2626"
+  },
+  {
+    "date": "2026-12-04",
+    "type": "daily",
+    "tags": [
+      "合規"
+    ],
+    "title": "【12/3】德國競爭中心起訴折扣商：自行車尾燈沒有 K 測試標章，包裝小字寫「未獲道路核准」不能取代標章",
+    "summary": "德國 Wettbewerbszentrale（競爭中心）12/3 公布，已向波鴻地方法院起訴一家未具名的大型折扣商：\n        ① 案情：該商 9 月在網店與週刊 DM 促銷一款自行車尾燈（PPC Land 依公告圖片稱約 €14.99），有常亮、警示閃爍與遙控方向燈功能，但沒有 K 測試標章；只在包裝背面小字寫「無 StVZO 核准，不得用於公共道路」。\n        ② 法源（StVZO §22a 第 1 項第 22 款、第 2 項）：自行車頭燈、尾燈、方向燈、反光片等須為核准型式；要供在德國使用而販售時，須帶官方測試標章。競爭中心主張違反 §22a(2)，同時構成 UWG §3a 不正當競爭。\n        ③ 爭點與進度：競爭中心稱，判例看的是商品客觀上能否當自行車燈用、是否以此宣傳；小字聲明不能取代標章。折扣商拒簽附違約金的停止聲明（案號 F 15 248/26），法院尚未判決。\n        結論：以自行車燈名義在德國宣傳販售，「僅供非道路用」的免責字樣可能擋不住。",
+    "public_impact": "德國競爭中心 12 月 3 日公布，已向波鴻地方法院起訴一家大型折扣商，原因是對方促銷的自行車尾燈（含方向燈功能）沒有德國法定的 K 測試標章，只在包裝背面小字註明不得用於公共道路。依德國道路交通許可條例（StVZO）第 22a 條，自行車燈具要供在德國使用而販售時，須為核准型式並帶官方測試標章。競爭中心主張，商品客觀上能當自行車燈、也以此宣傳時，小字聲明不能取代標章。法院尚未判決，但結果會影響在德國販售無標章騎行燈具的常見寫法。",
+    "public_action": "① 盤點在德國販售的自行車燈具，確認是否有 K 測試標章；② 沒有標章的商品，請德國律師檢查商品頁描述，不要只靠「非道路用」字樣；③ 已取得標章的商品，可在商品圖清楚展示標章；④ 留意波鴻地方法院的判決結果。",
+    "sources": [
+      {
+        "name": "Wettbewerbszentrale：Fahrradrücklicht ohne Prüfzeichen（12/3）",
+        "url": "https://www.wettbewerbszentrale.de/fahrradruecklicht-ohne-pruefzeichen-wettbewerbszentrale-beanstandet-angebot-im-handel/"
+      },
+      {
+        "name": "德國聯邦法規網：StVZO §22a 原文",
+        "url": "https://www.gesetze-im-internet.de/stvzo_2012/__22a.html"
+      },
+      {
+        "name": "PPC Land：Discounter sued over 14.99-euro bike light（12/3）",
+        "url": "https://ppc.land/discounter-sued-over-14-99-euro-bike-light-with-no-german-test-mark"
+      },
+      {
+        "name": "netz-trends：Fahrradrücklicht ohne K-Prüfzeichen（12/3）",
+        "url": "https://www.netz-trends.de/fahrradruecklicht-pruefzeichen-klage-dezember-2026"
+      }
+    ],
+    "color": "#ea580c"
+  },
+  {
+    "date": "2026-12-04",
+    "type": "daily",
+    "tags": [
+      "平台"
+    ],
+    "title": "【12/2】OpenAI Dots 英國上線、Tesco 與 M&S 首批合作；ICO：開發或部署 AI 代理的企業各自負責合規",
+    "summary": "英國 8 天內迎來第二個能代為購物的 AI 代理，監管機關同步表態：\n        ① Dots 上線（tech.eu 12/2）：OpenAI 的代理產品 Dots 開放給英國 18 歲以上的 ChatGPT Plus、Pro 用戶與合格企業客戶，首批合作夥伴含 Tesco、John Lewis、M&S、MoneySuperMarket，可比較選項、組購物車、準備訂位或進到結帳；tech.eu 稱 Dots 也在歐盟推出。\n        ② ICO 聲明（12/2）：OpenAI 承諾參加自願監測與報告機制；ICO 重申「所有開發或部署 AI 代理的公司」都要自行確保符合資料保護法。PPC Land 指聲明未說明報告內容、頻率或是否公開。\n        ③ 前例 Muse（11/24 上線）：Meta Muse 有 15 家英國合作夥伴（M&S、Currys、Argos、ASOS 等），購買前須用戶核准；CMA 表示消費者保護法適用於 AI 代理，Meta 經協商修改了條款（Oui Speak Fashion）。\n        結論：英國的 AI 代購物已從概念進到上線，監管走「事前溝通＋事後監測」。",
+    "public_impact": "OpenAI 的 AI 代理 Dots 12 月 2 日在英國上線，開放給付費用戶，首批合作夥伴包括 Tesco、John Lewis、M&S，可代為比較選項、組購物車並進到結帳；Meta 的 Muse 則在 11 月 24 日上線。英國資訊專員辦公室（ICO）表示，所有開發或部署 AI 代理的公司都要自行確保符合資料保護法；競爭與市場管理局（CMA）表示消費者保護法適用於 AI 代理。代理會讀取網頁並比較規格與價格，商品資料是否完整清楚，可能影響商品被比較的方式。",
+    "public_action": "① 英國主力商品補齊尺寸、材質、相容型號等結構化資訊，不要只寫在圖片裡；② 確認商品頁的價格與功能宣稱準確，經得起逐項比對；③ 留意 Dots 在歐盟各國的上線範圍與監管機關後續報告。",
+    "sources": [
+      {
+        "name": "tech.eu：OpenAI rolls out AI assistant dots in UK（12/2）",
+        "url": "https://tech.eu/2026/12/02/openai-rolls-out-ai-assistant-dots-in-uk/"
+      },
+      {
+        "name": "ICO：Statement on UK launch of OpenAI Dots（12/2）",
+        "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/12/statement-on-uk-launch-of-openai-dots/"
+      },
+      {
+        "name": "PPC Land：OpenAI's Dots lands in the UK under a privacy watchdog's eye（12/2）",
+        "url": "https://ppc.land/openais-dots-lands-in-the-uk-under-a-privacy-watchdogs-eye"
+      },
+      {
+        "name": "Resultsense：ICO to monitor OpenAI's Dots（12/3）",
+        "url": "https://www.resultsense.com/news/2026-12-03-ico-openai-dots-uk-launch-monitoring"
+      },
+      {
+        "name": "Oui Speak Fashion：Meta launches Muse AI agent in the UK（12/3）",
+        "url": "https://ouispeakfashion.com/meta-muse-ai-agent-uk-launch-retail-partners-cma"
+      }
+    ],
+    "color": "#7c3aed"
+  },
+  {
+    "date": "2026-12-04",
+    "type": "daily",
+    "tags": [
+      "貿易"
+    ],
+    "title": "【12/3 財報】波蘭 LPP 第三季線上營收年增 22.3%、首破 PLN 20 億：成長加速發生在歐盟 €3 小包關稅 7 月上路後",
+    "summary": "歐洲平價服飾集團 LPP（Sinsay、Reserved）12/3 公布 2026 財年第三季：\n        ① 營收（Reuters、Investing.com 簡報整理）：營收 PLN 74.2 億、年增 20.8%；線上 PLN 20.57 億、年增 22.3%（Q2 為 16.4%），實體 PLN 53.54 億、+20.3%；同店 +4.4%；毛利率約 61%。\n        ② 背景（Reuters）：歐盟 7 月起以固定 €3 費用取代 €150 以下小包的免關稅待遇；LPP 財務長 9 月曾說 Sinsay 8 月線上成長 20–30%、9 月再加速。Reuters 將兩者前後並列，本報讀到的資料中 LPP 未直接把成長歸因於關稅。\n        ③ 展望（Reuters）：2027 年營收目標上調到 PLN 310–315 億（原 300–310 億）；2027 毛利率預估 55–56%，低於 2026 年約 58%，原因之一是亞洲採購價上升。\n        結論：€3 關稅後，歐洲本地有庫存的平價業者線上成長加速，但亞洲採購成本在漲。",
+    "public_impact": "波蘭服飾集團 LPP 12 月 3 日公布第三季營收年增 20.8%，線上營收年增 22.3%、首度超過 PLN 20 億，增速高於第二季的 16.4%。路透指出，這段成長發生在歐盟 7 月以固定 €3 費用取代 €150 以下小包免關稅待遇之後。LPP 同時上調 2027 年營收目標，但預估 2027 年毛利率由約 58% 降到 55–56%，原因之一是亞洲採購價上升。對跨境賣家，這顯示在歐洲有庫存的業者在新關稅下較有優勢，而採購成本也在上升。",
+    "public_action": "① 以直郵為主的賣家，試算每件 €3 關稅與改用歐洲倉的成本差額；② 低價基本款服飾競爭加劇，可優先發展有功能差異的商品；③ 2027 年進貨成本預留上漲空間。",
+    "sources": [
+      {
+        "name": "Reuters（經 AOL 轉載）：Poland's LPP raises 2027 sales goal, online growth picks up after new EU parcel duty（12/3）",
+        "url": "https://www.aol.com/articles/polands-lpp-raises-2027-sales-173040000.html"
+      },
+      {
+        "name": "Investing.com：LPP Q3 2026 slides（12/3）",
+        "url": "https://www.investing.com/news/company-news/lpp-q3-2026-slides-record-net-profit-tops-pln-1bn-margins-surge-93CH-5065201"
+      },
+      {
+        "name": "Investing.com：LPP Q3 2026 法說會逐字稿（12/3）",
+        "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-lpp-posts-record-q3-2026-profit-as-sales-momentum-builds-93CH-5065188"
+      }
+    ],
+    "color": "#0891b2"
+  },
+  {
     "date": "2026-12-03",
     "type": "daily",
     "tags": [
