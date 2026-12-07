@@ -1,5 +1,135 @@
 [
   {
+    "date": "2026-12-07",
+    "type": "daily",
+    "tags": [
+      "稅務"
+    ],
+    "title": "【12/4 西班牙公報】2027/1/1 起 OSS／IOSS 登記、變更、退出改用新版 035 表；定期申報表不變",
+    "summary": "西班牙財政部令 HAC/1309/2026（11/27 簽署）12/4 刊登於官方公報 BOE，2027/1/1 生效，改兩件事：\n        ① 035 表換新版：035 是在西班牙申請加入、變更或退出三個電商 VAT 特別制度（歐盟 OSS、非歐盟 OSS、IOSS）用的表。新版納入執委會實施條例 (EU) 2026/1869 第 2 條對 (EU) 2020/194 附件 I 的修改；2027/1/1 起提交的 035 一律適用。\n        ② SII 進項發票代碼 13 改描述：適用 1/1 起送出的進項發票紀錄。vatcalc 解讀為指「未與海關文件關聯申報的進口發票」，屬既有代碼的釐清，不是新義務。\n        ③ 不變的部分：vatcalc 指出，這道部令不改 OSS／IOSS 的定期申報表。\n        ④ 背景：2026/1869 是 ViDA 的實施條例；執委會 8/31 電商 VAT 報告載明單一 VAT 登記（SVR）細則自 2027/1/1 適用（本報 9/7 第 2 則）。\n        結論：受影響的是以西班牙為識別國辦理 OSS／IOSS 登記或變更的業者，不是所有在西班牙銷售的賣家。",
+    "public_impact": "西班牙 12 月 4 日在官方公報刊登財政部令 HAC/1309/2026，2027 年 1 月 1 日起，在西班牙辦理歐盟 OSS、非歐盟 OSS 與 IOSS 的加入、變更或退出，一律使用新版 035 表。新表納入歐盟實施條例 (EU) 2026/1869 的修改，這是歐盟「數位時代 VAT」（ViDA）改革的一部分。OSS 與 IOSS 的定期申報表不變。受影響的是以西班牙為識別國登記的業者，例如只從西班牙倉出貨、或在多個出貨國中選擇西班牙登記的非歐盟賣家。新表欄位與舊版的差異尚待稅務代理確認。",
+    "public_action": "① 確認自己的 OSS 或 IOSS 識別國是否為西班牙；② 若年底前後要更換稅務代理、新增出貨國或退出 OSS，先向稅務代理確認 1 月 1 日前後分別使用哪一版表格；③ 向稅務代理確認新表是否需要補充既有登記資料；④ OSS 與 IOSS 的定期申報流程不需因此調整。",
+    "sources": [
+      {
+        "name": "BOE：Orden HAC/1309/2026（BOE-A-2026-25478，12/4 刊登）",
+        "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25478"
+      },
+      {
+        "name": "vatcalc：Spain updates SII and OSS VAT reporting January 2027（12/5）",
+        "url": "https://www.vatcalc.com/spain/spain-updates-sii-and-oss-vat-reporting-january-2027"
+      },
+      {
+        "name": "執委會：Report on the application of the VAT e-commerce package 2025（8/31，2026/1869 與 SVR 適用日）",
+        "url": "https://vat-one-stop-shop.ec.europa.eu/report-application-vat-e-commerce-package-2025-2026-08-31_en"
+      }
+    ],
+    "color": "#0369a1"
+  },
+  {
+    "date": "2026-12-07",
+    "type": "daily",
+    "tags": [
+      "平台"
+    ],
+    "title": "【12/4 smec】歐洲 300 多家 Google 購物廣告主黑五營收年減 12%：點擊、花費持平，轉換率 −12%",
+    "summary": "Smarter Ecommerce（smec）12/4 發布旗下 300 多家歐洲 Google Shopping／PMax 廣告主的黑五數據，與 2025 年同一組廣告主相比：\n        ① 轉換掉、流量沒掉：轉換價值 −12%、轉換率 −12%、ROAS −12%；點擊持平、廣告花費大致持平、CPC −1%、曝光 −19%。\n        ② 黑五峰值變矮：黑五轉換價值是一般週五的 1.8 倍（2025 年 2.2 倍）。相較一般週五，CPC 高 30%（去年 32%），轉換率只高 51%（去年 70%）。\n        ③ 平日其實在長：同組廣告主 10 月轉換價值年增 13%、近期一般週五年增 11%。smec 認為這不代表歐洲需求轉弱，而是黑五週、黑五月把需求攤平。\n        ④ 折扣變淺：黑五週毛利率比 10 月低 2.2 個百分點（2025 年低 5.1 個百分點），smec 稱可能是折扣不夠吸引，但毛利資料不足以下定論。Wisevoter 引述同份分析：PMax 占黑五廣告預算 90%，27% 廣告主調低目標 ROAS。\n        結論：花一樣的錢買到一樣的點擊，轉換少了一成多；黑五單日的價值在下降。",
+    "public_impact": "Smarter Ecommerce 分析旗下 300 多家歐洲 Google Shopping 與 Performance Max 廣告主，2026 年黑五轉換價值比 2025 年同組廣告主低 12%，點擊與廣告花費大致持平，主因是轉換率下降 12%。黑五當日的轉換價值只有一般週五的 1.8 倍，2025 年是 2.2 倍；黑五點擊成本仍比一般週五高 30%。同一組廣告主 10 月轉換價值年增 13%，顯示需求沒有消失，而是被延長的黑五週、黑五月攤平。黑五週毛利率比 10 月只低 2.2 個百分點，去年低 5.1 個百分點，折扣變淺也可能影響轉換。這份數據只涵蓋 Google 廣告與該公司客戶。",
+    "public_action": "① 用「黑五當日轉換價值 ÷ 一般週五」檢視自己的檔期效益，可與 1.8 倍的基準比較；② 同時比較今年與去年的折扣深度和轉換率，區分是價格問題還是廣告問題；③ 規劃 2027 年檔期時，把預算分散到黑五週與 Cyber Monday；④ 判斷第四季整體表現時，以平日成長為主，不只看黑五單日。",
+    "sources": [
+      {
+        "name": "Search Engine Land：Black Friday 2026: Google Shopping revenue falls 12% across European advertisers（12/4）",
+        "url": "https://searchengineland.com/black-friday-2026-google-shopping-revenue-falls-12-across-european-advertisers-503734"
+      },
+      {
+        "name": "Smarter Ecommerce 部落格（原始分析首頁摘要，12/4）",
+        "url": "https://smarter-ecommerce.com/blog/en/"
+      },
+      {
+        "name": "Wisevoter：Black Friday Ad Revenue Falls 12% for European Advertisers（12/4）",
+        "url": "https://wisevoter.com/world/2026/12/04/european-black-friday-ad-revenue-falls-12-percent"
+      }
+    ],
+    "color": "#dc2626"
+  },
+  {
+    "date": "2026-12-07",
+    "type": "daily",
+    "tags": [
+      "總經"
+    ],
+    "title": "【12/4 Eurostat、12/7 PwC】歐元區 10 月零售量月增 0.4%、德國年減 2.0%；英國聖誕消費估 £227 億持平",
+    "summary": "歐元區與英國的消費數據方向一致，量沒有起來：\n        ① 歐元區 10 月零售（Eurostat 12/4 快估）：零售量月增 0.4%（9 月 −0.7%），年增僅 0.1%；EU 月增 0.3%、年增 0.7%。歐元區非食品（不含燃料）月增 0.7%、年增 1.0%，燃料年減 6.1%。\n        ② 主要國家年增率：德國 −2.0%、義大利 −1.7%、西班牙 −1.1%；法國 +1.8%、荷蘭 +1.3%、波蘭 +3.3%。月增率德國 +0.5%、法國 +0.8%、西班牙 +0.3%，義大利與荷蘭各 −0.1%。\n        ③ 英國聖誕（PwC 調查，Reuters 12/7）：禮物與聚會支出估 £227 億，2025 年 £226 億、2024 年 £237 億；每位成人 £428 持平；線上占 64%，疫情以來最高；近半消費者 12 月前就買完大部分。PwC 稱 2027 年初「特別困難」。\n        ④ 英國就業（REC／KPMG 12/7）：11 月連兩個月轉弱，正職起薪漲幅為 5 月以來最慢。\n        結論：德義西的實質零售仍在年減；英國聖誕總額持平，但消費往線上、往 11 月提前。",
+    "public_impact": "Eurostat 快估歐元區 10 月零售量月增 0.4%，年增只有 0.1%；德國年減 2.0%、義大利年減 1.7%、西班牙年減 1.1%，法國年增 1.8%、荷蘭年增 1.3%。非食品零售年增 1.0%，表現優於整體。英國方面，PwC 預估今年聖誕禮物與聚會支出 £227 億，與去年的 £226 億大致持平，線上占比 64%、為疫情以來最高，近半消費者在 12 月前已完成大部分採購，PwC 並警告 2027 年初會特別困難。整體來看，歐洲主要市場的消費量沒有明顯回升，英國需求則提前到 11 月並往線上集中。",
+    "public_action": "① 德國、義大利、西班牙市場的 2027 年第一季預估，可先以銷量持平為基準；② 英國站 12 月下半月謹慎追加庫存，等 12 月 18 日英國官方 11 月零售數據公布後再決定 1 月補貨；③ 關注 12 月 16 至 17 日 ECB 會議與 12 月 17 日歐元區通膨終值，評估匯率與消費力變化。",
+    "sources": [
+      {
+        "name": "Eurostat：Volume of retail trade up by 0.4% in the euro area and by 0.3% in the EU（12/4）",
+        "url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/4-04122026-ap"
+      },
+      {
+        "name": "Haver Analytics：EMU Retail Sales Flatten Out Despite October Bump（12/5）",
+        "url": "https://www.haver.com/articles/emu-retail-sales-flatten-out-despite-october-bump"
+      },
+      {
+        "name": "Reuters（經 Global Banking & Finance 轉載）：UK retailers set for flat Christmas spending, PwC finds（12/7）",
+        "url": "https://www.globalbankingandfinance.com/uk-retailers-set-flat-christmas-spending-pwc"
+      },
+      {
+        "name": "investingLive：UK Christmas spending seen flat at £22.7bn as hiring weakens for a second month（12/7）",
+        "url": "https://investinglive.com/news/uk-christmas-spending-seen-flat-at-22-7bn-as-hiring-weakens-for-a-second-month"
+      }
+    ],
+    "color": "#ea580c"
+  },
+  {
+    "date": "2026-12-07",
+    "type": "daily",
+    "tags": [
+      "合規"
+    ],
+    "title": "【12/3 執委會】初步認定 Meta 未防堵詐騙廣告、違反 DSA：建議做廣告主驗證，確認違規才可罰全球營收 6%",
+    "summary": "執委會 12/3 公布數位服務法（DSA）初步調查結果（IP/26/2670），認定 Meta 未保護 Facebook、Instagram 用戶免受詐騙廣告：\n        ① 規模與手法：數百萬則詐騙廣告在歐盟累積數十億次曝光。常見手法是用 AI 生成或竄改的內容冒充名人、宣稱靠投資致富，點擊後導到要求輸入付款資料的詐騙網頁。\n        ② 風險評估不足：Meta 前四份年度風險評估報告都列出詐騙廣告風險，風險幾乎沒有改變，執委會認為 Meta 沒有從中改進。\n        ③ 防範措施不足：沒有偵測大量、自動化建立來投放詐騙廣告的假帳號；用戶發現詐騙廣告時，缺乏足夠的檢舉工具。\n        ④ 執委會建議：建立「知道誰在投廣告」的流程，例如廣告主驗證；讓用戶能方便地大量檢舉；與銀行等可信第三方事先交換可疑訊號；強化人工審查。\n        ⑤ 程序：屬初步認定，Meta 可答辯；若最終確認違規，執委會可處最高全球年營收 6% 的罰款（Help Net Security）。調查自 2024 年 4 月開始。\n        結論：執委會把廣告主驗證列為具體建議；Meta 若照做，在 Meta 投廣告的業者都會受影響。",
+    "public_impact": "歐盟執委會 12 月 3 日依數位服務法初步認定 Meta 沒有妥善評估與防堵 Facebook、Instagram 上的詐騙廣告，這類廣告在歐盟累積數十億次曝光，常以 AI 生成內容冒充名人。執委會建議 Meta 建立廣告主驗證流程、讓用戶方便大量檢舉，並與銀行等第三方交換可疑訊號。這是初步認定，Meta 可提出答辯；若最終確認違規，最高可罰全球年營收 6%。若 Meta 因此擴大廣告主驗證，使用 Meta 廣告的賣家可能需要補交身分或公司文件；品牌被冒用的賣家，未來檢舉管道可能改善。Meta 目前尚未宣布調整。",
+    "public_action": "① 有投放 Meta 廣告的賣家，先確認企業驗證已完成；② 發現冒用自家品牌的詐騙廣告，保存截圖、廣告網址與日期並向平台檢舉；③ 關注 Meta 是否公布新的廣告主驗證規定，以官方公告為準調整作業。",
+    "sources": [
+      {
+        "name": "歐盟執委會：Commission preliminarily finds Meta in breach of the Digital Services Act（IP/26/2670，12/3）",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2670"
+      },
+      {
+        "name": "Help Net Security：Meta risks hefty EU fine over millions of scam ads（12/4）",
+        "url": "https://www.helpnetsecurity.com/2026/12/04/meta-scam-ads-facebook-instagram-eu-dsa"
+      },
+      {
+        "name": "MediaNama：Meta may breach EU DSA over scam ad risk assessments（12/4）",
+        "url": "https://www.medianama.com/2026/12/223-meta-eu-regulator-preliminary-finding"
+      }
+    ],
+    "color": "#7c3aed"
+  },
+  {
+    "date": "2026-12-07",
+    "type": "daily",
+    "tags": [
+      "平台"
+    ],
+    "title": "【12/4–12/5】荷蘭商品資料商 Icecat 告 OpenAI：稱 GPTBot 每天抓最多 140 萬網址，求償約 €1.55 億",
+    "summary": "Icecat 向阿姆斯特丹法院對 OpenAI 提告，NOS 稱這是荷蘭企業首次告 OpenAI：\n        ① 指控：Icecat 稱 OpenAI 未經授權用其商品資料庫訓練 ChatGPT，侵害著作權與資料庫權。伺服器紀錄顯示 GPTBot 每天存取最多 140 萬個網址，也從 Icecat 客戶的網站抓商品資訊；ChatGPT 能以相同結構重現詳細規格。執行長 Hoogeveen 稱部分資料原本在數位保護機制之後。\n        ② 求償與請求：以過去四年短收的授權費估約 €1.55 億；要求法院命 OpenAI 停止使用與重製、說明 ChatGPT 重現了哪些資料，並把資料從模型移除。\n        ③ Icecat 是誰：整理超過 3,100 萬份商品規格表，供 Bol、Amazon 等網店付費使用（NOS）。\n        ④ 雙方說法：Icecat 稱 OpenAI 先前以美國法與歐盟文字與資料探勘例外回應，並忽略其禁止抓取的指示；OpenAI 向 NOS 表示模型依適用法律開發。\n        ⑤ 學者看法：阿姆斯特丹大學智財教授 Senftleben 認為案子有勝訴機會。\n        結論：爭點是 AI 能不能自由抓取電商商品資料，判決會影響商品內容在 AI 購物工具裡怎麼被使用。",
+    "public_impact": "荷蘭商品資料供應商 Icecat 在阿姆斯特丹法院控告 OpenAI，指其未經授權抓取商品資料庫訓練 ChatGPT，伺服器紀錄顯示 GPTBot 每天存取最多 140 萬個網址，求償約 €1.55 億，並要求停止使用、說明重現了哪些資料及從模型移除。OpenAI 表示模型依適用法律開發。Icecat 的資料供 Bol、Amazon 等網店使用，這起案件的爭點是 AI 能否自由抓取電商商品資料。隨著 AI 購物助理開始推薦商品，品牌的商品規格會怎麼被 AI 引用，已成為賣家需要考慮的事。案件尚未公布開庭日期。",
+    "public_action": "① 有品牌官網的賣家，檢查 robots.txt 對 AI 爬蟲（例如 GPTBot）的設定是否符合自己的策略；② 統一官網、各平台與經銷商頁面的商品規格，避免 AI 引用錯誤資訊；③ 持續關注本案判決，再評估商品內容的授權與開放策略。",
+    "sources": [
+      {
+        "name": "NOS：Voor het eerst sleept Nederlands bedrijf OpenAI voor rechter, eist 155 miljoen",
+        "url": "https://nos.nl/artikel/2641948-voor-het-eerst-sleept-nederlands-bedrijf-openai-voor-rechter-eist-155-miljoen"
+      },
+      {
+        "name": "Ecommerce News Europe：Icecat sues OpenAI over use of ecommerce product data（12/5）",
+        "url": "https://ecommercenews.eu/icecat-sues-openai-over-use-of-ecommerce-product-data"
+      }
+    ],
+    "color": "#0891b2"
+  },
+  {
     "date": "2026-12-04",
     "type": "daily",
     "tags": [
