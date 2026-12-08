@@ -1,5 +1,175 @@
 [
   {
+    "date": "2026-12-08",
+    "type": "daily",
+    "tags": [
+      "稅務"
+    ],
+    "title": "【12/11 ECOFIN】DAC7 擬取消「30 筆」申報門檻、年銷售額門檻 €2,000 升到 €3,000；提案寫 2028/1/1 起適用",
+    "summary": "歐盟財長 12/11 將就 DAC（稅務行政合作指令）改版尋求一般立場，其中放寬平台申報賣家的門檻：\n        ① 現行規則（指令 (EU) 2021/514）：平台要申報每一位商品賣家，除非該賣家一年少於 30 筆交易且銷售額 ≤€2,000；兩個條件都要符合，30 筆 €1 的交易就會被申報。\n        ② 提案內容（執委會 6/24，COM(2026) 308）：刪除 30 筆門檻，金額門檻升到 €3,000。執委會估有 1,000 萬名以上賣家（多為二手個人賣家）不再被申報，平台省下 €6.78 億合規成本；提案另設中央 TIN 驗證工具，稅局與申報平台都能用。\n        ③ 程序：理事會 11/26 公布的 12/11 ECOFIN 暫定議程列入 DAC 改版「一般立場」。稅法須 27 國一致，歐洲議會只提意見，全會表決排在 2027/2/15。\n        ④ 時程：提案條文多處寫「自 [2028/1/1] 適用」，方括號代表日期仍可調整。\n        ⑤ OECD 同步：OECD 12/4 定案的平台申報範本規則也改成 €3,000、取消筆數門檻（Bloomberg Tax、Sky TG24）。\n        結論：門檻決定的是「平台要不要申報這位賣家」，不改變賣家本身的納稅義務。",
+    "public_impact": "歐盟執委會 2026 年 6 月提出的稅務行政合作指令（DAC）改版，將取消 DAC7 平台申報的「一年 30 筆交易」門檻，並把年銷售額門檻從 €2,000 提高到 €3,000。歐盟財長預計 12 月 11 日就此表態，但稅法須 27 國一致通過，提案寫的適用日是 2028 年 1 月 1 日，仍可能調整。OECD 也在 12 月 4 日把範本規則改成同樣的門檻。這項放寬主要讓二手個人賣家不再被申報；年銷售額高於 €3,000 的專業賣家仍會被平台申報。是否被申報，與賣家是否需要繳稅無關。",
+    "public_action": "① 年底前核對平台上登記的稅籍編號（TIN）與 VAT 號碼是否正確，平台會在次年 1 月 31 日前把年度資料送交稅局；② 2028 年前仍適用 30 筆或 €2,000 的現行門檻，小量試賣的新店也可能被申報；③ 留意 12 月 11 日歐盟財長會議結果；④ 在英國銷售的賣家，英國目前仍用 €2,000 與 30 筆的門檻，尚未宣布跟進。",
+    "sources": [
+      {
+        "name": "EUR-Lex：COM(2026) 308 DAC 改版提案（6/24）",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52026PC0308"
+      },
+      {
+        "name": "歐盟理事會：12/11 ECOFIN 暫定議程 CM 5181/1/26 REV 1（11/26）",
+        "url": "https://data.consilium.europa.eu/doc/document/CM-5181-2026-REV-1/en/pdf"
+      },
+      {
+        "name": "執委會稅務總署：稅務簡化方案新聞稿（6/24）",
+        "url": "https://taxation-customs.ec.europa.eu/news/european-commission-proposes-landmark-tax-simplification-package-streamline-compliance-and-boost-2026-06-24_en"
+      },
+      {
+        "name": "The European Post：DAC Recast Tests Tax Unanimity（12/7）",
+        "url": "https://theeuropeanpost.eu/research-analysis/dac-recast-tests-tax-unanimity-ahead-of-the-11-december-ecofin"
+      },
+      {
+        "name": "Female Switch：DAC7 Threshold Rises to €3,000（12/7）",
+        "url": "https://femaleswitch.org/startup-blog/tpost/dac7-threshold-3000"
+      },
+      {
+        "name": "Bloomberg Tax：OECD raises threshold（12/4，付費牆）",
+        "url": "https://news.bloombergtax.com/daily-tax-report-international/oecd-raises-threshold-for-gig-economy-tax-reporting-rules"
+      },
+      {
+        "name": "Sky TG24：Vinted、eBay 門檻 3,000 歐元（12/6）",
+        "url": "https://tg24.sky.it/economia/2026/12/06/vinted-ebay-soglia-fisco-3000-euro"
+      }
+    ],
+    "color": "#0369a1"
+  },
+  {
+    "date": "2026-12-08",
+    "type": "daily",
+    "tags": [
+      "貿易"
+    ],
+    "title": "【11/30 數據、12/7 報導】€3 小包關稅上路三個月，第三國低價包裹件數 −70%；希臘業界估 −50%，平台轉往歐盟倉",
+    "summary": "歐洲經濟社會委員會（EESC）11/30 消費政策對話會公布 €3 關稅的第一批成效，希臘媒體 12/7 跟進：\n        ① 件數（EESC 新聞稿）：荷蘭常駐歐盟代表團海關參事 Heijmann 稱，7/1 上路後頭三個月，Temu、Shein 等第三國平台的低價包裹 −70%，之後持續下降；2025 年進入歐盟約 60 億件、每秒 184 件，海關每百萬件只查得了 65 件。\n        ② 執委會口徑（To Vima）：估計降幅約 60%，正在查部分進口是否改成大宗貨運進歐洲倉。\n        ③ 消費者負擔（BEUC 初步調查，8 國 2,883 人，7–9 月）：43.3% 回報運費外另被收費，平均約 €5、占訂單均價 €43 的 11%；84% 到結帳才看到。\n        ④ 希臘（Kathimerini）：快遞業者資料顯示進口小包 −50%，屬業界估算；11/1 起的 €2 處理費影響尚不明。\n        ⑤ 平台因應（To Vima）：Shein 宣布投資 €5 億擴建波蘭物流樞紐；Temu 目標讓歐洲銷售最高 80% 由歐盟境內賣家本地出貨。\n        結論：希臘電商協會董事 Chatzidakis 指出，小包件數下降不等於進口貨量或貨值同幅下降。",
+    "public_impact": "歐洲經濟社會委員會 11 月 30 日公布，歐盟 7 月 1 日開徵每件 €3 的低價包裹關稅後，頭三個月第三國平台直郵包裹件數下降 70%，執委會估計約 60%，希臘快遞業估計約 50%。11 月 1 日起另有每件申報品項 €2 的處理費，一筆含三個品類的訂單最多多出約 €15。歐洲消費者組織 BEUC 的初步調查發現，43.3% 的消費者在運費之外被另外收費，多數到結帳才看到。同時，部分大型平台正擴建歐盟境內倉庫、提高本地出貨比例，直郵件數下降不等於進口貨量同幅下降。",
+    "public_action": "① 仍從歐盟境外直郵的賣家，用「€3 × 品類數 + €2 × 申報品項數」重算每單成本，並與歐盟境內備貨的成本比較；② 採用含稅交貨（DDP）的賣家，確認商品頁售價已包含關稅與處理費，避免結帳時才加收；③ 留意進口商義務與海關資料平台的實施時程；④ 境外平台擴建歐盟倉後，到貨速度與庫存深度會成為主要競爭點，可提前檢視旺季後的補貨計畫。",
+    "sources": [
+      {
+        "name": "EESC：Low-value parcels entering the EU fell 70%（11/30 會議）",
+        "url": "https://www.eesc.europa.eu/en/news-media/news/low-value-parcels-entering-eu-fell-70-first-three-months-eur-3-customs-duty"
+      },
+      {
+        "name": "To Vima：EU Charges Reshape Online Shopping From China（12/7）",
+        "url": "https://www.tovima.com/finance/eu-charges-reshape-online-shopping-from-china-put-temu-shein-under-pressure"
+      },
+      {
+        "name": "Kathimerini：€3 levy has halved inflow of parcels（12/7）",
+        "url": "https://www.ekathimerini.com/economy/1323547/e3-levy-has-halved-inflow-of-parcels-from-outside-the-eu"
+      },
+      {
+        "name": "Beta Securities 市場日報（12/7）",
+        "url": "https://economicomarkets.gr/beta-sec-daily-report-07-12-2026-market"
+      }
+    ],
+    "color": "#dc2626"
+  },
+  {
+    "date": "2026-12-08",
+    "type": "daily",
+    "tags": [
+      "總經"
+    ],
+    "title": "【12/7】德國 10 月製造業訂單月減 3.1%、內需 −10.5%、消費品 −15.1%；12 月 Sentix 跌到 0.7、五個月低",
+    "summary": "德國統計局與 Sentix 12/7 同日發布，德國第四季開局偏弱：\n        ① 訂單（Destatis 第 423 號新聞稿）：10 月實質訂單月減 3.1%、年減 0.8%；9 月上修為 +4.9%。扣除大單 −5.9%。Reuters 調查原預期 +1%（ceo.com.pl 轉述）。\n        ② 分項：汽車 −7.9%、機械 −8.6%，金屬製品 +30.6% 撐住整體；消費品 −15.1%、中間財 −3.0%、資本財 −1.3%。\n        ③ 內外需：國內訂單 −10.5%，國外 +2.1%（歐元區 −4.3%、區外 +6.6%）；製造業營業額 −1.0%。\n        ④ Sentix 12 月（Anadolu）：歐元區指數 0.7（11 月 2.4、預期 1.9），三連降、7 月以來最低；德國 −7.3、單月跌 4 點，Sentix 點名能源成本、冬季供氣與汽車減產。\n        ⑤ GDP（Eurostat 12/7，ceo.com.pl 轉述）：歐元區 Q3 季增 0.4%，其中庫存貢獻 0.4 個百分點，家庭與政府消費各 0.1、淨出口 −0.2。\n        結論：Q3 成長主要靠庫存，德國內需訂單在 10 月大幅回落。",
+    "public_impact": "德國統計局 12 月 7 日公布，10 月製造業實質訂單月減 3.1%，國內訂單減 10.5%，消費品訂單減 15.1%，汽車與機械訂單分別減 7.9% 與 8.6%。同日 Sentix 投資人信心指數降到 0.7，為 7 月以來最低，德國分項降到 −7.3。Eurostat 數據顯示歐元區第三季 GDP 季增 0.4%，其中庫存貢獻 0.4 個百分點，消費需求貢獻有限。德國內需轉弱，對 2027 年第一季的銷售預估宜保守。",
+    "public_action": "① 規劃 2027 年第一季德國補貨時，以 2026 年第一季實際銷量為基準，不要用旺季成長率推估；② 3C、家電、汽配等品類預先設定 1 月售價底線，因應可能的清庫存降價；③ 留意 12 月 16–17 日歐洲央行會議與 12 月 17 日德國 ifo 指數。",
+    "sources": [
+      {
+        "name": "Destatis：New orders in manufacturing October 2026（第 423 號，12/7）",
+        "url": "https://www.destatis.de/EN/Press/2026/12/PE26_423_421.html"
+      },
+      {
+        "name": "Anadolu：Eurozone investor confidence hits 5-month low（12/7）",
+        "url": "https://www.aa.com.tr/en/economy/eurozone-investor-confidence-hits-5-month-low-as-germany-s-outlook-worsens/4150506"
+      },
+      {
+        "name": "CEO.com.pl：German manufacturing orders fall again（12/7）",
+        "url": "https://ceo.com.pl/en/german-manufacturing-orders-october-2026"
+      },
+      {
+        "name": "CEO.com.pl：Eurostat Q3 GDP 與就業（12/7）",
+        "url": "https://ceo.com.pl/en/poland-gdp-growth-employment-eu-q3-2026"
+      },
+      {
+        "name": "WSJ：German Factory Orders Fell 3.1%（12/7，付費牆）",
+        "url": "https://www.wsj.com/economy/germany-factory-orders-tumbled-in-october-f4a4bb0b"
+      }
+    ],
+    "color": "#ea580c"
+  },
+  {
+    "date": "2026-12-08",
+    "type": "daily",
+    "tags": [
+      "總經"
+    ],
+    "title": "【12/8 BRC】英國 11 月零售年增僅 0.6%、非食品 −1.1%，黑五沒拉動；Barclays 卡消費 +2.6% 低於通膨",
+    "summary": "英國零售聯盟（BRC）與 Barclays 12/8 公布 11 月數據，黑五月份成長低於全年平均：\n        ① BRC-KPMG（11/1–11/28）：總零售年增 0.6%，去年同月 1.4%、10 月 1.5%、近 12 個月平均 1.4%。食品 +2.6%，非食品 −1.1%（近三個月平均 −0.2%）。\n        ② BRC 執行長 Dickinson：黑五優惠不足以撐起 11 月，生活成本讓消費者先買食品；亮點是 GTA VI 上市帶動遊戲，美妝與玩具受惠於提早買聖誕禮物。\n        ③ KPMG：黑五促銷帶動線上消費成長，但升息與能源價格消息壓抑整體消費意願。\n        ④ Barclays 卡消費（10/23–11/19，Reuters）：年增 2.6%，為 2025 年 4 月以來最快，但低於 10 月通膨 3.6%；數位內容與訂閱 +14.3%、五年新高；個人財務信心降到 2025 年 10 月以來最低。\n        ⑤ IGD：1 月能源價格上限大幅調升，2027 年初家庭可支配支出更緊。\n        結論：線上與特定品類有成長，但非食品整體在萎縮。",
+    "public_impact": "英國零售聯盟（BRC）與 KPMG 12 月 8 日公布，11 月總零售銷售年增 0.6%，低於去年同期的 1.4%；食品增 2.6%，非食品減 1.1%。BRC 表示黑五優惠不足以撐起 11 月，消費者優先購買食品；美妝、玩具與遊戲是少數成長的品類。KPMG 指出黑五帶動線上消費成長，但整體消費意願受升息與能源價格壓抑。Barclays 卡消費年增 2.6%，低於 10 月 3.6% 的通膨。英國 1 月能源價格上限調升，2027 年初消費可能更保守。",
+    "public_action": "① 美妝、玩具等成長品類確認庫存能支應到聖誕節前；② 規劃 2027 年 1 月英國定價時，把平台費用與物流成本變化一併試算，優先守住售價；③ 留意 12 月 16 日英國 CPI、12 月 17 日英格蘭銀行會議與 12 月 18 日官方零售數據。",
+    "sources": [
+      {
+        "name": "The Independent（PA）：Black Friday fails to provide boost for retailers（12/8）",
+        "url": "https://www.independent.co.uk/news/business/british-retail-consortium-kpmg-helen-dickinson-b3098443.html"
+      },
+      {
+        "name": "ITV News（PA）：同上（12/8）",
+        "url": "https://www.itv.com/news/2026-12-07/black-friday-fails-to-provide-boost-for-retailers-as-cost-of-living-dominates"
+      },
+      {
+        "name": "Reuters（經 AOL）：UK consumer spending lags inflation（12/8）",
+        "url": "https://www.aol.com/articles/uk-consumer-spending-lags-inflation-000656000.html"
+      },
+      {
+        "name": "City AM：Black Friday falls flat for high streets（12/8）",
+        "url": "https://www.cityam.com/black-friday-falls-flat-as-retail-sales-slow"
+      }
+    ],
+    "color": "#7c3aed"
+  },
+  {
+    "date": "2026-12-08",
+    "type": "daily",
+    "tags": [
+      "平台"
+    ],
+    "title": "【12/7 奧媒】Amazon 奧地利「訂購省」擬 2027 起每次配送收包裹稅 €2.40，目前只收首單；日期未定、待官方確認",
+    "summary": "奧地利包裹稅 10/1 上路（本報 10/2 期），本次進展是 Amazon 據報將取消訂購省（Spar-Abo）的例外：\n        ① 新進展（oe24、KOSMO 12/7）：Amazon 已通知奧地利客戶，2027 年起訂購省的每次配送都要收包裹稅；既有訂閱暫照舊條件，未公布生效日。目前只在首單收一次。\n        ② 現行收法（VOL.AT）：Amazon 每筆訂單收 €2.40（€2 稅額加 20% 增值稅），不論件數；整單退貨才退還。\n        ③ 法源（奧地利財政部 FAQ）：納稅義務人是前一營業年度奧地利境內遠距銷售額超過 €1 億的業者，透過市集的銷售額歸給市集計算；訂閱若分期結算，每個結算期各自產生稅負。\n        ④ 賣家端（AdsMasters 引 Amazon 10/2 Seller News）：適用 FBA 與自發貨，含德法義西英五站寄往奧地利的訂單；持有效 VAT 號的 B2B 訂單除外；由 Amazon 向買家收取並繳納。\n        ⑤ 試算（oe24）：每月配送一次，一年多付 €28.80。\n        結論：訂購省對奧地利買家的折扣吸引力會下降，但 Amazon 尚未公告日期。",
+    "public_impact": "奧地利自 2026 年 10 月 1 日起對大型線上業者的包裹課稅，透過市集的銷售由市集負責繳納。Amazon 目前對寄往奧地利的每筆訂單向買家收取 €2.40（€2 稅額加增值稅），定期訂購（訂購省）只在首單收一次。奧地利媒體 12 月 7 日報導，Amazon 已通知客戶 2027 年起定期訂購的每次配送也會收取，生效日尚未公布。稅由平台向買家收取，賣家費用不受影響，但高頻消耗品的定期訂購吸引力可能下降。",
+    "public_action": "① 有定期訂購商品的賣家，先查寄往奧地利的訂單占比，再決定是否調整；② 奧地利占比高的消耗品，可評估推出多件組合，讓買家拉長配送間隔；③ 在平台正式公告前，視為待確認資訊；④ 留意平台公告的實際生效日。",
+    "sources": [
+      {
+        "name": "oe24：Nach Paketsteuer kommt neuer Kosten-Knall bei Amazon（12/7）",
+        "url": "https://www.oe24.at/a/nach-paketsteuer-kommt-neuer-kosten-knall-bei-amazon-900139895"
+      },
+      {
+        "name": "KOSMO：Amazon-Bestellungen könnten ab 2027 teurer werden（12/7）",
+        "url": "https://www.kosmo.at/amazon-bestellungen-koennten-ab-2027-fuer-diese-kunden-teurer-werden"
+      },
+      {
+        "name": "奧地利財政部：Paketsteuer 摘要與 FAQ",
+        "url": "https://www.bmf.gv.at/themen/steuern/fuer-unternehmen/paketsteuer_kurzdarstellung_und_faqs.html"
+      },
+      {
+        "name": "VOL.AT：Amazon 收 2,40 歐元（10 月）",
+        "url": "https://www.vol.at/paketsteuer-amazon-und-andere-haendler-verlangen-ab-sofort-240-euro/10509386"
+      },
+      {
+        "name": "AdsMasters：Paketsteuer Österreich（引 Amazon 10/2 Seller News）",
+        "url": "https://adsmasters.de/paketsteuer-oesterreich-amazon"
+      }
+    ],
+    "color": "#0891b2"
+  },
+  {
     "date": "2026-12-07",
     "type": "daily",
     "tags": [
