@@ -1,5 +1,167 @@
 [
   {
+    "date": "2026-12-09",
+    "type": "daily",
+    "tags": [
+      "稅務"
+    ],
+    "title": "【12/7 公報】義大利 ViDA 第一階段立法令 227/2026 於 12/22 生效：2027/1/1 起改 OSS、電商與寄售倉規則",
+    "summary": "義大利 12/7 在官方公報刊登 2026 年第 227 號立法令，轉置歐盟 ViDA 指令 (EU) 2025/516 第 2 條：\n        ① 法源與時程（官方公報第 285 號）：立法令日期 11/18，12/22 生效；vatcalc 指出條文適用於 2027/1/1 起的交易。\n        ② 修的是新法典（vatcalc、Cumpostu）：只修改 2027/1/1 起取代舊 VAT 法（D.P.R. 633/1972）的《增值稅統一法典》（D.Lgs. 10/2026）。新法典 171 條，舊法多數條文改了編號。\n        ③ OSS／IOSS 與電商（vatcalc）：釐清市集等電子介面「視同供應商」規則；細化歐盟境內遠距銷售 €10,000 門檻，使用 Union OSS 即視為選擇在目的地國課稅；另調整 OSS 納稅義務時點、OSS／IOSS 登記資料、退稅，以及 IOSS 與小企業免稅制度的關係。\n        ④ 寄售倉（call-off stock）退場：2028/7 起改由「自有貨物移轉 OSS」申報跨國調貨，現行簡化措施 2029/6/30 完全停止。\n        ⑤ 下一步：單一 VAT 登記的主要改革 2028/7/1 適用，義大利還要再立法。\n        結論：2027 年起義大利 VAT 法條編號換新、OSS 細則調整，兩件事同時發生。（OSS 條文細節依 vatcalc 整理，官方條文未逐條核對）",
+    "public_impact": "義大利 12 月 7 日在官方公報刊登 2026 年第 227 號立法令，轉置歐盟 ViDA（數位時代 VAT）指令第一階段，12 月 22 日生效，適用於 2027 年 1 月 1 日起的交易。內容集中在 OSS／IOSS 與電商規則：釐清電子介面「視同供應商」規則、細化 €10,000 遠距銷售門檻的適用方式，並調整 OSS 納稅時點、登記資料與退稅。同一天起，義大利新的《增值稅統一法典》取代 1972 年的舊法，多數條文改了編號。寄售倉簡化措施將在 2029 年 6 月 30 日前完全停止。在義大利有 VAT 登記或使用 OSS 申報的賣家，2027 年 1 月的申報就會碰到這些變動。",
+    "public_action": "① 12 月底前向稅務代理確認 2027 年 1 月份申報已改用新法典與新 OSS 規則；② 自行開立 B2B 發票的賣家，確認發票上引用的免稅或逆向課稅條號是否需要更新；③ 使用寄售倉制度把貨放在義大利客戶倉的賣家，提早規劃 2029 年 6 月 30 日前的轉換；④ €10,000 遠距銷售門檻本身沒有改變，不需要因此調整登記。",
+    "sources": [
+      {
+        "name": "義大利官方公報：D.Lgs. 18 novembre 2026, n. 227（GU 第 285 號，12/7）",
+        "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.codiceRedazionale=26G00245&amp;atto.dataPubblicazioneGazzetta=2026-12-07&amp;elenco30giorni"
+      },
+      {
+        "name": "vatcalc：Italy adopts ViDA 2027 reforms（12/8）",
+        "url": "https://www.vatcalc.com/italy/italy-vida-implementation-2027-to-2030"
+      },
+      {
+        "name": "Pietro Cumpostu：Testo unico IVA 2027 條號對照表（12/8）",
+        "url": "https://pietrocumpostu.com/it/guide/testo-unico-iva-2027-tabella-raccordo"
+      }
+    ],
+    "color": "#0369a1"
+  },
+  {
+    "date": "2026-12-09",
+    "type": "daily",
+    "tags": [
+      "合規"
+    ],
+    "title": "【12/8 執委會】AWS 與 Azure 被列 DMA「守門人」：6 個月內須合規，Amazon 表示將上訴歐盟法院",
+    "summary": "執委會 12/8 首度把雲端服務納入《數位市場法》（DMA）守門人：\n        ① 決定（執委會 DMA 網站）：AWS 與 Microsoft Azure 是歐盟最大兩家雲端業者、企業觸及客戶的重要門戶。兩者未達 DMA 量化門檻，是走「質性調查」認定；調查 2025/11/18 啟動，2026/6/25 提出初步看法。\n        ② 時程：兩家有 6 個月讓 AWS、Azure 符合 DMA 義務；另一項「現行義務是否足以處理雲端問題」的市場調查仍在進行，荷蘭 ACM 參與聯合調查。\n        ③ Amazon 回應（CNBC、FAZ）：副總法務長 Andrew DeVore 稱，指定恐抑制歐洲需要的基礎建設投資、提高歐洲企業成本，將向歐盟法院上訴；Microsoft 批評執委會忽略 Google Cloud。\n        ④ 市占（CNBC 引 Statista）：今年 Q1 全球 AWS 28%、Azure 21%、Google Cloud 14%。\n        ⑤ 下一步（TNW）：競爭執委 Ribera 研議把 DMA 互通性義務延伸到雲端；違反 DMA 最高罰全球營業額 10%。\n        結論：Amazon 在 DMA 下的守門人服務，從 2023 年的零售市集擴大到雲端。",
+    "public_impact": "歐盟執委會 12 月 8 日依《數位市場法》把 Amazon Web Services（AWS）與 Microsoft Azure 列為雲端服務「守門人」，兩家須在 6 個月內符合相關義務，重點是讓企業更容易轉換或同時使用不同雲端供應商。Amazon 表示將向歐盟法院上訴。這項決定針對雲端服務，不改變 Amazon 商店的賣家規則；Amazon 的零售市集早在 2023 年就已被列為守門人。執委會的雲端市場調查仍在進行，競爭執委也表示會有更多數位市場調查。",
+    "public_action": "① 看到「Amazon 被歐盟列管」的消息時，先分清楚是雲端服務還是商店服務，這次只涉及雲端；② 使用雲端型 ERP 或廣告工具的賣家，可留意供應商是否因新規提供更方便的資料轉移選項；③ 留意 2027 年 6 月的合規期限與上訴結果。",
+    "sources": [
+      {
+        "name": "歐盟執委會：Commission designates Amazon's and Microsoft's cloud services under the DMA（12/8）",
+        "url": "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en"
+      },
+      {
+        "name": "CNBC：Amazon, Microsoft ordered to comply with EU's gatekeeper rules（12/8）",
+        "url": "https://www.cnbc.com/2026/12/08/amazon-microsoft-eu-tech-gatekeeper-rules.html"
+      },
+      {
+        "name": "Reuters（12/8，付費牆）",
+        "url": "https://www.reuters.com/world/amazon-microsoft-ordered-comply-with-eus-big-tech-gatekeeper-rules-2026-12-08"
+      },
+      {
+        "name": "FAZ 商業即時：EU stuft Cloud-Dienste als Gatekeeper ein（12/8）",
+        "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-vw-kappt-prognose-faz-200452404.html"
+      },
+      {
+        "name": "The Next Web：Ribera promises more DMA investigations（12/8）",
+        "url": "https://thenextweb.com/news/ribera-cloud-interoperability-more-investigations"
+      },
+      {
+        "name": "Greenpeace EU：EU curbs Amazon's and Microsoft's power in cloud market（12/8）",
+        "url": "https://www.greenpeace.org/eu-unit/issues/democracy-europe/48595/eu-curbs-amazons-and-microsofts-power-in-cloud-market"
+      }
+    ],
+    "color": "#dc2626"
+  },
+  {
+    "date": "2026-12-09",
+    "type": "daily",
+    "tags": [
+      "貿易"
+    ],
+    "title": "【12/9 預計公布】執委會 DiversifyEU 草案：835 項依賴品、近半與中國相關，擬用關稅、配額、最低價降依賴",
+    "summary": "Bloomberg 12/7 披露草案，Reuters 12/8 報導執委會將於 12/9 公布降低關鍵物資依賴的方案：\n        ① 依賴盤點（Yahoo Finance、BigGo 引 Bloomberg 草案）：835 項產品高度依賴境外供應、約占歐盟進口 16%，近半來源與中國相關。\n        ② 工具：對「高風險供應商」可用關稅、配額、最低價與出口限制；BigGo 轉述草案另設緊急反制機制，執委會可不經會員國表決啟動，只有條件多數反對才能擋下。\n        ③ 順序：先與會員國、企業訂各產業分散計畫（投資、研發、聯合採購），必要時才動用貿易工具。第一波鎖定永久磁鐵與太陽能、儲能用逆變器；後續考慮鋰電池、人造鑽石、晶片設計軟體、港口起重機、化學品、成熟製程晶片、濃縮鈾與鎳。\n        ④ 背景（Yahoo Finance）：2025 年歐盟對中國出口 €2,000 億、進口 €5,600 億，逆差 €3,600 億。\n        結論：目前內容出自草案，名稱與措施在正式公布前可能調整；對消費品的直接影響，要看最後清單。",
+    "public_impact": "據 Bloomberg 與 Reuters 報導，歐盟執委會預計 12 月 9 日公布名為 DiversifyEU 的方案，降低對高風險境外供應商的依賴。草案盤點出 835 項高度依賴境外供應的產品，約占歐盟進口 16%，近半來源與中國相關，可用的工具包括關稅、配額、最低價與出口限制。第一波鎖定永久磁鐵與太陽能、儲能用逆變器，鋰電池列在後續考慮的清單。程序上會先訂產業分散計畫，必要時才動用貿易工具，因此短期內不會直接出現新關稅。內容仍是草案，正式公布前可能調整。",
+    "public_action": "① 銷售電源、儲能、太陽能相關產品的賣家，留意正式清單與後續措施，評估供應鏈集中在單一來源的風險；② 非中國產製的賣家，可先備妥產地證明，未來若有差別措施可以佐證；③ 在正式文件公布前，不要依草案內容調整定價或採購。",
+    "sources": [
+      {
+        "name": "Reuters：EU plans to curb reliance on China for critical supplies（12/8，付費牆）",
+        "url": "https://www.reuters.com/world/china/eu-plans-curb-reliance-china-critical-supplies-2026-12-08/"
+      },
+      {
+        "name": "Bloomberg：EU to Launch Tariff, Export Curb Plan（12/7，付費牆）",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-07/eu-to-launch-tariff-export-curb-plan-to-break-china-dependence"
+      },
+      {
+        "name": "Yahoo Finance：Europe Is Pulling the Kill Switch on Chinese Imports（12/8）",
+        "url": "https://finance.yahoo.com/economy/policy/articles/europe-pulling-kill-switch-chinese-162312332.html"
+      },
+      {
+        "name": "Table.Briefings：DiversifyEU（12/8，付費牆）",
+        "url": "https://table.media/en/china/news/diversifyeu-brussels-plans-tariffs-and-export-restrictions"
+      },
+      {
+        "name": "SCMP：How Europe's free traders turned into China hawks（12/8）",
+        "url": "https://www.scmp.com/news/china/diplomacy/article/3377231/great-reversal-how-europes-free-traders-turned-china-hawks"
+      },
+      {
+        "name": "BigGo Finance：轉述 Bloomberg 草案細節（12/7）",
+        "url": "https://finance.biggo.com/news/3bed51c2-1591-452e-83cd-75df2f67a6e8"
+      }
+    ],
+    "color": "#ea580c"
+  },
+  {
+    "date": "2026-12-09",
+    "type": "daily",
+    "tags": [
+      "總經"
+    ],
+    "title": "【12/8 Destatis】德國 10 月生產月減 2.8%、遠差於預期 −0.1%：汽車 −12.3%、消費品 −3.1%",
+    "summary": "繼 12/7 訂單 −3.1% 之後，德國統計局 12/8 公布的 10 月生產同樣大跌：\n        ① 整體（Destatis 第 426 號新聞稿）：生產（含能源、營建）月減 2.8%、年減 2.4%；9 月上修為 +1.2%，三個月比較 −0.1%。\n        ② 預期落差（WSJ、investingLive）：市場預期 −0.1%。Anadolu 稱生產指數降到 2020 年 5 月以來最低。\n        ③ 分項：汽車 −12.3%（9 月 +16.6%）、能源 −5.3%、金屬製品 −4.7%，機械 +2.5%；扣除能源與營建的工業生產 −3.0%，其中資本財 −4.4%、消費品 −3.1%、中間財 −1.0%；營建 −1.2%。\n        ④ 能源密集產業：月減 1.1%、年減 2.8%。\n        ⑤ 時點（WSJ）：數據在下週 ECB 決策前公布，WSJ 指能源成本與利率持續壓著產業。\n        結論：訂單與生產同月轉弱，德國第四季開局偏弱。",
+    "public_impact": "德國統計局 12 月 8 日公布，10 月生產月減 2.8%，遠差於市場預期的 −0.1%，年減 2.4%；汽車業月減 12.3%，消費品生產 −3.1%。前一天公布的 10 月訂單也月減 3.1%。製造業是德國就業與所得的核心，加上消費者信心偏弱，德國站 2027 年第一季的需求不宜用今年旺季的成長外推。歐洲央行 12 月 16–17 日開會，工業疲弱與通膨並存，歐元走勢對以歐元收款的賣家會有影響。",
+    "public_action": "① 德國站 2027 年第一季補貨以保守情境估算；② 3C、家電類賣家預留 1–2 月的促銷預算，因應旺季後可能出現的清庫存價格競爭；③ 留意 12 月 16–17 日歐洲央行會議與 12 月 17 日德國 ifo 景氣指數。",
+    "sources": [
+      {
+        "name": "Destatis：第 426 號新聞稿 Produktion im Oktober 2026（12/8）",
+        "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_426_421.html"
+      },
+      {
+        "name": "Reuters（12/8，付費牆）",
+        "url": "https://www.reuters.com/markets/europe/german-industrial-output-falls-more-than-expected-october-2026-12-08"
+      },
+      {
+        "name": "WSJ（12/8，付費牆）",
+        "url": "https://www.wsj.com/economy/global/german-industrial-production-slumps-ahead-of-ecb-rate-call-1662016e"
+      },
+      {
+        "name": "investingLive（12/8）",
+        "url": "https://investinglive.com/news/german-industry-struggles-to-turn-the-corner-as-output-slumps-in-october"
+      },
+      {
+        "name": "Anadolu 稿（usmuslims 轉載，12/8）",
+        "url": "https://www.usmuslims.com/germanys-industrial-output-sinks-2-8-in-october-steepest-decline-in-14-385959h.htm"
+      }
+    ],
+    "color": "#7c3aed"
+  },
+  {
+    "date": "2026-12-09",
+    "type": "daily",
+    "tags": [
+      "物流"
+    ],
+    "title": "【12/8】Amazon 法國第 11 座配送中心 Illiers-Combray 啟用：投資逾 €1.5 億，2027 年底前再開 2 座",
+    "summary": "法國勞動部長 Farandou 12/8 出席 Amazon 法國新配送中心啟用：\n        ① 規模（business-times、le28）：位於 Eure-et-Loir 省 A11 高速公路旁，投資逾 €1.5 億，由機器人把貨架送到揀貨員；目前 1,250 人（750 名以上正職加 500 名旺季臨時工），目標正職 1,000 人。\n        ② 2026 年第三座：繼 Colombier-Saugnieu（羅訥省）、Beauvais（瓦茲省）之後；2027 年底再開 Ensisheim（上萊茵省）與 Derval（大西洋岸羅亞爾省），屬 Amazon 2026 年宣布的法國逾 €150 億投資計畫。\n        ③ 區域：中央－羅亞爾河谷大區第 4 座（Saran、Gidy、Ormes 之後），Amazon 自 2010 年在該區投資逾 €40 億。\n        ④ 政治面（Challenges）：媒體以「國家是否補貼 Amazon 設倉」追問部長，內文在付費牆後未讀到。\n        結論：business-times 轉述 Amazon 說法，新倉讓商品更靠近消費者、縮短到貨時間。Amazon 官方新聞稿本報未取得。",
+    "public_impact": "Amazon 12 月 8 日在法國 Eure-et-Loir 省 Illiers-Combray 啟用第 11 座配送中心，法國勞動部長出席。據當地媒體報導，投資逾 €1.5 億，採機器人揀貨，目前約 1,250 名員工。這是 Amazon 法國今年啟用的第三座配送中心，另有兩座預計 2027 年底在上萊茵省與大西洋岸羅亞爾省啟用。法國站的倉儲網絡持續擴充，有利縮短到貨時間；但個別賣家的入倉限制仍依自身帳號的容量上限計算。",
+    "public_action": "① 評估法國站的賣家，可把倉儲網絡擴充當作長期因素，但以實際入倉容量與銷售數據做決定；② 已在法國備貨的賣家，旺季後檢視各品項的到貨時效與庫存周轉；③ 新倉資訊以 Amazon 官方公告為準。",
+    "sources": [
+      {
+        "name": "Business Times：Amazon Illiers-Combray 11e centre（12/8）",
+        "url": "https://business-times.fr/amazon-illiers-combray-inauguration-centre-distribution-1000-emplois"
+      },
+      {
+        "name": "le28：le ministre du Travail inaugure le nouveau géant Amazon（12/8）",
+        "url": "https://www.le28.tv/actualite/illiers-combray-le-ministre-du-travail-inaugure-le-nouveau-geant-amazon-aux-1250-emplois"
+      },
+      {
+        "name": "Challenges：L'État soutient-il financièrement les entrepôts Amazon ?（12/8，付費牆）",
+        "url": "https://www.challenges.fr/economie/letat-soutient-il-financierement-linstallation-dentrepots-amazon-en-france-la-reponse-du-ministre-du-travail_647480"
+      }
+    ],
+    "color": "#0891b2"
+  },
+  {
     "date": "2026-12-08",
     "type": "daily",
     "tags": [
