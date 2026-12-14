@@ -1,5 +1,151 @@
 [
   {
+    "date": "2026-12-14",
+    "type": "daily",
+    "tags": [
+      "合規"
+    ],
+    "title": "【12/10 提案條文】《歐洲產品法》另設歐盟市場監督費：境外遠距銷售每件收固定金額，經遠距銷售海關倉進口費率較低",
+    "summary": "進展：12/11 期報導上架前核對；12/11–12/13 律所與產業媒體點出提案裡的收費條款，本期核對原文：\n        ① 誰付、怎麼收（提案第 112 條）：從第三國經遠距銷售進入歐盟市場的商品，按每件收固定金額；由放行地海關連同關稅債務收取，至少每月繳一次，不退還。付款人是關稅債務人，即進口商；遠距銷售則是「遠距銷售進口商」。\n        ② 兩種費率（第 112 條、Freshfields）：從遠距銷售專用海關倉放行的商品費率較低，個別包裹直寄消費者的較高。\n        ③ 金額未定（提案說明、Modaes）：法規通過後由施行法訂定，上限是境外商品比境內商品多出的監管成本；每 5 年檢討，並有年度調整機制。\n        結論：還要經歐洲議會與理事會，但「直郵比先進歐盟倉貴」的設計已寫進條文。",
+    "public_impact": "歐盟執委會 12/10 提出的《歐洲產品法》除了上架前核對產品護照，還設了「歐盟市場監督費」：從第三國經遠距銷售進入歐盟市場的商品，按每件收固定金額，由海關連同關稅一起收取，付款人是進口商或遠距銷售進口商；從遠距銷售專用海關倉放行的商品費率較低。金額尚未決定，要等法規通過後由施行法訂定，上限是境外商品多出的監管成本。提案仍需歐洲議會與理事會通過，但方向和 €3 小包關稅一致，直寄消費者的成本可能高於先把貨備到歐盟倉。",
+    "public_action": "① 從歐盟境外直寄消費者的賣家，先估算直郵訂單占比；② 比較直郵與歐盟倉備貨的總成本，納入未來可能的每件監督費；③ 在金額公布前不要依傳聞調價；④ 留意歐洲議會、理事會審議與施行法草案。",
+    "sources": [
+      {
+        "name": "執委會提案原文 COM(2026) 1184 第 112 條與立法說明（PDF）",
+        "url": "https://single-market-economy.ec.europa.eu/document/download/d2a8f392-f39b-422a-8ff0-fe4a551a0eea_en?filename=COM_2026_1184_1_EN_ACT_part1_v11.pdf"
+      },
+      {
+        "name": "Freshfields：How the proposed 'European Product Act' would overhaul the NLF（12/11）",
+        "url": "https://www.freshfields.com/en/our-thinking/blogs/risk-and-compliance/product-risks-today-how-the-proposed-european-product-act-would-overhaul-the-n-102oeim"
+      },
+      {
+        "name": "Modaes：EU Mulls Additional E-Commerce Fee to Tighten Checks on Non-EU Parcels（12/13）",
+        "url": "https://www.modaes.com/global/markets/brussels-proposes-another-tax-on-non-eu-e-commerce-to-strengthen-controls"
+      }
+    ],
+    "color": "#0369a1"
+  },
+  {
+    "date": "2026-12-14",
+    "type": "daily",
+    "tags": [
+      "平台"
+    ],
+    "title": "【12/9 ACM】荷蘭 bol 承諾案定案：4.33 萬賣家可取得搜尋與廣告曝光數據，買家框規則多數 12/31 前改完",
+    "summary": "荷蘭消費者與市場管理局（ACM）12/9 把 bol 的承諾定為具約束力的決定，結束 2024 年 2 月起的調查：\n        ① 不罰款（ACM、ppc.land）：未認定 bol 有支配地位或違法，但指出競爭風險；承諾有效 2 年、可延長，不遵守可罰。\n        ② 買家框（ppc.land 引決定書）：幾乎所有購買都落在買家框。bol 自營曾被預設給最佳評價分、自家物流表現未計入。承諾改為客觀、不歧視分配：品質分拿掉賣家評價、送達承諾改用物流主檔資料、付費會員優惠對所有賣家同條件開放，多數 12/31 前完成，交寄評分 2027/3/31。\n        ③ 數據（ppc.land 引承諾第 19 條）：賣家可取得搜尋次數、點擊、點擊率、商品瀏覽、廣告曝光、平均捲動深度與點擊位置；自營不得用賣家報價數據強化自身。\n        ④ 規模（決定書，截至 3/31）：6,300 萬件商品、4.33 萬賣家、每月 2,600 萬活躍用戶。\n        結論：荷比最大市集的排名與數據規則，改由主管機關訂底線。",
+    "public_impact": "荷蘭消費者與市場管理局 12/9 把荷比最大市集 bol 的承諾定為具約束力的決定。bol 不被罰款，但要讓買家框分配客觀、不歧視：賣家評價移出品質分、送達承諾改用實際物流資料、付費會員優惠開放給所有賣家，多數在 12/31 前完成。賣家將能取得搜尋次數、點擊、點擊率、商品瀏覽與廣告曝光等數據，bol 自營業務不得用賣家報價數據強化自身。對在荷比經營的賣家，bol 的排名規則與數據透明度改善，關鍵字與廣告規劃可參考的資料變多。",
+    "public_action": "① 在 bol 銷售的賣家，1 月起檢查賣家後台是否出現新的搜尋與廣告曝光數據；② 重新檢查送達承諾與截單時間設定，改制後會影響買家框；③ 有多平台經營的賣家，可用 bol 的荷語關鍵字數據調整其他平台的荷語商品資料。",
+    "sources": [
+      {
+        "name": "ACM：ACM accepteert toezeggingen bol（12/9）",
+        "url": "https://www.acm.nl/nl/publicaties/acm-accepteert-toezeggingen-bol-om-consumenten-en-verkopers-beter-te-beschermen"
+      },
+      {
+        "name": "ACM：Toezeggingsbesluit bol（決定書，12/9）",
+        "url": "https://www.acm.nl/nl/publicaties/toezeggingsbesluit-bol"
+      },
+      {
+        "name": "PPC Land：Bol must open search and ad data to 43,300 sellers after ACM probe（12/12）",
+        "url": "https://ppc.land/bol-must-open-search-and-ad-data-to-43-300-sellers-after-acm-probe"
+      },
+      {
+        "name": "Wonen360：ACM dwingt eerlijker speelveld op bol af（12/11）",
+        "url": "https://www.wonen360.nl/article/9901767/acm-dwingt-eerlijker-speelveld-op-bol-af-koopblok-en-prijzen-op-de-schop"
+      }
+    ],
+    "color": "#dc2626"
+  },
+  {
+    "date": "2026-12-14",
+    "type": "daily",
+    "tags": [
+      "總經"
+    ],
+    "title": "【12/13 FT 分析】歐元區 10 月電腦、筆電、平板價格年增 13.4%、義大利 30.8%；IDC 估第四季全球 PC 均價 +34.8%",
+    "summary": "AI 資料中心搶記憶體，消費電子從「年年變便宜」轉為漲價：\n        ① 歐元區（Eurostat HICP）：10 月「電腦、筆電與平板」年增 13.4%，整體通膨 4.0%；1 月還是年減 2.6%、6 月 +3.8%。各國：義大利 +30.8%、荷蘭 +15.6%、德國 +14.7%、西班牙 +13.9%、法國 +4.1%。\n        ② 其他市場（FT 經 Luxembourg Times、MLQ）：美國電腦與周邊 11 月年增 10.5%，加拿大 10.8%，英國近 8%，都是現行序列約十年來最大，且都超過整體通膨兩倍。\n        ③ 價格與出貨展望（IDC）：第四季全球 PC 均價年增 34.8%、消費款 +27.8%，2027 年再升 15.7%；記憶體供給緊到 2027 年，2028 下半年才緩解。PC 出貨 2026 年 −13.9%、2027 年再 −11.2%。\n        結論：漲價來自供給面成本，不是需求轉強；銷量在縮。",
+    "public_impact": "AI 資料中心大量吸收記憶體產能，消費電子價格反轉上漲。Eurostat 資料顯示，歐元區 10 月電腦、筆電與平板價格年增 13.4%，是整體通膨 4.0% 的三倍多；義大利 +30.8%、荷蘭 +15.6%、德國 +14.7%、西班牙 +13.9%、法國僅 +4.1%。IDC 估第四季全球 PC 均價年增 34.8%、2027 年再漲 15.7%，但出貨 2027 年將再減 11.2%。3C 賣家調價有市場背景，但需求正在縮小，各國漲幅差異也很大。",
+    "public_action": "① 3C 與電腦週邊賣家比較自身成本漲幅與各國售價漲幅，重新設定 Q1 售價；② 補貨以近期實際銷速為準，避免照去年同期放量；③ 各國分開比價，不要用同一價格套用所有歐洲市場；④ 留意 12/17 歐元區 11 月通膨終值。",
+    "sources": [
+      {
+        "name": "Eurostat：HICP 各項目年增率（prc_hicp_minr，CP08131）",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table?lang=en"
+      },
+      {
+        "name": "Luxembourg Times（FT 分析）：AI boom drives record rise in computer prices（12/13）",
+        "url": "https://www.luxtimes.lu/businessandfinance/ai-boom-drives-record-rise-in-computer-prices/166070801.html"
+      },
+      {
+        "name": "MLQ：Computer prices rise 10.5% in the US and 13.4% in the euro area（12/13）",
+        "url": "https://mlq.ai/news/us-computer-prices-are-up-105-in-a-year-software-and-accessories-25"
+      },
+      {
+        "name": "IDC：Smartphones and PCs forecast to drop by double digits in 2027",
+        "url": "https://www.idc.com/resource-center/blog/smartphones-and-pcs-forecast-to-drop-by-double-digits-in-2027/"
+      }
+    ],
+    "color": "#ea580c"
+  },
+  {
+    "date": "2026-12-14",
+    "type": "daily",
+    "tags": [
+      "總經"
+    ],
+    "title": "【12/11 ONS】英國 10 月 GDP 零成長、低於預期 +0.1%；BofA 仍押 BoE 12/17 以 5 比 4 升到 4.25%",
+    "summary": "進展：12/11 期 Reuters 調查多數預期 BoE 維持；GDP 公布後，投行與市場仍押升息：\n        ① GDP（ONS 12/11）：10 月月增 0%，市場預期 +0.1%，9 月 +0.2%；服務業 −0.1%，抵銷生產 +0.3%、營建 +0.7%。最大拖累是汽車買賣與維修 −4.6%。近三個月 +0.6%，連 10 期成長。\n        ② 結構（ONS、BBC）：AI 相關服務近三個月成長 2.2%，其他服務僅 0.4%。KPMG 認為成長在失速，通膨將破 4%、房貸轉高利率、招聘疲弱，家庭支出會放慢。\n        ③ BoE（BofA 12/12、BBC、Bloomberg）：BofA 預期 12/17 以 5 比 4 升 1 碼到 4.25%、2027 年 3 月再到 4.50%；BBC 稱投資人押 11 月後再升一次；Bloomberg 預期 ECB、BoE、日銀同週升息。\n        結論：成長放緩、利率續升，英國 Q1 消費兩面受壓。",
+    "public_impact": "英國統計局 12/11 公布 10 月 GDP 零成長，低於預期的 0.1%；服務業小跌 0.1%，最大拖累是汽車買賣與維修，但近三個月仍成長 0.6%，主要靠 AI 相關服務。通膨預計破 4%、房貸轉高利率與能源帳單上漲，家庭支出可能放慢。Bank of America 仍預期英國央行 12/17 以 5 比 4 升息到 4.25%，市場也押升息。英國市場 Q1 一般消費需求宜保守估計；若升息，英鎊可能偏強。",
+    "public_action": "① 英國站 Q1 一般消費品備貨保守，等 12/17 決議再調整；② 英鎊回款分批換匯；③ 留意 12/16 英國 11 月 CPI、12/17 央行決議、12/18 11 月零售數據。",
+    "sources": [
+      {
+        "name": "ONS：GDP monthly estimate, UK: October 2026（12/11）",
+        "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/october2026"
+      },
+      {
+        "name": "BBC：UK economy stalls in October but overall growth robust（12/11）",
+        "url": "https://www.bbc.com/news/articles/c34gnyrvexzpo"
+      },
+      {
+        "name": "Yahoo Finance：Bank of America Expects Bank of England to Raise Interest Rates to 4.25% in December（12/12）",
+        "url": "https://finance.yahoo.com/economy/policy/articles/bank-america-expects-bank-england-110000158.html"
+      },
+      {
+        "name": "Bloomberg：ECB, BOE, BOJ Rate Hikes to Complete G-7 Sweep in Finale of 2026（12/12，付費牆）",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-12/ecb-boe-boj-rate-hikes-to-complete-g-7-sweep-in-finale-of-2026"
+      }
+    ],
+    "color": "#7c3aed"
+  },
+  {
+    "date": "2026-12-14",
+    "type": "daily",
+    "tags": [
+      "貿易"
+    ],
+    "title": "【12/13 邁阿密】歐盟領袖與習近平會談：要求市場准入、公平競爭、供應鏈「具體而持久成果」，未宣布新協議",
+    "summary": "G20 峰會（12/14–12/15，邁阿密）前一天，Costa 與 von der Leyen 會見習近平：\n        ① 會後說明（歐洲理事會聯合說明，經 France 24、Kyiv Post 引述）：肯定雙邊貿易與投資對話有進展，但強調要「盡快轉成具體而持久的成果，特別是市場准入、公平競爭環境與可靠供應鏈」；指出存在貿易失衡、要求更平衡的夥伴關係，並要中方支持烏克蘭「可信的和平路徑」。\n        ② 背景（Bloomberg、France 24）：這是 2025 年 7 月北京峰會後雙方首次會面；習近平同日也見了德國總理 Merz。歐盟本月剛提出含緊急進口限制的反制工具；10 月貿易執委 Šefčovič 赴北京談判，避免全面貿易戰。\n        結論：沒有新的關稅或市場准入協議，歐盟維持「邊談、邊備工具」的雙軌。",
+    "public_impact": "歐洲理事會主席 Costa 與執委會主席 von der Leyen 12/13 在邁阿密 G20 峰會前會見習近平，肯定雙邊貿易對話有進展，但要求盡快在市場准入、公平競爭與可靠供應鏈上做出具體成果，並指出貿易失衡。會談沒有宣布新的關稅或市場准入協議，短期對進口成本沒有直接影響；但歐盟本月已提出緊急進口限制等反制工具，若談判沒有成果，針對特定中國製品的措施仍可能上路。",
+    "public_action": "① 本次會談無具體措施，不需調整定價或備貨；② 使用中國零件比例高的電池、磁鐵、逆變器類商品，持續評估替代來源；③ 備妥原產地與主要零件來源文件；④ 留意 G20 成果文件與 12/17–12/18 歐盟峰會。",
+    "sources": [
+      {
+        "name": "歐洲理事會：Joint read-out following their meeting with President Xi Jinping（12/13，自動抓取被擋，引文經 France 24、Kyiv Post 核對）",
+        "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/13/joint-read-out-from-president-antonio-costa-and-president-ursula-von-der-leyen-following-their-meeting-with-president-xi-jinping-miami-13-december-2026/"
+      },
+      {
+        "name": "France 24：EU leaders press Xi for 'tangible and lasting' trade results（12/14）",
+        "url": "https://www.france24.com/en/americas/20261214-eu-xi-trade-g20-summit"
+      },
+      {
+        "name": "Kyiv Post：EU Calls on China to Support 'Credible' Path to Peace in Xi Meeting（12/13）",
+        "url": "https://www.kyivpost.com/post/92854"
+      },
+      {
+        "name": "Bloomberg：China-EU Trade Tensions in Focus as Xi, Brussels Chiefs Meet（12/14，付費牆）",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-14/xi-holds-talks-with-eu-chiefs-as-brussels-toughens-trade-stance"
+      }
+    ],
+    "color": "#0891b2"
+  },
+  {
     "date": "2026-12-11",
     "type": "daily",
     "tags": [
@@ -2601,428 +2747,6 @@
       {
         "name": "Euronews：France and Germany near deal on De Cos for ECB top job（11/13）",
         "url": "https://www.euronews.com/2026/11/13/france-and-germany-near-deal-on-de-cos-for-ecb-top-job-as-eu-confirms-two-candidates"
-      }
-    ],
-    "color": "#0891b2"
-  },
-  {
-    "date": "2026-11-13",
-    "type": "daily",
-    "tags": [
-      "總經"
-    ],
-    "title": "【11/12 Reuters 調查】71 位經濟學家全數預期 ECB 12 月升息到 2.75%：25 人看 2027 年 Q1 再升，通膨預估上修到 3.1%",
-    "summary": "12 月升息已近乎定案，市場分歧轉到「升完之後還有沒有」：\n        ① 調查結果（Reuters，11/10–11/12 調查）：71 位經濟學家全數預期 ECB 12 月把存款利率升到 2.75%，這會是今年 6 月、9 月之後第三次升息，利率將高於 ECB 估計的中性區間 1.75%–2.50%。46 人認為 2.75% 是本輪高點，25 人預期 2027 年第一季再升一次；市場則定價到明年底再升 2–3 次。\n        ② 預測上修（Reuters、FXStreet）：通膨預估 2026 年平均 3.1%、2027 年 2.8%（上月為 3.0%、2.6%），至少到 2027 年 Q2 維持在目標兩倍左右；核心通膨 10 月 2.2%，預估本季平均 2.6%、下季 2.8%。成長預估同步上修到 2026 年 1.1%、2027 年 1.3%。\n        ③ 官員表態（Reuters，11/10）：首席經濟學家 Lane 接受 Bloomberg 訪問時說，若 12 月資訊與現在相同，「升息是審慎的做法」，並稱「通膨高峰還沒到」。\n        ④ 風險：Nordea 指油價近幾週跌逾 20% 有誤導性，天然氣庫存偏低，冷冬可能讓氣價再飆；Wellington Management 認為工會會要求加薪追回約 2% 的實質所得損失。\n        結論：融資成本在旺季後仍會往上，2027 年上半年是否再升取決於冬季能源價格。",
-    "public_impact": "Reuters 11 月 10 日至 12 日調查的 71 位經濟學家全數預期，歐洲央行 12 月將存款利率升到 2.75%，為今年第三次升息，其中 25 人預期 2027 年第一季再升一次。經濟學家把 2026、2027 年通膨預估上修到 3.1% 與 2.8%，至少到 2027 年第二季維持在 2% 目標的兩倍左右。對賣家而言，存貨融資與週轉成本會在旺季後繼續上升；消費者實質所得受壓，2027 年上半年非必需品類的需求可能更依賴促銷。冬季天然氣價格是是否再升息的主要變數。",
-    "public_action": "① 黑五後補貨量大的賣家，用較高的利率重算第一季融資成本，避免過量囤貨；② 進入新站點時先以小批量試水，降低資金占用；③ 2027 年報價做匯率壓力測試，不要假設歐元持續走強；④ 追蹤 12 月歐洲央行會議、歐元區 11 月通膨初值與冬季天然氣價格。",
-    "sources": [
-      {
-        "name": "Reuters：ECB set for last rate hike in December but inflation risks keep door open for one more（11/12）",
-        "url": "https://www.reuters.com/world/ecb-set-last-rate-hike-december-inflation-risks-keep-door-open-one-more-2026-11-12"
-      },
-      {
-        "name": "FXStreet：Economists agree: ECB will hike rates to 2.75% in December（11/12）",
-        "url": "https://www.fxstreet.com/news/economists-agree-ecb-will-hike-rates-to-275-in-december-reuters-poll-shows-202611121202"
-      },
-      {
-        "name": "Reuters via Yahoo Finance：ECB may need to hike in Dec, chief economist says（11/10）",
-        "url": "https://finance.yahoo.com/economy/policy/articles/ecb-may-hike-dec-chief-085849872.html"
-      }
-    ],
-    "color": "#0369a1"
-  },
-  {
-    "date": "2026-11-13",
-    "type": "daily",
-    "tags": [
-      "稅務"
-    ],
-    "title": "【11/12】€2 處理費上路兩週：匈牙利調查三分之二網購族已改變習慣、29% 停用亞洲平台，中國商務部要求歐盟評估影響",
-    "summary": "進展：11/1 處理費上路後，首批消費者行為數據與中方正式回應出爐：\n        ① 匈牙利 Ipsos 調查（Hungary Today／MTI，11/12；物流商 DODO 委託，10/26–10/30 訪問 1,000 人）：7/1 €3 關稅上路後，三分之二受訪者改變網購習慣，29% 完全停用亞洲網店、33% 減少下單、5% 縮減品類；29% 改向匈牙利本地網店買、21% 改向其他歐盟國網店。56% 知道 11/1 起每個申報品項加收 €2，21% 不清楚細節。匈牙利稅關 NAV 10/14 也說非歐盟小包數量下降。\n        ② 馬爾他街訪（Times of Malta，11/12）：消費者反映 Shein 褲子從約 €9 漲到近 €20；年輕族群說「多 €5 不會不買」，但價格再漲就不划算。報導指 €3 與 €2 合計每件最多 €5。\n        ③ 中方回應（Digital Watch Observatory 引 Reuters，11/12）：中國商務部發言人 11/5 表示「密切關注」，敦促歐盟審慎評估新收費對跨境電商的影響。\n        ④ 平台端旁證（Investing.com，11/12）：波蘭 Allegro 說 7/1 海關新規後，中國電商平台的流量競價需求下降，讓 Q3 波蘭行銷支出減少 5.3%（見第 4 則）。\n        結論：需求轉向歐盟境內賣家的跡象開始在中東歐出現，但調查樣本只限匈牙利。",
-    "public_impact": "匈牙利 Ipsos 10 月底調查 1,000 名網購族，三分之二因歐盟 7 月起對 €150 以下非歐盟小包課 €3 關稅而改變習慣，29% 完全停用亞洲網店，29% 改向匈牙利本地網店、21% 改向其他歐盟國網店；11 月 1 日起每個申報品項另收 €2 處理費。中國商務部表示密切關注，敦促歐盟評估影響。波蘭電商平台 Allegro 也說中國平台的廣告競價需求下降。已在歐盟境內備貨的賣家，與直郵低價商品的價差正在縮小，廣告成本也可能下降。調查樣本只限匈牙利。",
-    "public_action": "① 仍以直郵為主的非歐盟賣家，試算 €3 關稅加 €2／品項處理費後的到手價，評估改為歐盟倉出貨；② 已在德國等站點銷售的賣家，可評估把中東歐市場納入配送範圍；③ 黑五期間比較廣告點擊成本與去年同期，若下降可調整預算；④ 追蹤其他中東歐國家的消費者調查與海關小包數據。",
-    "sources": [
-      {
-        "name": "Hungary Today（MTI）：Online Shoppers Turn Away from Asian Retailers Following EU Customs Changes（11/12）",
-        "url": "https://hungarytoday.hu/hungarians-turn-away-from-asian-online-stores-following-eu-customs-changes"
-      },
-      {
-        "name": "Times of Malta：Temu and Shein shoppers face new fees. Will they stop buying?（11/12）",
-        "url": "https://timesofmalta.com/article/shoppers-continue-buying-temu-shein.1136900"
-      },
-      {
-        "name": "Digital Watch Observatory：China urges EU to assess new charges on 'low-value' imports（11/12）",
-        "url": "https://dig.watch/updates/china-eu-import-charges-ecommerce"
-      },
-      {
-        "name": "Investing.com：Allegro shares gain 4% as Q3 profit rises（11/12）",
-        "url": "https://www.investing.com/news/earnings/allegro-raises-fy-profit-outlook-on-inpost-deal-faster-polish-sales-growth-5020466"
-      }
-    ],
-    "color": "#dc2626"
-  },
-  {
-    "date": "2026-11-13",
-    "type": "daily",
-    "tags": [
-      "平台"
-    ],
-    "title": "【11/12】京東完成收購 MediaMarkt 母公司 Ceconomy（$25 億）：目標歐洲 3C 線上第一，承諾全歐隔日到、Uber 90 分鐘到貨",
-    "summary": "進展：11/3 歐盟有條件批准後，交易 11/12 正式交割，雙方首度說明整合方向：\n        ① 交割與目標（Reuters，11/12）：京東以約 $25 億收購 Ceconomy 的交易 11/12 完成。京東國際（JD Worldwide）CEO Jack Li 說「要打造歐洲領先的 3C 零售平台」；京東在歐洲現有逾 60 個物流中心，計畫再擴。\n        ② 服務承諾（Reuters）：Ceconomy CEO Remko Rijnders 表示，將提供全歐隔日到貨、透過 Uber 90 分鐘到貨、門市 30 分鐘取貨，並稱「沒有競爭者做得到」；京東歐洲線上平台 Joybuy 的顧客未來可使用 MediaMarkt／Saturn 在 11 國逾 1,000 家門市。\n        ③ 股權與條件（Global Brands Magazine、PPC Land）：京東每股出價 €4.60 現金，取得 59.8%，創辦家族的 Convergenta 保留約 25.35%；Ceconomy 2024/25 財年營收 €231 億、線上占 26%。歐盟條件為期 10 年：京東與 Ceconomy 間交易須按市場條件，倉儲物流與技術服務須以相同條件開放給其他零售商，由獨立受託人監督。\n        ④ 未涵蓋事項（PPC Land）：公開的條件文件未提零售媒體廣告、顧客資料共享與 Ceconomy 自有第三方市集規則。\n        結論：歐洲 3C 通路從此多了一個有中國物流底子、又有千家門市的對手。",
-    "public_impact": "京東以約 25 億美元收購 MediaMarkt、Saturn 母公司 Ceconomy 的交易於 11 月 12 日完成，目標是成為歐洲領先的 3C 線上零售平台，並規劃全歐隔日到貨、Uber 90 分鐘到貨與門市 30 分鐘取貨。Ceconomy 在 11 國有逾 1,000 家門市，2024/25 財年營收 231 億歐元。歐盟的批准條件為期 10 年，京東須以相同條件把倉儲物流與技術服務開放給其他零售商。歐洲 3C 消費者對到貨速度的期待將提高，3C 賣家在多個市場的價格與配送競爭會更激烈。",
-    "public_action": "① 3C 賣家檢查各國的平均到貨天數，到貨偏慢的市場評估多國備貨；② 品牌方留意 MediaMarkt 與 Joybuy 市集的進駐條件，比較通路差異；③ 旺季期間追蹤 MediaMarkt 同款商品價格，及早調整定價；④ 追蹤京東對外開放物流服務的報價與範圍。",
-    "sources": [
-      {
-        "name": "Reuters：JD.com seeks to lead Europe's online electronics retail with Ceconomy deal（11/12）",
-        "url": "https://www.reuters.com/business/retail-consumer/jdcom-seeks-lead-europes-online-electronics-retail-with-ceconomy-deal-2026-11-12"
-      },
-      {
-        "name": "PPC Land：JD.com wins EU approval to buy MediaMarkt owner on 10-year conditions（11/12）",
-        "url": "https://ppc.land/jd-com-wins-eu-approval-to-buy-mediamarkt-owner-on-10-year-conditions"
-      },
-      {
-        "name": "Global Brands Magazine：MediaMarkt Takeover: JD.com's €4.60 Europe Bet",
-        "url": "https://www.globalbrandsmagazine.com/jd-mediamarkt-takeover"
-      }
-    ],
-    "color": "#ea580c"
-  },
-  {
-    "date": "2026-11-13",
-    "type": "daily",
-    "tags": [
-      "平台"
-    ],
-    "title": "【11/12】Allegro Q3 GMV +17.8%、國際站 +101.7%：上調全年 GMV 成長到 15–16%，Q4 前五週波蘭 +16%",
-    "summary": "中東歐最大電商平台旺季前加速，與 11/11 本報 Bol 自營停滯形成對比：\n        ① Q3 成績（Investing.com，11/12）：集團 GMV +17.8%、調整後 EBITDA +22.9% 到 PLN 11.3 億；波蘭 GMV +14.7%、國際站（捷克、斯洛伐克、匈牙利）GMV +101.7% 到 PLN 12.1 億，國際虧損收窄 10.5%。波蘭廣告收入 +34.3% 到 PLN 4.53 億；波蘭抽成率從 12.98% 降到 12.54%。\n        ② 行銷費下降原因（Investing.com）：波蘭行銷支出 -5.3%，公司歸因於 7/1 歐盟海關新規後，中國電商平台的流量競價需求下降。\n        ③ Q4 與全年展望（法說會逐字稿）：Q4 前五週波蘭 GMV 約 +16%、國際約 +100%、集團約 +17%；全年集團 GMV 成長上調到 15–16%（原 13–15%），營收 17–18%；與 InPost 簽新框架協議、價格追溯全年，貢獻波蘭 EBITDA 約 PLN 2.7–2.8 億。\n        ④ 旺季布局（法說會）：11 月最高 30 期零利率分期、匈牙利推出對 25 家網店的最低價保證，捷克置物櫃配送開到 12/24。\n        結論：中東歐電商在直郵退潮後成長最快，本地平台正在吃下轉單。",
-    "public_impact": "波蘭電商平台 Allegro 第三季集團 GMV 成長 17.8%，波蘭本地成長 14.7%，捷克、斯洛伐克、匈牙利的國際業務 GMV 翻倍到 12.1 億茲羅提。公司說歐盟 7 月海關新規後，中國電商平台的流量競價需求下降，波蘭行銷支出因此減少 5.3%。Allegro 把全年集團 GMV 成長預估上調到 15–16%，第四季前五週波蘭 GMV 約成長 16%。中東歐是直郵退潮後成長最快的市場之一，本地平台以低抽成、零利率分期與置物櫃配送鞏固買家，進入這些市場的賣家要面對更高的價格與配送標準。",
-    "public_action": "① 已在波蘭銷售的賣家，比對主要平台上同款商品的價格與配送天數；② 計畫擴展中東歐的賣家，可把波蘭、捷克等市場的需求成長納入評估；③ 旺季期間留意本地平台的分期與促銷活動對轉換率的影響；④ 追蹤 Allegro 第四季財報與當地物流商費率變化。",
-    "sources": [
-      {
-        "name": "Investing.com：Allegro shares gain 4% as Q3 profit rises, FY earnings outlook raised（11/12）",
-        "url": "https://www.investing.com/news/earnings/allegro-raises-fy-profit-outlook-on-inpost-deal-faster-polish-sales-growth-5020466"
-      },
-      {
-        "name": "Yahoo Finance：Allegro.eu Q3 FY2026 earnings call transcript（11/12）",
-        "url": "https://finance.yahoo.com/quote/ALEGF/earnings/ALEGF-Q3-2026-earnings_call-543249.html"
-      }
-    ],
-    "color": "#7c3aed"
-  },
-  {
-    "date": "2026-11-13",
-    "type": "daily",
-    "tags": [
-      "總經"
-    ],
-    "title": "【11/12 ONS】英國 Q3 GDP +0.7%、近十年最快（疫情除外）：AI 投資帶動，但 9 月零售量下滑，12 月升息仍在桌上",
-    "summary": "成長數字亮眼，但消費端撐不起來：\n        ① GDP（CNBC 引 ONS，11/12）：Q3 季增 0.7%、年增 1.9%，Q2 為 0.5%、Q1 0.6%；服務業 +0.9%，其中資訊通訊業 +2.1%，ONS 指與 AI、雲端相關；生產 +0.1%、營建 -0.7%。9 月單月 +0.2%，優於持平預期。\n        ② BoE 預測（Yahoo Finance UK、IndexBox）：BoE 已把 2026 年成長預估上調到 1.6%，高於預算責任辦公室（OBR）10 月預算後的 1.2%；成長部分來自 AI 基礎建設投資與預算的短期財政刺激。\n        ③ 消費面（Yahoo Finance UK、IndexBox）：9 月零售量下滑，預算案前消費信心出現 2020 年 4 月以來最大單月跌幅；9 月通膨 3.5%，BoE 預估 2027 年中可能到 5% 左右。\n        ④ 利率（CNBC）：ICAEW 首席經濟學家 Thiru 認為數據讓「12 月升息穩穩留在桌上」；J.P. Morgan Personal Investing 提醒預算前的緊張與中東戰事會壓抑後續幾季。\n        結論：英國總體成長靠企業投資撐著，家庭消費在升息與高能源價格下偏弱。",
-    "public_impact": "英國國家統計局公布第三季 GDP 季增 0.7%，是疫情以外近十年最快，主要由資訊通訊業與 AI、雲端相關投資帶動；英國央行已把 2026 年成長預估上調到 1.6%。但 9 月零售量下滑，消費信心在預算案前出現 2020 年 4 月以來最大單月跌幅，9 月通膨 3.5%，英國央行預估 2027 年中可能到 5% 左右，市場認為 12 月仍可能升息。對英國站賣家而言，總體成長沒有傳到家庭支出，旺季需求可能集中在深折扣與必需品；企業採購 IT 與辦公用品的需求相對穩定。",
-    "public_action": "① 英國站黑五預算集中在低單價、高折扣的引流商品，高單價商品以組合或分期提高轉換；② 3C、網通、辦公類賣家可加強對企業買家的數量折扣與發票設定；③ 2027 年初英國補貨保守估算，等 12 月英國央行決議後再調整；④ 追蹤 11 月 20 日英國 10 月零售數據與 12 月英國央行會議。",
-    "sources": [
-      {
-        "name": "CNBC：UK economy expands 0.7% in third quarter as AI provides 'extra engine of growth'（11/12）",
-        "url": "https://www.cnbc.com/2026/11/12/uk-gdp-third-quarter-2026.html"
-      },
-      {
-        "name": "Yahoo Finance UK（ADVFN）：FTSE 100 Approaches Record High as UK Economy Grows 0.7% in Third Quarter（11/12）",
-        "url": "https://uk.finance.yahoo.com/news/ftse-100-approaches-record-high-093611886.html"
-      },
-      {
-        "name": "IndexBox：UK GDP Grew 0.7% in Q3 2026, Matching Forecasts as BoE Upgrades Outlook（11/12）",
-        "url": "https://www.indexbox.io/blog/uk-economy-grows-07-in-q3-2026-beating-forecasts"
-      }
-    ],
-    "color": "#0891b2"
-  },
-  {
-    "date": "2026-11-12",
-    "type": "daily",
-    "tags": [
-      "合規"
-    ],
-    "title": "【11/11 執委會】提《數位公平法》DFA：禁「只剩 2 件」等黑暗模式、訂閱要好退，跨國案件罰款最高全球營收 6%",
-    "summary": "歐盟 20 年來最大的消費者保護改革正式提案，電商頁面設計與促銷話術都被納入：\n        ① DFA 內容（執委會，11/11）：禁止黑暗模式，例如假稱「快賣完」逼買；價格要清楚透明，虛擬排隊要即時顯示現價與最高可能價；可關閉成癮設計；網紅業配要揭露；限制針對未成年人的個人化廣告與定價；訂閱要好取消，免費試用轉付費前要提醒。\n        ② 執法改革（Euronews）：同步修訂消費者保護合作規則（CPC），執委會可直接調查跨國大案並開罰，最高全球年營收 6%；非歐盟企業須在歐盟指定法定代表；客服須能找到真人。Politico 指罰則適用於影響逾三分之二歐盟人口的案件。\n        ③ 適用範圍（Politico）：DSA 只管大平台，DFA 適用所有在線上對歐盟消費者銷售的企業，也涵蓋 AI 代理購物。\n        ④ 各方反應：消費者組織 BEUC 支持；遊戲業稱「將重創產業」；DOT Europe 認為與現行法規重複。\n        結論：仍需歐洲議會與理事會審議，生效日未定，但頁面設計合規已成歐盟下一個執法重點。",
-    "public_impact": "歐盟執委會 11 月 11 日提出《數位公平法》（DFA），禁止「快賣完了」這類不實的急迫性話術等黑暗模式，要求價格透明、訂閱容易取消、免費試用轉付費前提醒、網紅業配須揭露，並限制針對未成年人的個人化廣告與定價。同步修訂的消費者保護合作規則讓執委會可直接調查跨國大案，罰款最高達全球年營收 6%，非歐盟企業須在歐盟指定法定代表。DFA 適用所有對歐盟消費者線上銷售的企業，不限大平台。提案仍需歐洲議會與理事會審議，生效日未定。",
-    "public_action": "① 盤點商品頁的急迫性用語，「限量」「最後幾件」「倒數」須與實際庫存與活動期間一致；② 與網紅合作的品牌統一標示廣告或贊助內容；③ 已委託歐盟 GPSR 負責人的非歐盟賣家，先整理服務商與合約範圍，條文細節公布後確認法定代表要求；④ 追蹤歐洲議會與理事會的審議進度。",
-    "sources": [
-      {
-        "name": "European Commission：Making your online experience fairer（11/11）",
-        "url": "https://commission.europa.eu/news-and-media/news/making-your-online-experience-fairer-2026-11-11_en"
-      },
-      {
-        "name": "Euronews：EU targets subscription traps, addictive design and hidden fees with new digital rules（11/11）",
-        "url": "https://www.euronews.com/2026/11/11/eu-targets-subscription-traps-addictive-design-and-hidden-fees-with-new-digital-rules"
-      },
-      {
-        "name": "POLITICO：Brussels takes on the evils of online commerce（11/10）",
-        "url": "https://www.politico.eu/article/brussels-takes-on-the-evils-of-online-commerce-digital-fairness-act-commission/"
-      },
-      {
-        "name": "POLITICO：European gaming firms say new EU consumer rules will ‘cripple’ the industry（11/11）",
-        "url": "https://www.politico.eu/article/european-gaming-firms-say-new-eu-consumer-rules-will-cripple-the-industry-digital-fairness-act/"
-      },
-      {
-        "name": "BEUC：EU's plan to tackle manipulative digital practices will benefit consumers（11/10）",
-        "url": "https://www.beuc.eu/press-releases/eus-plan-tackle-manipulative-digital-practices-will-benefit-consumers"
-      }
-    ],
-    "color": "#0369a1"
-  },
-  {
-    "date": "2026-11-12",
-    "type": "daily",
-    "tags": [
-      "平台"
-    ],
-    "title": "【11/10–11/11】Amazon 英德黑五週定檔 11/19–11/30：英國同步上線 Alexa for Shopping，免 Prime 可用",
-    "summary": "黑五檔期距今剩一週，英國站同時換上新的 AI 購物入口：\n        ① 檔期（About Amazon UK／DE，11/10）：英、德 Black Friday Week 皆為 11/19–11/30，德國站 11/19 00:01 開始；Amazon 裝置 11/16 起先開打。官方稱逾百萬件優惠、最高 45% off，Prime 會員每日兩波 Epic Prime Deals。Independent 11/10 報導同一檔期，但寫「最高 60% off」，與官方口徑不同。\n        ② Alexa for Shopping 英國上線（About Amazon UK，11/11）：結合 Rufus 與 Alexa+，在搜尋結果與商品頁頂端顯示 AI 摘要、可並排比較商品、查看最長 365 天價格歷史，登入即可用、不需 Prime。價格提醒與排程動作「未來數週到數月」推出。Independent 11/6 報導美國版剛新增逾 100 項功能。\n        ③ 無人機配送（About Amazon UK、Retail Gazette）：Prime Air 取得英國 CAA 全球首張 SAIL 4 授權，Darlington 可配送戶數從約 600 增至約 8,000，限 2.2kg 以下。\n        結論：黑五買家會先看到 AI 摘要與價格歷史，Listing 內容與定價紀錄都會被放大檢視。",
-    "public_impact": "Amazon 英國與德國站的 Black Friday Week 定檔 11 月 19 日至 30 日，官方稱逾百萬件優惠、最高 45% 折扣，Amazon 自家裝置 11 月 16 日起先行。英國站 11 月 11 日同步上線 Alexa for Shopping，在搜尋結果與商品頁頂端顯示 AI 摘要、可並排比較商品、查看最長 365 天價格歷史，所有登入用戶免 Prime 即可使用。買家比價更方便，活動前調高原價再打折的做法更容易被識破，商品資訊不完整的頁面在 AI 比較中也較吃虧。",
-    "public_action": "① 黑五折扣以近 30 天實際售價為基準，不要在活動前調高原價；② 優先補齊主力商品的屬性欄位、尺寸規格與常見問題，讓 AI 摘要抓到正確資訊；③ 11 月 16 日前確認可售庫存天數，庫存不足的商品降低廣告預算避免斷貨；④ 英德兩站分開檢視庫存與定價。",
-    "sources": [
-      {
-        "name": "About Amazon UK：Amazon's Black Friday Week 2026（11/10 更新）",
-        "url": "https://www.aboutamazon.co.uk/news/retail/black-friday-everything-you-need-to-know"
-      },
-      {
-        "name": "About Amazon DE：Amazon Black Friday Woche 2026",
-        "url": "https://www.aboutamazon.de/news/amazon-prime-und-shopping/amazon-black-friday"
-      },
-      {
-        "name": "About Amazon UK：Meet Alexa for Shopping（11/11）",
-        "url": "https://www.aboutamazon.co.uk/news/retail/meet-alexa-for-shopping-your-personalised-ai-assistant-on-amazon"
-      },
-      {
-        "name": "About Amazon UK：Prime Air secures the world's first SAIL 4 approval（11/10）",
-        "url": "https://www.aboutamazon.co.uk/news/innovation/prime-air-secures-sail-4-approval-uk-civil-aviation-authority"
-      },
-      {
-        "name": "The Independent：Amazon Black Friday 2026: Dates confirmed（11/10）",
-        "url": "https://www.independent.co.uk/extras/indybest/black-friday/amazon-black-friday-deals-2026-b3071535.html"
-      },
-      {
-        "name": "The Independent：Amazon supercharges Alexa as your personal shopper（11/6）",
-        "url": "https://www.independent.co.uk/us/money/amazon-alexa-update-personal-shopper-b3080526.html"
-      },
-      {
-        "name": "Retail Gazette：Amazon expands UK drone deliveries to 8,000 households（11/11）",
-        "url": "https://www.retailgazette.co.uk/blog/2026/11/amazon-expands-uk-drone-deliveries-to-8000-households-after-landmark-approval/"
-      }
-    ],
-    "color": "#dc2626"
-  },
-  {
-    "date": "2026-11-12",
-    "type": "daily",
-    "tags": [
-      "總經"
-    ],
-    "title": "【11/11 ISTAT】義大利 2026 年 GDP 估 +0.9%、2027 年 +0.6%：消費成長降到 1.0%，通膨平減指數升到 3.3%",
-    "summary": "義大利官方統計局同日發布展望與 9 月工業生產，兩份數據都指向消費品走弱：\n        ① 展望（ISTAT，11/11）：2026、2027 年 GDP 估 +0.9%、+0.6%，主要靠內需。家庭消費 +1.0%、+0.6%，低於 2025 年的 +1.2%，原因是物價大漲而名目薪資成長大致持平。家庭支出平減指數由 2025 年 1.5% 升到 2026 年 3.3%，2027 年 2.8%；失業率 6.0%、5.9%。\n        ② 9 月工業生產（ISTAT）：月增 1.2%、年減 0.1%，Q3 季減 0.4%。\n        ③ 結構（ING，11/11）：資本財 +1.3%、中間財 +1.2%，消費品 -0.2%、能源 -1.4%。年比看，消費品 -3.0%、紡織服飾皮革 -4.5%、化學品 -8.3%；ING 判斷能源成本仍極高，Q4 生產大致持平。\n        結論：義大利通膨（10 月 CPI 5.4%）正在吃掉消費力，2027 年更弱。",
-    "public_impact": "義大利國家統計局 11 月 11 日預估 2026、2027 年 GDP 成長 0.9%、0.6%，家庭消費成長放緩到 1.0%、0.6%，原因是物價大漲而薪資成長大致持平；家庭支出平減指數由 2025 年的 1.5% 升到 2026 年的 3.3%。同日公布的 9 月工業生產月增 1.2%，但第三季季減 0.4%，消費品年減 3.0%、紡織服飾皮革年減 4.5%。義大利消費者購買力受通膨壓縮，旺季買氣可能往低單價、折扣深的商品集中。",
-    "public_action": "① 義大利站黑五主推入門款與低單價商品，高單價商品可用優惠券保留毛利彈性；② 2027 年義大利市場的備貨與預算以消費持平為基準情境，另備正負 1% 的情境；③ 追蹤義大利 10 月通膨終值、11 月消費者信心與 10 月工業生產。",
-    "sources": [
-      {
-        "name": "ISTAT：Note on the performance and outlook of the Italian economy – Years 2026-2027（11/11）",
-        "url": "https://www.istat.it/en/press-release/note-on-the-performance-and-outlook-of-the-italian-economy-years-2026-2027-2/"
-      },
-      {
-        "name": "ISTAT：Industrial production – September 2026（11/11）",
-        "url": "https://www.istat.it/en/press-release/industrial-production-september-2026/"
-      },
-      {
-        "name": "ING THINK：Italian industry rebounds in September, but a recovery remains elusive（11/11）",
-        "url": "https://think.ing.com/snaps/italian-industry-rebounds-in-september-but-a-recovery-remains-elusive/"
-      }
-    ],
-    "color": "#ea580c"
-  },
-  {
-    "date": "2026-11-12",
-    "type": "daily",
-    "tags": [
-      "總經"
-    ],
-    "title": "【11/11 西班牙】14 年來首次全國大罷工、工會稱 400 萬人參與：港口受影響，11/29 提前大選落在黑五週",
-    "summary": "11/11 本報關鍵日期列的西班牙大罷工已登場，影響集中在工業與港口：\n        ① 規模（Euronews，11/11）：UGT、CCOO 聯合發起 24 小時罷工，訴求房價、薪資與生活成本，是 2012 年以來首次全國大罷工。工會稱動員約 400 萬名勞工；馬德里警方估遊行約 12 萬人。\n        ② 產業影響（Euronews）：工會承認參與度不均，集中在重工業、港口與沿海樞紐；雇主團體 CEOE 稱多數商業部門幾乎未受干擾。\n        ③ 衝突（Euronews、The Guardian）：巴塞隆納、馬德里晚間爆發衝突，巴塞隆納有商店櫥窗被砸、疑遭洗劫，全日共 20 人被捕。\n        ④ 政治（The Guardian）：11/29 提前大選，人民黨與極右派 Vox 已形成右翼聯盟。\n        結論：單日罷工對物流衝擊有限，但大選結果與住房、薪資議題會影響 2027 年西班牙消費與稅制。",
-    "public_impact": "西班牙 11 月 11 日舉行 2012 年以來首次全國大罷工，由兩大工會發起，訴求房價、薪資與生活成本，工會稱約 400 萬名勞工參與。參與集中在重工業、港口與沿海樞紐，雇主團體則稱多數商業部門幾乎未受影響。巴塞隆納與馬德里晚間發生衝突，全日 20 人被捕。西班牙 11 月 29 日提前大選，正好落在 Black Friday 週末與 Cyber Monday 之間。單日罷工對物流衝擊有限，但港口到港貨櫃可能延誤，法國 11 月 17 日也有罷工。",
-    "public_action": "① 11 月 9 日至 14 日有西班牙港口到港貨櫃的賣家，向貨代確認卸櫃與入倉時程；② 西班牙站黑五週的廣告預算按日拆分，觀察選舉前後的廣告成本再調整；③ 旺季期間把多國輪流罷工列入配送風險，追蹤法國 11 月 17 日罷工與西班牙大選結果。",
-    "sources": [
-      {
-        "name": "Euronews：Spain: 120,000 brave rain to demand affordable housing and better wages（11/11）",
-        "url": "https://www.euronews.com/video/2026/11/11/spain-120000-brave-rain-to-demand-affordable-housing-and-better-wages"
-      },
-      {
-        "name": "Euronews：Spain: Clashes erupt in Barcelona after peaceful general strike march（11/11）",
-        "url": "https://www.euronews.com/video/2026/11/11/spain-clashes-erupt-in-barcelona-after-peaceful-general-strike-march"
-      },
-      {
-        "name": "The Guardian：Police clash with protesters during Spain's general strike（11/11）",
-        "url": "https://www.theguardian.com/world/video/2026/nov/11/police-clash-with-protesters-during-spains-general-strike-video"
-      }
-    ],
-    "color": "#7c3aed"
-  },
-  {
-    "date": "2026-11-12",
-    "type": "daily",
-    "tags": [
-      "平台"
-    ],
-    "title": "【11/9 英國】Comet 以純第三方電器市集重返、上線即 2,500 家賣家（單一來源）：OnBuy 經營，目標 £10 億規模",
-    "summary": "英國老牌電器零售品牌以平台模式復活，正趕在聖誕檔期招募賣家：\n        ① 上線（Retail Gazette，11/10）：Comet 11/9 重新上線，投資 £1,000 萬，涵蓋電視、手機、電腦、遊戲與家電，上線即有逾 100 萬件商品、2,500 家賣家。\n        ② 模式：由 OnBuy 經營（2025 年 5 月收購 Comet 品牌），平台不持有庫存，全由第三方零售商與品牌銷售，目前持續招募聖誕檔期賣家；不重開門市，但在洽談與零售商合作的門市取貨。\n        ③ 目標：執行長 Cas Paton 稱要做到 £10 億規模。Comet 2012 年倒閉時關閉 236 家門市、約 7,000 人失業。\n        ④ 市場背景（Retail Gazette，11/11）：Worldpanel 數據顯示英國雜貨通膨在截至 11/1 的四週升到 2.6%，10 月雜貨銷售年增 2.2%。\n        結論：只有 Retail Gazette 一家報導，規模與賣家條件待其他來源確認。",
-    "public_impact": "英國老牌電器零售品牌 Comet 11 月 9 日以純第三方市集模式重新上線，由 OnBuy 經營，投資 1,000 萬英鎊，上線即有逾 100 萬件商品、2,500 家賣家，涵蓋電視、手機、電腦、遊戲與家電，目前持續招募聖誕檔期賣家，目標做到 10 億英鎊規模。這是英國 3C 家電品類的新銷售通路，但流量從零起步，目前只有單一媒體報導，賣家條件與物流方案尚未公開。",
-    "public_action": "① 評估新通路時，比較流量、轉換、物流履約與退貨成本，不只看佣金率；② 黑五到聖誕檔期庫存以既有通路為優先，新平台可留到 1 月淡季小量測試；③ 等平台公布賣家條件與物流方案後再決定是否投入。",
-    "sources": [
-      {
-        "name": "Retail Gazette：Comet returns as online marketplace following £10m investment（11/10）",
-        "url": "https://www.retailgazette.co.uk/blog/2026/11/comet-returns-as-online-marketplace-following-10m-investment/"
-      },
-      {
-        "name": "Retail Gazette：Sales of bottled water and tinned food surge after government stockpiling advice（11/11）",
-        "url": "https://www.retailgazette.co.uk/blog/2026/11/sales-of-bottled-water-and-tinned-food-surge-after-government-stockpiling-advice/"
-      }
-    ],
-    "color": "#0891b2"
-  },
-  {
-    "date": "2026-11-11",
-    "type": "daily",
-    "tags": [
-      "物流"
-    ],
-    "title": "【11/9–11/11】Brent 跌回 $90–92、十週低點：川普稱再空襲伊朗「不太可能」，較 10 月底高點跌逾 20%",
-    "summary": "11/5 本報的 $95 是期中選舉後的單日急跌，本期新進展是和談預期讓油價再下一階：\n        ① 價格（Euronews，11/10）：11/9 Brent 跌近 6%，11/10 早盤再跌 1.31% 到 $91.36、10:30 一度約 $90；WTI 約 $84.7–85.5。\n        ② 和談訊號（Euronews）：川普 11/9 會見卡達總理後稱有「正面進展」，再空襲「不太可能」，但仍「上膛待命」。\n        ③ 位置（Trading Economics，11/11）：Brent 回升 0.9% 到 $92.31，接近十週低點，較 10 月底高點跌逾 20%，但仍比一年前高 47.2%；中東原油出貨已接近戰前水準，伊朗則要求先解除制裁與海上封鎖。\n        ④ 外溢（ING，11/10）：美國汽油跌破 $4／加侖、7 月中以來首見；美國 10 月 CPI 月增 0.4% 仍高於預期，市場全額押 12 月 Fed 升息一碼。\n        結論：能源成本見頂回落，但價位仍高、和談尚未成局。",
-    "public_impact": "國際油價 11 月 9 日至 11 日因美伊和談預期續跌，Brent 回到每桶 90 至 92 美元，接近十週低點，較 10 月底高點跌逾 20%。但油價仍比一年前高約 47%，伊朗也要求先解除制裁才願和談，局勢未定。燃油附加費通常落後 1 至 2 個月才反映，12 月到明年 1 月的運費可能小幅回落，但不太可能回到戰前水準。美國 10 月通膨高於預期，市場押注聯準會 12 月升息，歐洲央行 12 月也被預期升息，歐元兌美元方向不明。",
-    "public_action": "① Q4 售價維持原規劃，不要因油價下跌就降價，等物流商實際調整燃油附加費後再評估；② 2027 年物流預算用 90 至 100 美元為基準，另備 110 美元以上與 80 美元兩個情境；③ 以美元進貨、歐元收款的賣家，12 月央行會議前後匯率可能波動，大額結匯可分批；④ 追蹤美伊是否正式開談、歐元區與德國 11 月消費信心數據。",
-    "sources": [
-      {
-        "name": "Euronews：Oil prices continue to fall on hopes of US-Iran peace deal talks（11/10）",
-        "url": "https://www.euronews.com/2026/11/10/oil-prices-continue-to-fall-on-hopes-of-us-iran-peace-deal-talks"
-      },
-      {
-        "name": "Euronews：Stocks rally as investors snap up tech shares at lower prices（11/10）",
-        "url": "https://www.euronews.com/2026/11/10/european-stocks-rise-as-tech-rally-spreads-and-oil-prices-fall"
-      },
-      {
-        "name": "Trading Economics：Brent crude oil（11/11 更新）",
-        "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
-      },
-      {
-        "name": "ING THINK：Hotter US inflation strengthens the case for a December Fed hike（11/10）",
-        "url": "https://think.ing.com/articles/us-cpi-october-2026/"
-      }
-    ],
-    "color": "#0369a1"
-  },
-  {
-    "date": "2026-11-11",
-    "type": "daily",
-    "tags": [
-      "貿易"
-    ],
-    "title": "【11/10 中國海關】10 月出口 +35.2%、對歐 +24.3%：前 10 月對歐順差 $3,107 億，年增約 29%",
-    "summary": "中國出口持續外溢到歐洲，歐盟的配額工具正在增加：\n        ① 總量（中國海關總署，經 Euronews）：10 月出口年增 35.2% 到 $4,123 億，進口 +41.6% 到 $3,071 億；前 10 月順差 $1.04 兆，已破 $1 兆。\n        ② 對歐（Euronews、ING）：10 月對歐盟出口 +24.3%；前 10 月對歐順差 $3,107 億，去年同期 $2,416 億。\n        ③ 品項（ING）：家電出口增速從 9 月 31.7% 降到 20.9%，汽車從 62.0% 降到 37.6%；半導體 +137.1%、高科技 +66.6%。SCMP 報導 10 月電動車出口 +145%、連兩月創新高。\n        ④ 政策（ING、Euronews、SCMP）：歐盟對中國油電混合車進口配額 12 月生效；各國正討論化學品、塑膠、工業機械配額；中國駐歐盟大使蔡潤 11/6 警告會反制。\n        結論：消費品出口增速放緩，但對歐量能仍大，貿易摩擦擴及更多品類。",
-    "public_impact": "中國海關 11 月 10 日公布，10 月出口年增 35.2%，對歐盟出口增 24.3%；前 10 月中國對歐盟貿易順差達 3,107 億美元，高於去年同期的 2,416 億美元。家電出口增速從 9 月的 31.7% 放緩到 20.9%，但仍維持兩成成長。歐盟對中國油電混合車的進口配額預定 12 月生效，各國也在討論化學品、塑膠、工業機械的配額，中國駐歐盟大使已警告會反制。目前配額集中在工業品，對電商消費品的直接影響有限，但家電、家居、3C 配件在歐洲市場的價格競爭不會減輕。",
-    "public_action": "① 家電、家居、3C 配件賣家，進場前先看目標站點同品類的價格帶與競爭者結構，避開純價格戰品項；② 把 CE、GPSR 文件、原產地與保固條款整理好，作為商品頁的差異化賣點；③ 追蹤 11 月 18 至 19 日 APEC 美中元首會面、12 月歐盟混合車配額生效，以及其他品類配額清單。",
-    "sources": [
-      {
-        "name": "Euronews：China's trade surplus surpasses $1 trillion as AI boom powers exports（11/10）",
-        "url": "https://www.euronews.com/2026/11/10/chinas-trade-surplus-surpasses-1-trillion-as-ai-boom-powers-exports"
-      },
-      {
-        "name": "ING THINK：Chinese trade continues to ride the global AI boom（11/10）",
-        "url": "https://think.ing.com/snaps/tech-trade-drives-another-month-of-strong-trade-growth-for-china/"
-      },
-      {
-        "name": "SCMP：China's EV exports surge 145% as Iran war drives up overseas demand（11/10）",
-        "url": "https://www.scmp.com/business/china-evs/article/3373912/chinas-ev-exports-surge-145-iran-war-drives-overseas-demand"
-      },
-      {
-        "name": "SCMP：EU-China truce under strain as both sides brace for potential trade war（11/6）",
-        "url": "https://www.scmp.com/news/china/article/3373493/eu-china-trade-truce-under-strain-both-sides-brace-potential-trade-war"
-      }
-    ],
-    "color": "#dc2626"
-  },
-  {
-    "date": "2026-11-11",
-    "type": "daily",
-    "tags": [
-      "平台"
-    ],
-    "title": "【11/9–11/10】Bol Q3 第三方銷售 €7.87 億、+7.9%，自營僅 +0.7%：賣家數三年少 17% 到 43,095 家",
-    "summary": "荷比最大電商平台的成長已轉由第三方賣家撐，但賣家數在縮：\n        ① Q3 數字（Ahold Delhaize Q3 財報）：第三方線上銷售 €7.87 億、其他線上銷售（含 Bol 自營、Etos、Gall & Gall）€7.73 億；Ecommerce News 計算前者 +7.9%、後者 +0.7%。\n        ② 前 9 月（Ecommerce News）：第三方 +7.6%、自營 +1.3%；第三方已連五季成長快過自營，今年起金額也較大。非生鮮線上銷售前 9 月 +4.4%，去年同期 +8.7%，增速近乎腰斬。\n        ③ 賣家數（Ecommerce News、RetailDetail）：2023 年中高峰約 52,000 家，2026/6/30 為 43,095 家，少 17%；Bol 已對歐盟以外賣家開放並主動招募。\n        ④ 原因（Ahold Delhaize）：消費者轉買較便宜商品，8 月物流夥伴 Ceva 遭網攻影響出貨；10 月集團網攻 Bol 未受影響。\n        結論：Bol 的成長靠更少、更大的賣家撐起。",
-    "public_impact": "荷比最大電商平台 Bol 的母公司 Ahold Delhaize 公布第三季財報，第三方賣家線上銷售達 7.87 億歐元、年增 7.9%，Bol 自營等其他線上銷售僅增 0.7%。前 9 個月非生鮮線上銷售成長 4.4%，去年同期為 8.7%，增速近乎減半；財報指出荷比消費者轉買較便宜商品。Bol 的賣家數從 2023 年中約 5.2 萬家降到 2026 年 6 月底的 43,095 家，減少 17%，同時已對歐盟以外賣家開放並主動招募。荷比市場整體放緩、消費降級，中價位商品的轉換率可能受壓，但平台更依賴有規模的第三方賣家。",
-    "public_action": "① 已在德國等主要站點經營的賣家，可把荷蘭、比利時當加開市場，而非主攻市場；② 進荷比市場優先評估平價、實用型品類，中高價品牌商品要先測轉換率；③ 若同時評估多個平台，比較多國覆蓋方式、物流與退貨規則，不只看佣金；④ 追蹤 Ahold Delhaize 明年 2 月全年財報中的 Bol 數字。",
-    "sources": [
-      {
-        "name": "Ahold Delhaize：Q3 2026 Interim Report（PDF）",
-        "url": "https://newsroom.aholddelhaize.com/download/4f6e8375-fb5c-47c7-9c10-429ac311709c/aholddelhaizeq32026interimreport.pdf"
-      },
-      {
-        "name": "Ecommerce News Europe：Partner sales on Bol continue growing（11/9）",
-        "url": "https://ecommercenews.eu/partner-sales-on-bol-continue-growing/"
-      },
-      {
-        "name": "Ecommerce News NL：Bol ziet partnerverkopen doorgroeien",
-        "url": "https://www.ecommercenews.nl/bol-ziet-partnerverkopen-doorgroeien/"
-      },
-      {
-        "name": "RetailDetail：Bol is growing mainly thanks to its sales partners, but their numbers are shrinking（11/10，付費牆）",
-        "url": "https://www.retaildetail.eu/news/general/bol-is-growing-mainly-thanks-to-its-sales-partners-but-their-numbers-are-shrinking/"
-      }
-    ],
-    "color": "#ea580c"
-  },
-  {
-    "date": "2026-11-11",
-    "type": "daily",
-    "tags": [
-      "平台"
-    ],
-    "title": "【11/9 ECDB】歐盟買家向境外平台的花費 46.2% 是服飾、3C 第二：2025 年境外花費 €551 億，九成流向三大中國平台",
-    "summary": "歐盟消費者向境外買的東西，和在境內買的品類結構差很多：\n        ① 品類結構（ECDB）：歐盟 27 國向第三國零售商的線上花費中，服飾佔 46.2%，但服飾在整體線上花費僅佔 18.7%，約 2.5 倍；3C 為第二大，家具家居 10.2%、個人護理 9.5%、休閒嗜好 9.5%、DIY 4.9%、生鮮 0.2%。\n        ② 原因（ECDB）：服飾輕、小、不易壞，跨境運費低；3C 靠價差，以平價替代品牌機。\n        ③ 規模（Ecommerce News 引 ECDB）：2025 年歐盟消費者在境外零售商的實體商品花費 €551 億，佔線上總花費 13.1%；其中 €497 億流向 Temu、AliExpress、Shein，比重逾九成。\n        ④ 後續（Ecommerce News）：歐盟以小包費用抑制中國包裹，平台改在歐洲設倉。\n        結論：境外直購以「輕、便宜、耐摔」品類為主，受小包新費用衝擊最大的也是這些品類。",
-    "public_impact": "數據商 ECDB 估算，歐盟 27 國消費者向歐盟以外零售商的線上花費中，服飾佔 46.2%，約是服飾在整體線上花費佔比 18.7% 的 2.5 倍；3C 為第二大，家具家居 10.2%、個人護理 9.5%。2025 年歐盟消費者在境外零售商的實體商品花費約 551 億歐元，其中 497 億歐元流向 Temu、AliExpress、Shein。服飾與小型 3C 配件輕、便宜、耐運送，是跨境直購主力，也是歐盟按件收取的 3 歐元關稅與 2 歐元處理費衝擊最大的品類。3C 買家重視價差，但對保固、插頭規格與合規也有疑慮。",
-    "public_action": "① 服飾與小型 3C 配件賣家，重算直寄每件成本，評估改由歐盟倉出貨；② 3C 賣家在商品頁清楚標示歐規插頭、CE 標示、保固期與歐盟境內退貨方式，降低買家疑慮；③ 家居賣家可評估歐洲市場，體積與運費問題可用當地倉解決；④ 引用這組數字時註明為 ECDB 2025 年估算，不是官方統計。",
-    "sources": [
-      {
-        "name": "ECDB：Cross-Border E-Commerce in Europe: Top Categories from Third Countries",
-        "url": "https://ecdb.com/blog/eu-online-spending-at-third-country-retailers/5276"
-      },
-      {
-        "name": "Ecommerce News Europe：Almost half of EU online spending abroad goes to fashion（11/9）",
-        "url": "https://ecommercenews.eu/almost-half-of-eu-online-spending-abroad-goes-to-fashion/"
-      }
-    ],
-    "color": "#7c3aed"
-  },
-  {
-    "date": "2026-11-11",
-    "type": "daily",
-    "tags": [
-      "總經"
-    ],
-    "title": "【11/9 法國】最低工資 SMIC 提前到 12/1 調升 1.6%、月增 €24 淨額：CGT 號召 11/17 再罷工",
-    "summary": "法國政府在社會協商會議後提前調薪，並搭配企業減稅：\n        ① SMIC（Euronews、Le Monde）：總理 Lecornu 11/9 宣布最低工資 12/1 起調升 1.6%，原定 2027/1/1，提前一個月；淨額約 €1,502／月、增 €24。Lecornu 稱是「20 年來第二大漲幅」，工會質疑。\n        ② 企業配套（Euronews）：加班所得 €10,000 內免所得稅、雇主大眾運輸補貼免社會提撥、「價值分享獎金」免稅；約 100 個產業將各自展開薪資談判。\n        ③ 工會反應（Euronews、Le Monde）：CFDT 原要求每月多 €100、CGT 約 €150；CGT 號召 11/17 全國罷工與示威，CFDT、CFTC、FO 則先觀望產業談判結果。\n        結論：法國薪資與勞動成本上行，社會抗議在黑五前仍未平息。",
-    "public_impact": "法國總理 Lecornu 11 月 9 日宣布，最低工資 SMIC 從 12 月 1 日起調升 1.6%，比原定的 2027 年 1 月 1 日提前一個月，淨額約每月 1,502 歐元。政府同時推出加班所得在 1 萬歐元內免所得稅等企業配套，約 100 個產業將各自談判薪資。工會認為幅度不足，CGT 號召 11 月 17 日全國罷工與示威，其他工會先觀望。法國倉儲與配送屬人工密集產業，2027 年當地物流報價可能上調；11 月 17 日罷工是否影響運輸尚未明朗，距黑色星期五約 10 天。",
-    "public_action": "① 法國站有大量黑五訂單的賣家，11 月 17 日前完成補貨入倉；② 使用法國當地物流商的賣家，2027 年合約預留人工成本調升空間；③ 追蹤 11 月 13 日法國 10 月通膨終值、11 月 17 日罷工範圍，以及 12 月 1 日最低工資生效後的產業薪資談判。",
-    "sources": [
-      {
-        "name": "Euronews：Lecornu announces €24 monthly rise in minimum wage and tax breaks for firms（11/9）",
-        "url": "https://www.euronews.com/2026/11/09/lecornu-announces-24-monthly-rise-in-minimum-wage-and-tax-breaks-for-firms"
-      },
-      {
-        "name": "Euronews 法文版：Hausse du Smic de 24 euros par mois（11/9）",
-        "url": "https://fr.euronews.com/2026/11/09/hausse-du-smic-de-16-des-decembre-mesures-pour-les-entreprises-les-annonces-de-lecornu"
-      },
-      {
-        "name": "Le Monde（AFP）：Le gouvernement annonce une hausse de 1,6 % du smic à partir du 1er décembre（11/9）",
-        "url": "https://www.lemonde.fr/economie-francaise/article/2026/11/09/hausse-du-smic-le-gouvernement-annonce-une-revalorisation-de-1-6-a-partir-du-1-decembre-la-cgt-denonce-des-miettes_6808660_1656968.html"
-      },
-      {
-        "name": "Le Monde：Le gouvernement ébrèche l'unité syndicale avec ses mesures sur le smic（11/10，付費牆）",
-        "url": "https://www.lemonde.fr/politique/article/2026/11/10/conference-sociale-le-gouvernement-ebreche-l-unite-syndicale-avec-ses-mesures-sur-le-smic_6808798_823448.html"
       }
     ],
     "color": "#0891b2"

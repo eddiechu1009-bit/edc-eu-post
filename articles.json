@@ -1,5 +1,151 @@
 [
   {
+    "date": "2026-12-14",
+    "type": "daily",
+    "tags": [
+      "合規"
+    ],
+    "title": "【12/10 提案條文】《歐洲產品法》另設歐盟市場監督費：境外遠距銷售每件收固定金額，經遠距銷售海關倉進口費率較低",
+    "summary": "進展：12/11 期報導上架前核對；12/11–12/13 律所與產業媒體點出提案裡的收費條款，本期核對原文：\n        ① 誰付、怎麼收（提案第 112 條）：從第三國經遠距銷售進入歐盟市場的商品，按每件收固定金額；由放行地海關連同關稅債務收取，至少每月繳一次，不退還。付款人是關稅債務人，即進口商；遠距銷售則是「遠距銷售進口商」。\n        ② 兩種費率（第 112 條、Freshfields）：從遠距銷售專用海關倉放行的商品費率較低，個別包裹直寄消費者的較高。\n        ③ 金額未定（提案說明、Modaes）：法規通過後由施行法訂定，上限是境外商品比境內商品多出的監管成本；每 5 年檢討，並有年度調整機制。\n        結論：還要經歐洲議會與理事會，但「直郵比先進歐盟倉貴」的設計已寫進條文。",
+    "public_impact": "歐盟執委會 12/10 提出的《歐洲產品法》除了上架前核對產品護照，還設了「歐盟市場監督費」：從第三國經遠距銷售進入歐盟市場的商品，按每件收固定金額，由海關連同關稅一起收取，付款人是進口商或遠距銷售進口商；從遠距銷售專用海關倉放行的商品費率較低。金額尚未決定，要等法規通過後由施行法訂定，上限是境外商品多出的監管成本。提案仍需歐洲議會與理事會通過，但方向和 €3 小包關稅一致，直寄消費者的成本可能高於先把貨備到歐盟倉。",
+    "public_action": "① 從歐盟境外直寄消費者的賣家，先估算直郵訂單占比；② 比較直郵與歐盟倉備貨的總成本，納入未來可能的每件監督費；③ 在金額公布前不要依傳聞調價；④ 留意歐洲議會、理事會審議與施行法草案。",
+    "sources": [
+      {
+        "name": "執委會提案原文 COM(2026) 1184 第 112 條與立法說明（PDF）",
+        "url": "https://single-market-economy.ec.europa.eu/document/download/d2a8f392-f39b-422a-8ff0-fe4a551a0eea_en?filename=COM_2026_1184_1_EN_ACT_part1_v11.pdf"
+      },
+      {
+        "name": "Freshfields：How the proposed 'European Product Act' would overhaul the NLF（12/11）",
+        "url": "https://www.freshfields.com/en/our-thinking/blogs/risk-and-compliance/product-risks-today-how-the-proposed-european-product-act-would-overhaul-the-n-102oeim"
+      },
+      {
+        "name": "Modaes：EU Mulls Additional E-Commerce Fee to Tighten Checks on Non-EU Parcels（12/13）",
+        "url": "https://www.modaes.com/global/markets/brussels-proposes-another-tax-on-non-eu-e-commerce-to-strengthen-controls"
+      }
+    ],
+    "color": "#0369a1"
+  },
+  {
+    "date": "2026-12-14",
+    "type": "daily",
+    "tags": [
+      "平台"
+    ],
+    "title": "【12/9 ACM】荷蘭 bol 承諾案定案：4.33 萬賣家可取得搜尋與廣告曝光數據，買家框規則多數 12/31 前改完",
+    "summary": "荷蘭消費者與市場管理局（ACM）12/9 把 bol 的承諾定為具約束力的決定，結束 2024 年 2 月起的調查：\n        ① 不罰款（ACM、ppc.land）：未認定 bol 有支配地位或違法，但指出競爭風險；承諾有效 2 年、可延長，不遵守可罰。\n        ② 買家框（ppc.land 引決定書）：幾乎所有購買都落在買家框。bol 自營曾被預設給最佳評價分、自家物流表現未計入。承諾改為客觀、不歧視分配：品質分拿掉賣家評價、送達承諾改用物流主檔資料、付費會員優惠對所有賣家同條件開放，多數 12/31 前完成，交寄評分 2027/3/31。\n        ③ 數據（ppc.land 引承諾第 19 條）：賣家可取得搜尋次數、點擊、點擊率、商品瀏覽、廣告曝光、平均捲動深度與點擊位置；自營不得用賣家報價數據強化自身。\n        ④ 規模（決定書，截至 3/31）：6,300 萬件商品、4.33 萬賣家、每月 2,600 萬活躍用戶。\n        結論：荷比最大市集的排名與數據規則，改由主管機關訂底線。",
+    "public_impact": "荷蘭消費者與市場管理局 12/9 把荷比最大市集 bol 的承諾定為具約束力的決定。bol 不被罰款，但要讓買家框分配客觀、不歧視：賣家評價移出品質分、送達承諾改用實際物流資料、付費會員優惠開放給所有賣家，多數在 12/31 前完成。賣家將能取得搜尋次數、點擊、點擊率、商品瀏覽與廣告曝光等數據，bol 自營業務不得用賣家報價數據強化自身。對在荷比經營的賣家，bol 的排名規則與數據透明度改善，關鍵字與廣告規劃可參考的資料變多。",
+    "public_action": "① 在 bol 銷售的賣家，1 月起檢查賣家後台是否出現新的搜尋與廣告曝光數據；② 重新檢查送達承諾與截單時間設定，改制後會影響買家框；③ 有多平台經營的賣家，可用 bol 的荷語關鍵字數據調整其他平台的荷語商品資料。",
+    "sources": [
+      {
+        "name": "ACM：ACM accepteert toezeggingen bol（12/9）",
+        "url": "https://www.acm.nl/nl/publicaties/acm-accepteert-toezeggingen-bol-om-consumenten-en-verkopers-beter-te-beschermen"
+      },
+      {
+        "name": "ACM：Toezeggingsbesluit bol（決定書，12/9）",
+        "url": "https://www.acm.nl/nl/publicaties/toezeggingsbesluit-bol"
+      },
+      {
+        "name": "PPC Land：Bol must open search and ad data to 43,300 sellers after ACM probe（12/12）",
+        "url": "https://ppc.land/bol-must-open-search-and-ad-data-to-43-300-sellers-after-acm-probe"
+      },
+      {
+        "name": "Wonen360：ACM dwingt eerlijker speelveld op bol af（12/11）",
+        "url": "https://www.wonen360.nl/article/9901767/acm-dwingt-eerlijker-speelveld-op-bol-af-koopblok-en-prijzen-op-de-schop"
+      }
+    ],
+    "color": "#dc2626"
+  },
+  {
+    "date": "2026-12-14",
+    "type": "daily",
+    "tags": [
+      "總經"
+    ],
+    "title": "【12/13 FT 分析】歐元區 10 月電腦、筆電、平板價格年增 13.4%、義大利 30.8%；IDC 估第四季全球 PC 均價 +34.8%",
+    "summary": "AI 資料中心搶記憶體，消費電子從「年年變便宜」轉為漲價：\n        ① 歐元區（Eurostat HICP）：10 月「電腦、筆電與平板」年增 13.4%，整體通膨 4.0%；1 月還是年減 2.6%、6 月 +3.8%。各國：義大利 +30.8%、荷蘭 +15.6%、德國 +14.7%、西班牙 +13.9%、法國 +4.1%。\n        ② 其他市場（FT 經 Luxembourg Times、MLQ）：美國電腦與周邊 11 月年增 10.5%，加拿大 10.8%，英國近 8%，都是現行序列約十年來最大，且都超過整體通膨兩倍。\n        ③ 價格與出貨展望（IDC）：第四季全球 PC 均價年增 34.8%、消費款 +27.8%，2027 年再升 15.7%；記憶體供給緊到 2027 年，2028 下半年才緩解。PC 出貨 2026 年 −13.9%、2027 年再 −11.2%。\n        結論：漲價來自供給面成本，不是需求轉強；銷量在縮。",
+    "public_impact": "AI 資料中心大量吸收記憶體產能，消費電子價格反轉上漲。Eurostat 資料顯示，歐元區 10 月電腦、筆電與平板價格年增 13.4%，是整體通膨 4.0% 的三倍多；義大利 +30.8%、荷蘭 +15.6%、德國 +14.7%、西班牙 +13.9%、法國僅 +4.1%。IDC 估第四季全球 PC 均價年增 34.8%、2027 年再漲 15.7%，但出貨 2027 年將再減 11.2%。3C 賣家調價有市場背景，但需求正在縮小，各國漲幅差異也很大。",
+    "public_action": "① 3C 與電腦週邊賣家比較自身成本漲幅與各國售價漲幅，重新設定 Q1 售價；② 補貨以近期實際銷速為準，避免照去年同期放量；③ 各國分開比價，不要用同一價格套用所有歐洲市場；④ 留意 12/17 歐元區 11 月通膨終值。",
+    "sources": [
+      {
+        "name": "Eurostat：HICP 各項目年增率（prc_hicp_minr，CP08131）",
+        "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table?lang=en"
+      },
+      {
+        "name": "Luxembourg Times（FT 分析）：AI boom drives record rise in computer prices（12/13）",
+        "url": "https://www.luxtimes.lu/businessandfinance/ai-boom-drives-record-rise-in-computer-prices/166070801.html"
+      },
+      {
+        "name": "MLQ：Computer prices rise 10.5% in the US and 13.4% in the euro area（12/13）",
+        "url": "https://mlq.ai/news/us-computer-prices-are-up-105-in-a-year-software-and-accessories-25"
+      },
+      {
+        "name": "IDC：Smartphones and PCs forecast to drop by double digits in 2027",
+        "url": "https://www.idc.com/resource-center/blog/smartphones-and-pcs-forecast-to-drop-by-double-digits-in-2027/"
+      }
+    ],
+    "color": "#ea580c"
+  },
+  {
+    "date": "2026-12-14",
+    "type": "daily",
+    "tags": [
+      "總經"
+    ],
+    "title": "【12/11 ONS】英國 10 月 GDP 零成長、低於預期 +0.1%；BofA 仍押 BoE 12/17 以 5 比 4 升到 4.25%",
+    "summary": "進展：12/11 期 Reuters 調查多數預期 BoE 維持；GDP 公布後，投行與市場仍押升息：\n        ① GDP（ONS 12/11）：10 月月增 0%，市場預期 +0.1%，9 月 +0.2%；服務業 −0.1%，抵銷生產 +0.3%、營建 +0.7%。最大拖累是汽車買賣與維修 −4.6%。近三個月 +0.6%，連 10 期成長。\n        ② 結構（ONS、BBC）：AI 相關服務近三個月成長 2.2%，其他服務僅 0.4%。KPMG 認為成長在失速，通膨將破 4%、房貸轉高利率、招聘疲弱，家庭支出會放慢。\n        ③ BoE（BofA 12/12、BBC、Bloomberg）：BofA 預期 12/17 以 5 比 4 升 1 碼到 4.25%、2027 年 3 月再到 4.50%；BBC 稱投資人押 11 月後再升一次；Bloomberg 預期 ECB、BoE、日銀同週升息。\n        結論：成長放緩、利率續升，英國 Q1 消費兩面受壓。",
+    "public_impact": "英國統計局 12/11 公布 10 月 GDP 零成長，低於預期的 0.1%；服務業小跌 0.1%，最大拖累是汽車買賣與維修，但近三個月仍成長 0.6%，主要靠 AI 相關服務。通膨預計破 4%、房貸轉高利率與能源帳單上漲，家庭支出可能放慢。Bank of America 仍預期英國央行 12/17 以 5 比 4 升息到 4.25%，市場也押升息。英國市場 Q1 一般消費需求宜保守估計；若升息，英鎊可能偏強。",
+    "public_action": "① 英國站 Q1 一般消費品備貨保守，等 12/17 決議再調整；② 英鎊回款分批換匯；③ 留意 12/16 英國 11 月 CPI、12/17 央行決議、12/18 11 月零售數據。",
+    "sources": [
+      {
+        "name": "ONS：GDP monthly estimate, UK: October 2026（12/11）",
+        "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/october2026"
+      },
+      {
+        "name": "BBC：UK economy stalls in October but overall growth robust（12/11）",
+        "url": "https://www.bbc.com/news/articles/c34gnyrvexzpo"
+      },
+      {
+        "name": "Yahoo Finance：Bank of America Expects Bank of England to Raise Interest Rates to 4.25% in December（12/12）",
+        "url": "https://finance.yahoo.com/economy/policy/articles/bank-america-expects-bank-england-110000158.html"
+      },
+      {
+        "name": "Bloomberg：ECB, BOE, BOJ Rate Hikes to Complete G-7 Sweep in Finale of 2026（12/12，付費牆）",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-12/ecb-boe-boj-rate-hikes-to-complete-g-7-sweep-in-finale-of-2026"
+      }
+    ],
+    "color": "#7c3aed"
+  },
+  {
+    "date": "2026-12-14",
+    "type": "daily",
+    "tags": [
+      "貿易"
+    ],
+    "title": "【12/13 邁阿密】歐盟領袖與習近平會談：要求市場准入、公平競爭、供應鏈「具體而持久成果」，未宣布新協議",
+    "summary": "G20 峰會（12/14–12/15，邁阿密）前一天，Costa 與 von der Leyen 會見習近平：\n        ① 會後說明（歐洲理事會聯合說明，經 France 24、Kyiv Post 引述）：肯定雙邊貿易與投資對話有進展，但強調要「盡快轉成具體而持久的成果，特別是市場准入、公平競爭環境與可靠供應鏈」；指出存在貿易失衡、要求更平衡的夥伴關係，並要中方支持烏克蘭「可信的和平路徑」。\n        ② 背景（Bloomberg、France 24）：這是 2025 年 7 月北京峰會後雙方首次會面；習近平同日也見了德國總理 Merz。歐盟本月剛提出含緊急進口限制的反制工具；10 月貿易執委 Šefčovič 赴北京談判，避免全面貿易戰。\n        結論：沒有新的關稅或市場准入協議，歐盟維持「邊談、邊備工具」的雙軌。",
+    "public_impact": "歐洲理事會主席 Costa 與執委會主席 von der Leyen 12/13 在邁阿密 G20 峰會前會見習近平，肯定雙邊貿易對話有進展，但要求盡快在市場准入、公平競爭與可靠供應鏈上做出具體成果，並指出貿易失衡。會談沒有宣布新的關稅或市場准入協議，短期對進口成本沒有直接影響；但歐盟本月已提出緊急進口限制等反制工具，若談判沒有成果，針對特定中國製品的措施仍可能上路。",
+    "public_action": "① 本次會談無具體措施，不需調整定價或備貨；② 使用中國零件比例高的電池、磁鐵、逆變器類商品，持續評估替代來源；③ 備妥原產地與主要零件來源文件；④ 留意 G20 成果文件與 12/17–12/18 歐盟峰會。",
+    "sources": [
+      {
+        "name": "歐洲理事會：Joint read-out following their meeting with President Xi Jinping（12/13，自動抓取被擋，引文經 France 24、Kyiv Post 核對）",
+        "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/13/joint-read-out-from-president-antonio-costa-and-president-ursula-von-der-leyen-following-their-meeting-with-president-xi-jinping-miami-13-december-2026/"
+      },
+      {
+        "name": "France 24：EU leaders press Xi for 'tangible and lasting' trade results（12/14）",
+        "url": "https://www.france24.com/en/americas/20261214-eu-xi-trade-g20-summit"
+      },
+      {
+        "name": "Kyiv Post：EU Calls on China to Support 'Credible' Path to Peace in Xi Meeting（12/13）",
+        "url": "https://www.kyivpost.com/post/92854"
+      },
+      {
+        "name": "Bloomberg：China-EU Trade Tensions in Focus as Xi, Brussels Chiefs Meet（12/14，付費牆）",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-14/xi-holds-talks-with-eu-chiefs-as-brussels-toughens-trade-stance"
+      }
+    ],
+    "color": "#0891b2"
+  },
+  {
     "date": "2026-12-11",
     "type": "daily",
     "tags": [
