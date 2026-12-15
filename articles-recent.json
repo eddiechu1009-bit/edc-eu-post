@@ -1,5 +1,167 @@
 [
   {
+    "date": "2026-12-15",
+    "type": "daily",
+    "tags": [
+      "平台"
+    ],
+    "title": "【12/14 財報】MediaMarkt 母公司 Ceconomy 市集 GMV 年增 56% 到 €8.22 億，宣布與京東 Joybuy 互上平台",
+    "summary": "進展：11/13 期報京東完成收購；12/14 Ceconomy 公布入主後首份年報，並宣布與京東歐洲電商 Joybuy 合作：\n        ① 年度成績（Ceconomy 新聞稿，年度至 9/30）：營收 €240 億，按匯率與組合調整 +5.3%；調整後 EBIT €5.16 億、+27%。線上營收約 €63 億、+10%，含市集的線上占比 28.1%。\n        ② 市集（同上）：GMV +56% 到 €8.22 億，超過原訂 €7.5 億；匈牙利上線後已開 10 國。新目標是 2028/29 年度 €19 億；零售媒體收入 +84% 到 €1.68 億。\n        ③ Joybuy 合作（RetailDetail、Twinkle）：雙方互在對方網站賣貨；MediaMarktSaturn 門市當 Joybuy 取貨與退貨點，並設包裹櫃；Joybuy 與其品牌夥伴可用 MediaMarkt 零售媒體。先在哪些國家實施未公布。\n        結論：京東入主約一個月，MediaMarkt 的市集流量、門市網路與廣告版位開始對京東生態開放。",
+    "public_impact": "MediaMarkt 母公司 Ceconomy 12/14 公布 2025/26 年度財報：營收 €240 億、調整後 EBIT +27%，線上營收約 €63 億、+10%；市集 GMV 年增 56% 到 €8.22 億，已開 10 國，目標 2028/29 年度達 €19 億。同日宣布與京東旗下歐洲電商 Joybuy 合作，雙方互在對方網站銷售，MediaMarktSaturn 門市將作為 Joybuy 的取貨與退貨點，首批國家未公布。歐洲 3C 與家電品類的線上競爭對手與銷售通路都在增加。",
+    "public_action": "① 3C 與家電賣家可評估是否把 MediaMarkt 市集列入多通路規劃，並比較各通路的物流與廣告成本；② 主力商品留意 Joybuy 合作上線後的價格變化；③ 多通路時避免庫存平均分散，先確保主力通路不斷貨；④ 留意 Joybuy 與 MediaMarkt 合作的首批國家公告。",
+    "sources": [
+      {
+        "name": "Ceconomy：MediaMarktSaturn exceeds targets for Fiscal Year 2025/26（12/14 新聞稿）",
+        "url": "https://www.ceconomy-mms.com/en/article/q4fy2526"
+      },
+      {
+        "name": "RetailDetail：MediaMarkt opens marketplace to Joybuy and looks beyond electronics（12/14）",
+        "url": "https://www.retaildetail.eu/news/electronics/mediamarkt-opens-its-marketplace-to-joybuy-and-looks-beyond-electronics"
+      },
+      {
+        "name": "Twinkle：MediaMarkt en Joybuy gaan via elkaars platform verkopen（12/14）",
+        "url": "https://twinklemagazine.nl/2026/12/mediamarkt-en-joybuy-gaan-via-elkaars-platform-verkopen/index.xml"
+      }
+    ],
+    "color": "#0369a1"
+  },
+  {
+    "date": "2026-12-15",
+    "type": "daily",
+    "tags": [
+      "總經"
+    ],
+    "title": "【12/13–12/14】德國聖誕檔開局差：HDE 調查 72% 零售商不滿、76% 客流減；ifo 下修成長、估明年通膨 3.3%",
+    "summary": "三份數據同一方向：德國消費年底沒有回溫：\n        ① 實體零售（HDE，12/11–12/13 訪約 300 家）：第三個降臨節前一週，72% 不滿業績、76% 客流少於去年，只有約七分之一滿意；小型業者不滿達 80%，61% 看淡剩餘檔期。HDE 仍維持 11–12 月營收 €1,292 億、名目 +2% 的預測，人均禮物支出 €262（去年 €263）。\n        ② 電商（bevh 初步數據，TextilWirtschaft 轉述）：10–11 月線上營收 +2.6%（含稅、未扣通膨），略低於 11 月商品通膨預期 2.7%；bevh 據此下修全年預測。\n        ③ 總經（ifo，12/14）：成長預測下修為今年 1.2%、2027 年 1.1%、2028 年 0.7%（秋季為 1.4／1.2／0.8）；通膨由今年 2.7% 升到 2027 年 3.3%，能源價格 2027 年 +10.2%，部分因燃油折扣到期。ifo：「高能源價格吃掉購買力，民間消費仍弱。」\n        結論：名目營收還在成長，扣掉物價後量能約持平；明年通膨再升，消費壓力延續到 2027 年。",
+    "public_impact": "德國零售聯合會 HDE 12/11–12/13 調查約 300 家零售商，72% 不滿聖誕檔業績、76% 客流少於去年，61% 看淡剩餘檔期，但仍維持 11–12 月營收 €1,292 億、名目 +2% 的預測。電商協會 bevh 的初步數據顯示 10–11 月線上營收 +2.6%，略低於商品通膨，因此下修全年預測。ifo 12/14 下修德國今年成長到 1.2%，並估 2027 年通膨升到 3.3%、能源價格 +10.2%，民間消費持續偏弱。名目營收成長多來自價格，實際銷量大致持平。",
+    "public_action": "① 德國站主力商品確保庫存撐過 12/31，節前與聖誕到新年之間是最後兩段高峰；② 剩餘廣告預算集中在高峰日；③ 年度檢討把件數與客單價分開看；④ 2027 年上半年預先評估能源與物流成本上升對定價的影響。",
+    "sources": [
+      {
+        "name": "HDE：Weihnachtsgeschäft bisher enttäuschend（12/13 新聞稿）",
+        "url": "https://einzelhandel.de/presse/aktuellemeldungen/15472-aktuelle-hde-unternehmensumfrage-vor-drittem-advent-weihnachtsgeschaeft-bisher-enttaeuschend-drei-viertel-der-haendler-beklagen-ruecklaeufige-besucherzahlen"
+      },
+      {
+        "name": "E-commerce Germany News：HDE survey shows a disappointing start（12/14）",
+        "url": "https://ecommercegermany.com/blog/christmas-sales-in-germany-2026-hde-survey-shows-a-disappointing-start-to-the-season"
+      },
+      {
+        "name": "TextilWirtschaft：BEVH korrigiert Wachstumsprognose（部分付費牆）",
+        "url": "https://www.textilwirtschaft.de/data-markets/bevh-korrigiert-wachstumsprognose-671908"
+      },
+      {
+        "name": "ifo：ifo Institute Lowers Forecast（12/14 新聞稿）",
+        "url": "https://www.ifo.de/en/press-release/2026-12-14/ifo-institute-lowers-forecast-high-energy-prices-hold-back-recovery"
+      }
+    ],
+    "color": "#dc2626"
+  },
+  {
+    "date": "2026-12-15",
+    "type": "daily",
+    "tags": [
+      "合規"
+    ],
+    "title": "【12/16 起】歐盟 POPs 法規新增長鏈 PFCAs 與 MCCPs：含量超過門檻、且不屬豁免用途者不得投放市場",
+    "summary": "明天起適用，兩部執委會授權規章已刊登公報：\n        ① 長鏈 PFCAs（授權規章 (EU) 2026/1972）：C9–C21 全氟羧酸、其鹽與相關化合物列入 POPs 法規 (EU) 2019/1021 附件 I。物質、混合物或成品中作為非故意微量雜質的上限，PFCAs 與鹽合計 0.025 mg/kg、相關化合物 0.26 mg/kg；部分氟塑膠、PTFE 微粉等有到 2030/12/16 的較寬限值。\n        ② 中鏈氯化石蠟 MCCPs（(EU) 2026/2035）：C14–C17 氯化烷烴上限 1,000 mg/kg（0.1%）；電纜回收料製品用於道路設施或圍欄座可到 2%、至 2028/12/16；車輛與機械維修零件、重型金屬加工液等另有豁免。\n        ③ 生效（兩部規章第 2 條）：「自 2026 年 12 月 16 日起適用」，直接適用於所有會員國。BiSafe 指 ECHA 12/2 電子報已提醒此日期。\n        結論：超過上限、又不在豁免清單內的物質、混合物與成品，從明天起落入 POPs 法規的禁止範圍。",
+    "public_impact": "歐盟兩部授權規章 (EU) 2026/1972 與 (EU) 2026/2035 自 12/16 起適用，把 C9–C21 長鏈全氟羧酸（PFCAs）及其鹽、相關化合物，以及 C14–C17 中鏈氯化石蠟（MCCPs）列入 POPs 法規附件 I。非故意微量雜質的上限為 PFCAs 與鹽 0.025 mg/kg、相關化合物 0.26 mg/kg、MCCPs 1,000 mg/kg；部分氟塑膠、PTFE、回收電纜料與維修零件等有限期豁免。超過上限又不屬豁免用途的物質、混合物與成品落入禁止範圍。門檻極低，一般 RoHS 或 REACH 報告不一定涵蓋。",
+    "public_action": "① 線材、電子配件、含 PVC 或橡膠零件、含氟塗層的商品優先盤點；② 向供應商確認測試報告是否涵蓋 C9–C21 PFCAs 與 MCCPs，並寫明偵測極限；③ 已在歐盟市場的庫存如何處理，請依法規條文或檢測機構意見判斷；④ 記下 2028/12/16 與 2030/12/16 兩個豁免到期日。",
+    "sources": [
+      {
+        "name": "EUR-Lex：授權規章 (EU) 2026/1972（PFCAs）",
+        "url": "https://eur-lex.europa.eu/eli/reg_del/2026/1972/oj"
+      },
+      {
+        "name": "EUR-Lex：授權規章 (EU) 2026/2035（MCCPs）",
+        "url": "https://eur-lex.europa.eu/eli/reg_del/2026/2035/oj/eng"
+      },
+      {
+        "name": "ChemRadar：EU Officially Adds C9-C21 PFCAs and MCCPs to the POPs Regulation（12/10）",
+        "url": "https://www.chemradar.com/en/news/detail/g6q9gdyfib5s"
+      },
+      {
+        "name": "BiSafe：MCCPs: POPs requirements from 16 December（12/8）",
+        "url": "https://www.bisafe.si/en/mccp-chlorinated-paraffins-pops-december-2026"
+      },
+      {
+        "name": "QualiInspect：Two New EU POPs Rules Apply from 16 December（12/15）",
+        "url": "https://www.qualiinspect.com/en/news/eu-pops-pfcas-mccps-apply-december-2026"
+      }
+    ],
+    "color": "#ea580c"
+  },
+  {
+    "date": "2026-12-15",
+    "type": "daily",
+    "tags": [
+      "合規"
+    ],
+    "title": "【12/15 全會】歐洲議會表決電池簡化案：只豁免舊合約工業電池，2/18 電池護照與全電池 QR 碼日期不變",
+    "summary": "業界流傳「電池護照延後」，本期逐條核對原文：\n        ① 現行日期（電池法規 (EU) 2023/1542 合併版）：2027/2/18 起，第 77 條電池護照適用於 LMT 電池（電動自行車、滑板車等）、容量 >2 kWh 的工業電池與電動車電池；第 13(6) 條要求所有電池加印 QR 碼；第 11 條可拆換規定同日適用。執委會電池護照頁同樣寫 2/18。\n        ② 議會版修正（ENVI 報告 A10-0327/2026，12/1 以 58 比 10、11 票棄權通過）：第 77 條新增 10a 項，僅限 2023/8/17 前簽約、且 2033/2/18 前投放的工業電池免電池護照。排入 12/14–12/17 全會（digiproductpass 指 12/15 表決），通過後還要與理事會談判。\n        ③ 真正延後的是盡職調查（理事會新聞稿）：供應鏈盡職調查義務已在 2025 年 7 月延到 2027/8/18。\n        ④ Omnibus IV（理事會 12/11 定案）：符合性聲明、說明書改「數位優先」，修正範圍含電池法（GMA Labs）；多數條款生效後 30 個月才適用。\n        結論：目前已通過或提出的修正，都沒有移動 2/18 的電池護照日期。",
+    "public_impact": "歐盟電池法規 (EU) 2023/1542 規定，2027/2/18 起電動自行車與滑板車等 LMT 電池、容量超過 2 kWh 的工業電池與電動車電池須有電子「電池護照」，所有電池須加印 QR 碼，可拆換規定同日適用。歐洲議會本週全會表決的簡化案，只豁免 2023/8/17 前簽約、2033/2/18 前投放的工業電池，通過後仍須與理事會談判；目前沒有任何修正移動 2/18 日期。真正延後的是供應鏈盡職調查，改為 2027/8/18。理事會 12/11 通過的 Omnibus IV 讓符合性聲明與說明書改為數位優先，但多數條款要 30 個月後才適用。",
+    "public_action": "① 電動自行車、滑板車、儲能電源賣家確認 2/18 後投放歐盟市場的電池已備妥電池護照；② 其他含電池商品準備 QR 碼與對應資訊；③ 不要因「延後」傳言暫停準備；④ 符合性聲明與說明書在 Omnibus IV 適用前照現行規定辦理。",
+    "sources": [
+      {
+        "name": "EUR-Lex：電池法規 (EU) 2023/1542 合併版（第 11、13、77 條）",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R1542-20260813"
+      },
+      {
+        "name": "執委會：Digital product passport – batteries",
+        "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/batteries_en"
+      },
+      {
+        "name": "歐洲議會：ENVI 報告 A10-0327/2026",
+        "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0327_EN.html"
+      },
+      {
+        "name": "歐洲議會：12/14–12/17 全會簡報（PDF）",
+        "url": "https://www.europarl.europa.eu/pdfs/news/expert/2026/12/briefing/20261207BRI49265/20261207BRI49265_en.pdf"
+      },
+      {
+        "name": "理事會：Omnibus IV 定案（12/11）",
+        "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/simplification-council-greenlights-new-laws-to-support-growing-businesses-and-fast-track-digitalisation/"
+      },
+      {
+        "name": "digiproductpass：Is the battery passport deadline being postponed?（12/10）",
+        "url": "https://www.digiproductpass.com/blog/is-the-battery-passport-deadline-postponed"
+      },
+      {
+        "name": "GMA Labs：EU Omnibus IV Declaration of Conformity（12/11）",
+        "url": "https://www.gmalabs.com/post/eu-omnibus-iv-declaration-of-conformity-council-adopts"
+      }
+    ],
+    "color": "#7c3aed"
+  },
+  {
+    "date": "2026-12-15",
+    "type": "daily",
+    "tags": [
+      "平台"
+    ],
+    "title": "【12/8 工作文件】德國聯邦卡特爾署：AI 購物代理可能讓市集偏袒自家商品，零售商恐失去與顧客的直接接觸",
+    "summary": "這是工作文件、不是執法決定，但點名的風險正是市集賣家在意的流量分配：\n        ① 新中介（聯邦卡特爾署 12/8 新聞稿）：購物代理普及後，市集與網路零售商可能失去與顧客的直接接觸；代理彙集需求，提供者議價力上升，市場可能集中到少數業者。\n        ② 自我偏好（同上）：市集可推出自家購物代理並偏袒自家商品；代理通常只給少數建議、依個人偏好推薦且決策不透明，效果更強；代理越了解用戶，越難換供應商。\n        ③ 執法難題（署長 Mundt）：代理決策難以重建，自我偏好與代理之間的協調都更難舉證；現行《限制競爭法》第 19a 條與 DMA 原則上可處理。署方公開徵求意見。\n        ④ 外界解讀：Relevant Audience 強調並非執法決定，Digital Watch 指文件供各方表示意見；PPC Land 引述報告：違法的資訊交換，不會因為改由 AI 代理進行就變合法。\n        結論：德國主管機關已把「AI 代理推薦誰」列為競爭法議題，平台 AI 助理的推薦規則未來可能被要求更透明。",
+    "public_impact": "德國聯邦卡特爾署 12/8 發布「AI 代理與競爭」工作文件，指出購物代理普及後，市集與網路零售商可能失去與顧客的直接接觸；市集若推出自家購物代理，可能偏袒自家商品，且代理只給少數建議、決策不透明，效果更強。署方表示現行《限制競爭法》第 19a 條與 DMA 原則上可處理，但舉證更難，並公開徵求意見。這份文件不是執法決定。對賣家而言，AI 代理只推薦少數商品，商品資料完整度與價格競爭力的重要性會提高。",
+    "public_action": "① 主力商品補齊屬性、規格與相容性資訊，方便 AI 代理讀取；② 整理常見問題與商品說明，減少資訊缺口；③ 留意德國聯邦卡特爾署意見徵集後的動作；④ 不要只依賴單一平台的推薦流量，保留自有顧客接觸管道。",
+    "sources": [
+      {
+        "name": "Bundeskartellamt：publishes working paper on AI agents and competition（12/8 新聞稿）",
+        "url": "https://www.bundeskartellamt.de/SharedDocs/Meldung/EN/Pressemitteilungen/2026/12_07_2026_KI-Agenten.html"
+      },
+      {
+        "name": "Digital Watch：Germany regulator issues paper on AI Agent and competition（12/10）",
+        "url": "https://dig.watch/updates/germany-issues-paper-on-ai-agents-and-competition"
+      },
+      {
+        "name": "PPC Land：Bundeskartellamt warns AI shopping agents may shop for their owners（12/10）",
+        "url": "https://ppc.land/bundeskartellamt-warns-ai-shopping-agents-may-shop-for-their-owners"
+      },
+      {
+        "name": "Relevant Audience：Germany flags AI shopping agent steering risk（12/14）",
+        "url": "https://www.relevantaudience.com/ai/bundeskartellamt-agentic-ai-competition"
+      }
+    ],
+    "color": "#0891b2"
+  },
+  {
     "date": "2026-12-14",
     "type": "daily",
     "tags": [
