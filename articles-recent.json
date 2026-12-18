@@ -1,5 +1,147 @@
 [
   {
+    "date": "2026-12-18",
+    "type": "daily",
+    "tags": [
+      "合規"
+    ],
+    "title": "【12/15 全會】歐洲議會通過 PPWR 授權代表暫停：只限歐盟境內業者、單一國年投放包裝 <1 噸",
+    "summary": "進展：議會與理事會先前已談定文字（本報關鍵日期已列），12/15 議會全會正式表決通過，剩理事會通過與公報刊登：\n        ① 表決（歐洲議會新聞稿 12/15）：570 票贊成、8 票反對、68 票棄權。理事會通過後刊登公報，刊登 3 天後生效。\n        ② 誰可免（同上）：包裝法規（PPWR）原本要求生產者在每個銷售會員國指定 EPR 授權代表。新規只對歐盟境內設立、且每年在另一會員國投放包裝未滿 1 噸的生產者暫停這項義務；超過門檻的微型企業（10 人以下、年營收或資產負債表 €200 萬以下），會員國可自行決定是否也豁免。\n        ③ 不變的（同上）：EPR 費用、減廢等其他義務不受影響。這是只針對包裝的暫行措施；電池、紡織、電子廢棄物等留給之後的《循環經濟法》處理。\n        ④ 時程與細節（Ecommerce News 12/17）：1 噸門檻按每個會員國、每個曆年計算，豁免適用到 2032/1/1（官方原文未核對）；理事會預期跟進，最快年底前生效。\n        結論：鬆綁的是「歐盟境內的小量跨境賣家」。依議會新聞稿文字，歐盟境外直接賣進歐盟的業者不在暫停範圍內。",
+    "public_impact": "歐洲議會 12/15 以 570 票贊成通過包裝法規（PPWR）修正：歐盟境內設立、且每年在另一會員國投放包裝未滿 1 噸的生產者，暫停在該國指定 EPR 授權代表的義務；會員國可另行豁免微型企業。EPR 費用與減廢等其他義務不變。依議會新聞稿，暫停只適用歐盟境內業者，歐盟境外直接銷售的賣家仍須在各國指定授權代表。理事會通過並刊登公報後 3 天生效；媒體報導豁免適用到 2032/1/1，正式條文待公報確認。",
+    "public_action": "① 歐盟境外賣家不要因「包裝授權代表取消」的標題停掉現有服務；② 有歐盟法人的賣家逐國計算年包裝重量，低於 1,000 kg 的國家請 EPR 服務商確認是否適用；③ 正式生效前維持現有合約；④ 留意理事會通過與公報刊登日期。",
+    "sources": [
+      {
+        "name": "歐洲議會：Simplifying obligations on packaging waste management for small producers（12/15 新聞稿）",
+        "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49334/simplifying-obligations-on-packaging-waste-management-for-small-producers"
+      },
+      {
+        "name": "Ecommerce News：EU eases packaging rules for smaller cross-border online retailers（12/17）",
+        "url": "https://ecommercenews.eu/eu-eases-packaging-rules-for-smaller-cross-border-online-retailers/"
+      },
+      {
+        "name": "EUR-Lex：COM(2025) 980 執委會環境法規簡化通訊（背景）",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=COM:2025:980:FIN"
+      }
+    ],
+    "color": "#0369a1"
+  },
+  {
+    "date": "2026-12-18",
+    "type": "daily",
+    "tags": [
+      "總經"
+    ],
+    "title": "【12/17】ECB 升息 1 碼到 2.75%（12/23 生效）、明年通膨預測上修到 3.1%；歐元區 11 月 HICP 降到 3.7%",
+    "summary": "進展：12/11 期報導 Reuters 調查全數預期升息；12/17 決議落地，同日公布 11 月通膨終值：\n        ① 決議（ECB 新聞稿）：三大利率各升 25 個基點，存款利率 2.75%、主要再融資 2.90%、邊際放款 3.15%，12/23 生效；Reuters 指這是今年第三次升息。ECB 不預設之後的利率路徑。\n        ② 預測（ECB 員工預測、Reuters 對照）：整體通膨 2026、2027 年都是 3.1%（9 月預測 2027 年為 2.5%），2028 年 2.3%；核心通膨 2027 年 2.8%（原 2.6%）。GDP 2026 年 1.1%、2027 年 1.4%。\n        ③ 11 月 HICP（Eurostat 12/17）：3.7%，10 月 4.0%；能源 +17.9%、非能源工業品 +1.1%、服務 +3.1%。德 2.7%、法 3.1%、義 5.6%、西 4.1%、荷 2.9%。\n        ④ 市場解讀（Reuters）：Deutsche Bank 認為這可能是本輪最後一次升息；AFS 認為 2027 年第一季仍可能再升。決議時歐元約 $1.0714。歐洲議會 12/15 已同意由 Hernández de Cos 接任 ECB 總裁。\n        結論：通膨從高點回落，但 ECB 把回到 2% 的時間推到 2028 年，歐元利率短期不會降。",
+    "public_impact": "ECB 12/17 將三大利率各調高 25 個基點，存款利率 2.75%，12/23 生效，並把 2027 年通膨預測由 2.5% 上修到 3.1%、核心通膨 2.8%，預估 2028 年才回到 2% 附近。同日 Eurostat 公布歐元區 11 月通膨 3.7%（10 月 4.0%），義大利 5.6% 最高、德國 2.7%。歐元融資成本短期不會下降；非能源工業品價格只漲 1.1%，多數品類以通膨為由漲價的空間有限。",
+    "public_action": "① 有歐元借款的賣家以 2.75% 存款利率重估明年第一季補貨成本，庫存天數長的 SKU 優先調整；② 義大利站消費者對價格較敏感，促銷與定價可與德國站分開規劃；③ 留意 1/6 歐元區 12 月通膨快估與 2/3–2/4 ECB 會議。",
+    "sources": [
+      {
+        "name": "ECB：Monetary policy decisions（12/17 新聞稿）",
+        "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+      },
+      {
+        "name": "Eurostat：Annual inflation down to 3.7% in the euro area（12/17）",
+        "url": "https://ec.europa.eu/eurostat/product?code=2-17122026-ap"
+      },
+      {
+        "name": "Reuters：ECB raises key inflation projection（12/17）",
+        "url": "https://www.reuters.com/markets/europe/ecb-raises-key-inflation-projection-2026-12-17/"
+      },
+      {
+        "name": "Reuters：VIEW ECB raises rates for third time this year（12/17）",
+        "url": "https://www.reuters.com/markets/europe/view-ecb-raises-rates-third-time-this-year-2026-12-17/"
+      },
+      {
+        "name": "歐洲議會新聞室：MEPs endorse Pablo Hernández de Cos for ECB president（12/15）",
+        "url": "https://www.europarl.europa.eu/news/en/press-room"
+      }
+    ],
+    "color": "#dc2626"
+  },
+  {
+    "date": "2026-12-18",
+    "type": "daily",
+    "tags": [
+      "總經"
+    ],
+    "title": "【12/17】BoE 以 5 比 4 意外維持 4%、暗示 2 月可升；Currys 稱遊戲主機缺貨、筆電需求轉弱，股價跌 15%",
+    "summary": "進展：12/14 期報導 BofA 押 BoE 以 5 比 4 升息；結果同樣 5 比 4，但方向相反：\n        ① 決議（BoE 貨幣政策摘要 12/17）：MPC 5 比 4 維持 4%，4 人主張升到 4.25%。11 月 CPI 3.6%、服務通膨 3.7%，都與 10 月持平；預期明年年中升到約 4%，因能源價格反映到家用帳單，但高點比 11 月預估低。11 月剛升息，委員會認為不需連升，最快 2 月可再升；下次會議 2/4。\n        ② 市場反應（Reuters、Guardian）：許多投資人原本押升息；英鎊對美元跌 0.2% 到 $1.2729，對歐元 84.05 便士，Guardian 指英鎊觸及 20 個月低點。Moneycorp 認為這是延後而非放棄升息。\n        ③ Currys（Reuters 12/17）：英國最大家電 3C 零售商表示 10 月底後銷售成長「略為放緩」，原因是記憶體晶片短缺造成 PS5、Xbox 缺貨，以及筆電需求轉弱；股價早盤 −15%。上半年營收 +6% 到 £44.7 億，全年獲利展望不變，1/21 公布旺季業績。Peel Hunt 提到明年第一季要面對升息與能源漲價；Reuters 另報英國 1 月能源價格上限 +26%。\n        結論：英國利率暫停但沒有轉向，3C 品類的供給與需求兩端同時出現壓力。",
+    "public_impact": "英格蘭銀行 12/17 以 5 比 4 維持利率 4%，4 位委員主張升到 4.25%，並表示最快 2 月可能再升。英國 11 月 CPI 3.6%，預期明年年中升到約 4%。決議後英鎊對美元跌到約 $1.273，Guardian 指觸及 20 個月低點。同日英國家電 3C 零售商 Currys 表示，記憶體短缺造成遊戲主機缺貨、加上筆電需求轉弱，10 月底後銷售成長放緩，股價跌 15%。英國 1 月能源價格上限再升 26%，消費壓力延續。",
+    "public_action": "① 英國站營收占比高的賣家，以目前英鎊匯率重算 1 月毛利；② 3C 與週邊賣家 1 月補貨以近 8 週實際銷量為準，不沿用旺季預測；③ 留意 1/21 Currys 旺季業績與 2/4 英格蘭銀行會議。",
+    "sources": [
+      {
+        "name": "Bank of England：Bank Rate maintained at 4% - December 2026 Monetary Policy Summary（12/17）",
+        "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+      },
+      {
+        "name": "Reuters：VIEW Bank of England surprises with decision to leave rates on hold（12/17）",
+        "url": "https://www.reuters.com/world/uk/view-bank-england-surprises-with-decision-leave-rates-hold-2026-12-17/"
+      },
+      {
+        "name": "Guardian：Bank of England holds interest rates at 4%, but hints at rate rise in February（12/17）",
+        "url": "https://www.theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates"
+      },
+      {
+        "name": "Reuters：UK's Currys shares tumble as gaming console shortage slows sales growth（12/17）",
+        "url": "https://www.reuters.com/business/retail-consumer/uks-currys-sales-growth-moderates-shortage-gaming-consoles-2026-12-17/"
+      }
+    ],
+    "color": "#ea580c"
+  },
+  {
+    "date": "2026-12-18",
+    "type": "daily",
+    "tags": [
+      "物流"
+    ],
+    "title": "【12/10 公告】奧地利郵政約 €1 億收購 Seven Senders 九成股權：跨境包裹平台、服務 22 國，預計明年 Q1 完成",
+    "summary": "歐洲國營郵政往跨境電商物流平台擴張：\n        ① 交易（奧地利郵政新聞稿 12/10）：收購柏林 Seven Senders 90% 股權，價格約 €1 億；須取得主管機關核准，預計 2027 年第一季完成。兩位創辦人保留 10%，續任總經理。\n        ② Seven Senders 是什麼（同上、LOGISTIK HEUTE）：2015 年成立的跨境包裹平台，不自有運輸、串接各地承運商，從結帳、最後一哩到退貨都包；服務逾 100 家寄件客戶、活躍於 22 國，2026 年營收預估逾 €1.8 億、約 180 名員工、有獲利。\n        ③ 集團布局（Ecommerce News、LOGISTIK HEUTE）：奧地利郵政今年已持有保加利亞 euShipments.com 70% 股權，該公司又買下斯洛伐克 FHB Group；三家合計年營收約 €3 億，將成為集團新事業部，目標是泛歐跨境與電商倉配業務。\n        結論：繼 DHL、DPD 之後，又一家郵政集團用收購方式補跨境電商的軟體與網路。",
+    "public_impact": "奧地利郵政 12/10 宣布以約 €1 億收購柏林跨境包裹平台 Seven Senders 九成股權，預計 2027 年第一季完成。Seven Senders 不自有運輸、串接各地承運商，涵蓋結帳、最後一哩與退貨，服務 22 國、2026 年營收預估逾 €1.8 億。奧地利郵政今年也已入主保加利亞 euShipments.com 與斯洛伐克 FHB Group，三家合計年營收約 €3 億。歐洲跨境電商物流持續整合，從歐盟倉跨國出貨的方案選擇增加，特別是中東歐方向。",
+    "public_action": "① 交易尚未完成，先列入觀察；② 有自營網站或多平台的賣家，比較跨境出貨方案時列出到貨天數、退貨處理與每件總成本；③ 留意主管機關核准與交割後的服務整合公告。",
+    "sources": [
+      {
+        "name": "Austrian Post：Austrian Post acquires 90 per cent stake in Seven Senders（12/10 新聞稿）",
+        "url": "https://news.post.at/presse/en/post/id/2375480/AUSTRIAN%20POST%20ACQUIRES%2090%20PER%20CENT%20STAKE%20IN%20SEVEN%20SENDERS"
+      },
+      {
+        "name": "LOGISTIK HEUTE：Österreichische Post übernimmt Seven Senders（12/11）",
+        "url": "https://logistik-heute.de/news/e-commerce-oesterreichische-post-uebernimmt-seven-senders-297507.html"
+      },
+      {
+        "name": "Ecommerce News：Austrian Post acquires Seven Senders（12/15）",
+        "url": "https://ecommercenews.eu/austrian-post-acquires-seven-senders/"
+      }
+    ],
+    "color": "#7c3aed"
+  },
+  {
+    "date": "2026-12-18",
+    "type": "daily",
+    "tags": [
+      "貿易"
+    ],
+    "title": "【12/16–12/17 全會】歐洲議會同意歐盟—印尼 CEPA（逾 98% 稅目取消關稅）與歐韓數位貿易協定",
+    "summary": "議會本週連過兩項亞洲貿易協定，都只剩理事會締結：\n        ① 歐盟—印尼 CEPA（歐洲議會 12/16）：471 票贊成、91 反對、80 棄權；投資保護協定 528 票贊成。CEPA 取消雙邊幾乎所有商品的進口關稅，涵蓋逾 98% 稅目；11/21 簽署，是歐盟繼新加坡、越南後第三個與東協成員的雙邊貿易協定。\n        ② 原產地規則（執委會稅務與關務總署 12/15）：已公布 CEPA 第 3 章原產地規則指引文件；網頁寫「即將適用」，適用日尚未公布。\n        ③ 歐韓數位貿易協定（歐洲議會 12/17）：473 票贊成、85 反對、25 棄權。內容包括移除不合理的跨境資料流限制、永久禁止對電子傳輸課關稅、電子合約與簽章的法律確定性、加強線上消費者保護；最快 2027 年春季生效，日期未定。\n        結論：歐盟在對中國依賴的政策背景下，加速與東南亞、韓國的貿易連結。",
+    "public_impact": "歐洲議會 12/16 以 471 票贊成同意歐盟—印尼全面經濟夥伴協定（CEPA），雙邊逾 98% 稅目將取消進口關稅；執委會已公布原產地規則指引，適用日尚未公布，仍待理事會締結。12/17 議會也同意歐韓數位貿易協定，永久禁止對電子傳輸課關稅，最快 2027 年春季生效。在印尼生產的商品，符合原產地規則後進歐盟的關稅成本可望下降。",
+    "public_action": "① 在印尼有生產或代工的賣家，先閱讀執委會 CEPA 原產地規則指引，確認商品是否符合；② 以現行關稅與 0% 試算主力商品到岸成本差；③ 留意理事會締結與適用日公告。",
+    "sources": [
+      {
+        "name": "歐洲議會：More trade with Indonesia, less dependence on China（12/16）",
+        "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49335/more-trade-with-indonesia-less-dependence-on-china"
+      },
+      {
+        "name": "執委會稅務與關務總署：EU-Indonesia CEPA 原產地規則指引（12/15）",
+        "url": "https://taxation-customs.ec.europa.eu/customs/international-affairs/third-countries/indonesia_en"
+      },
+      {
+        "name": "歐洲議會：EU and South Korea cut digital barriers（12/17）",
+        "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49337/from-online-shopping-to-cloud-services-eu-and-south-korea-cut-digital-barriers"
+      }
+    ],
+    "color": "#0891b2"
+  },
+  {
     "date": "2026-12-15",
     "type": "daily",
     "tags": [
@@ -2682,235 +2824,5 @@
       }
     ],
     "color": "#7c3aed"
-  },
-  {
-    "date": "2026-11-17",
-    "type": "daily",
-    "tags": [
-      "平台"
-    ],
-    "title": "【11/16】Amazon Haul「分散式配送」上線歐洲五站：FBA 商品可被自動跨刊到低價商店，只能整帳號退出",
-    "summary": "Haul 不再只是中國直郵低價店，FBA 商品也會被放進去：\n        ① 範圍（Ecommerce News Europe，11/16）：Haul 分散式配送（Distributed Fulfillment）已在英、德、法、義、西上線，也就是 Haul 去年在歐洲開站的五國。Amazon 可自行挑選當地倉的 FBA 商品，同時在主站與 Haul 商店販售；Haul 商品多數低於 €20。\n        ② 費用與控制權：賣家仍是登記賣方，配送費與佣金與一般 FBA 相同。賣家可在 Seller Central 查哪些商品被加入，但不能逐一加減，只能整個帳號退出。\n        ③ 美國先例（Marketplace Pulse，11/12）：Amazon.com 約 18.4 萬名、約 40% 的活躍賣家已有商品在 Haul，多數是被跨刊而非自行報名；各賣家熱門 Haul 商品的中位價 $9.98。Amazon 11/9 宣布美國站 Haul 商品會出現在一般搜尋結果，Haul 商品兩年成長 25 倍到逾 1,000 萬件。\n        結論：歐洲站是否也開放搜尋整合，報導指出目前仍不明。",
-    "public_impact": "Amazon Haul 分散式配送已在英、德、法、義、西五個歐洲站上線。Amazon 可自行挑選當地倉庫的 FBA 商品，同時在主站與 Haul 低價商店販售，Haul 商品多數低於 €20。賣家仍是登記賣方，佣金與配送費與一般 FBA 相同；賣家可在後台查詢哪些商品被加入，但不能逐一調整，只能整個帳號退出。美國站已有約 40% 活躍賣家的商品在 Haul，且 Haul 商品已進入一般搜尋結果；歐洲站是否跟進仍不明。低單價品類賣家在黑五前後最可能受到影響。",
-    "public_action": "① 到後台查詢哪些商品已被加入 Haul，先了解範圍；② 黑五期間先觀察被加入商品的銷量變化，不急著退出；③ 有品牌定位考量的賣家，把低價曝光帶來的流量與品牌形象一起評估，再決定是否整個帳號退出；④ 留意歐洲站是否開放 Haul 商品進入一般搜尋，屆時重新檢視低單價商品定價。",
-    "sources": [
-      {
-        "name": "Ecommerce News Europe：Amazon Haul Distributed Fulfillment available in Europe（11/16）",
-        "url": "https://ecommercenews.eu/amazon-haul-distributed-fulfillment-available-in-europe/"
-      },
-      {
-        "name": "Marketplace Pulse：Amazon Has Put Four in Ten Sellers on Haul（11/12）",
-        "url": "https://www.marketplacepulse.com/articles/amazon-has-put-four-in-ten-sellers-on-haul"
-      },
-      {
-        "name": "About Amazon：Amazon Haul's early Haul-iday deals event（11/9，美國站）",
-        "url": "https://www.aboutamazon.com/news/retail/amazon-haul-sale-ultra-low-price-deals"
-      }
-    ],
-    "color": "#0369a1"
-  },
-  {
-    "date": "2026-11-17",
-    "type": "daily",
-    "tags": [
-      "貿易"
-    ],
-    "title": "【11/16】英歐 11/20 峰會前夕：英相 Burnham 稱「脫歐沒有成功」，預計簽農食品檢疫、碳市場、青年交流三項協議",
-    "summary": "英歐關係重設進入簽約週，但範圍集中在食品與碳市場：\n        ① Burnham 演講（Reuters，11/15–11/16）：英國首相在倫敦市長晚宴的外交政策演講稱「我們得到的脫歐沒有成功，失去的比得到的多」，並要開啟對英歐長期關係的全國討論；但週五協議仍守住不回關稅同盟、單一市場、人員自由移動三條紅線，這些紅線約束工黨到 2029 年大選。\n        ② 談判內容（Guardian 直播，11/16 英歐議會夥伴大會）：歐盟貿易執委 Šefčovič 希望週五在動植物檢疫（SPS）、碳排交易系統連結、青年交流三方面達成協議；英國參與歐盟電力內部市場須分擔凝聚基金，本週談不完。英方 EU 關係部長 Falconer 說協議後會提主法案實施，並看好英國汽車業取得「Made in Europe」限制的豁免。\n        ③ 供應鏈：峰會也將討論如何保護雙方共同的供應鏈。\n        結論：議程沒有一般消費品通關簡化，英國與歐盟仍是兩套關務。",
-    "public_impact": "英國首相 Burnham 11/16 演講稱脫歐「沒有成功」，英歐將在 11/20 布魯塞爾峰會簽署動植物檢疫、碳排交易系統連結與青年交流三項協議。但英國仍不回關稅同盟、單一市場與人員自由移動，這三條紅線到 2029 年大選前都有效。對多數消費品賣家而言，英國與歐盟之間仍需分開報關、分開庫存與 VAT，短期沒有變化；食品相關品類若協議簽成，英歐之間的檢疫文件可能減少，需等協議文本確認範圍。",
-    "public_action": "① 同時經營英國與歐盟的賣家，維持兩套庫存與 VAT 註冊規劃，不因新聞提前調整；② 食品、保健食品類賣家在峰會後查閱協議文本，確認檢疫簡化涵蓋的品類；③ 留意英國後續提出的實施法案時程；④ 英歐長期關係的討論可列為 2029 年後佈局的觀察項目。",
-    "sources": [
-      {
-        "name": "Reuters：UK PM Burnham ready to confront 'obvious truth' of Brexit's costs（11/15）",
-        "url": "https://www.reuters.com/world/uk/uk-pm-burnham-ready-confront-obvious-truth-brexits-costs-2026-11-15/"
-      },
-      {
-        "name": "The Guardian 政治直播：Falconer 與 Šefčovič 在英歐議會夥伴大會發言（11/16）",
-        "url": "https://www.theguardian.com/politics/live/2026/nov/16/ed-miliband-russell-brand-andy-burnham-brexit-eu-milburn-review-young-people-employment-uk-politics-latest-news"
-      }
-    ],
-    "color": "#dc2626"
-  },
-  {
-    "date": "2026-11-17",
-    "type": "daily",
-    "tags": [
-      "總經"
-    ],
-    "title": "【11/16 Eurostat】歐元區 9 月工業生產月增 0.2%、年減 1.5%：市場改押 ECB 到 2027 年底升息三次，歐元跌到 19 個月低點",
-    "summary": "進展：11/13 是經濟學家調查一致押 12 月升息，這週市場定價再往上加：\n        ① 工業生產（Eurostat，11/16）：9 月歐元區月增 0.2%（8 月 −0.5%）、年減 1.5%；耐久消費品月增 1.3%、年增 1.6%，非耐久消費品年減 7.5%。德國月增 1.3%、義大利 +1.2%、西班牙 +0.9%、法國 −0.5%；荷蘭年增 8.8%。\n        ② 利率定價（Reuters，11/16）：歐元短期利率遠期反映 12 月升息一碼、2027 年再升兩次；德國 2 年期殖利率升到 3.14%，10 年期一度到 3.399%、三週半高。法德 10 年利差 155 基點，低於 10 月底的 177 基點。\n        ③ 匯率（Reuters，11/17）：美元指數升到 103.66、2025/4/2 以來最高，歐元跌到 $1.0985、19 個月低點；市場視 Fed 12 月升息為定局。\n        結論：工業小幅回穩但年減擴大，利率和匯率兩邊都對歐元營收不利。",
-    "public_impact": "Eurostat 11/16 公布歐元區 9 月工業生產月增 0.2%、年減 1.5%，德、義、西回升，法國下滑。市場定價已反映 ECB 12 月升息一碼、2027 年再升兩次；美元指數升到 2025 年 4 月以來最高，歐元跌到 $1.0985、19 個月低點。以美元採購、歐元售價的賣家毛利受到擠壓，黑五到聖誕的歐元營收換回美元會比年初規劃少；利率上升也可能讓高單價、常用分期付款的品類在年底需求轉弱。",
-    "public_action": "① 以 EUR/USD 1.10 重新計算旺季主力商品毛利，毛利不足的商品調整折扣深度；② 大額歐元收入分批結匯，避免集中在單一時點；③ 家電、家具等高單價品類以黑五實際銷量修正 12 月備貨；④ 關注 11/20 歐元區消費信心、11/24 德國 Ifo 與 12 月 ECB 會議。",
-    "sources": [
-      {
-        "name": "Eurostat：Industrial production up by 0.2% in the euro area and by 0.5% in the EU（11/16）",
-        "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/4-16112026-ap"
-      },
-      {
-        "name": "Reuters：Euro zone yields edge up as traders bet on three ECB hikes by late 2027（11/16）",
-        "url": "https://www.reuters.com/markets/europe/euro-zone-yields-rise-traders-bet-three-ecb-hikes-by-late-2027-2026-11-16/"
-      },
-      {
-        "name": "Reuters：US dollar hits 19-month peak on Fed hike bets（11/17）",
-        "url": "https://www.reuters.com/world/africa/us-dollar-hits-19-month-peak-fed-hike-bets-aussie-dips-2026-11-17/"
-      }
-    ],
-    "color": "#ea580c"
-  },
-  {
-    "date": "2026-11-17",
-    "type": "daily",
-    "tags": [
-      "總經"
-    ],
-    "title": "【11/16】英鎊連五跌到 $1.317、BoE 年底前升息機率 92%：NielsenIQ 稱 38% 英國消費者改買較便宜品牌",
-    "summary": "英國旺季前同時出現匯率走弱、升息預期與消費降級：\n        ① 匯率與利率（Reuters，11/16–11/17）：英鎊連五個交易日下跌、5 月以來最長跌勢，11/17 亞洲盤到 $1.3172；兌歐元持平在 83.42 便士。LSEG 數據顯示市場押 BoE 年底前再升息的機率 92%，到 2027 年 12 月累計近四碼。ING 策略師 Pesole 認為市場押太多次升息。\n        ② 數據週：英國官方就業數據 11/17、通膨 11/18 公布。\n        ③ 消費降級（Retail Gazette，11/16）：NielsenIQ 指 38% 英國消費者過去一年改買較低價品牌，線上購買平價替代香水（dupe）年增 17%；YPulse 調查 13–39 歲英國消費者 44% 過去一年買過 dupe。另有 Savvy Marketing 調查指近 80% 仍願為覺得值得的偶爾奢侈品多付錢。\n        結論：黑五前英國買家對價格更敏感，英鎊走弱也讓英鎊回款換回美元變少。",
-    "public_impact": "英鎊 11/16 起連五個交易日下跌，11/17 到 $1.3172，市場押英國央行年底前再升息的機率達 92%。NielsenIQ 指 38% 英國消費者過去一年改買較低價品牌，線上平價替代香水購買年增 17%；但也有調查顯示近 80% 消費者仍願為覺得值得的商品多付錢。對英國站賣家而言，旺季買家更看重性價比，中價位、規格扎實的商品有機會；同時英鎊走弱讓以美元計算成本的賣家毛利變薄。以「名牌平替」行銷則有商標與侵權風險。",
-    "public_action": "① 英國站商品文案強調規格、保固、材質等可驗證的優勢，避免使用其他品牌名稱做比較；② 以 GBP/USD 1.31 重新計算主力商品毛利；③ 關注 11/18 英國 10 月 CPI、11/20 10 月零售與 12 月英國央行會議；④ 旺季折扣優先放在性價比定位清楚的商品。",
-    "sources": [
-      {
-        "name": "Reuters：Sterling poised for fifth daily drop as dollar rally continues（11/16）",
-        "url": "https://www.reuters.com/world/uk/sterling-poised-fifth-daily-drop-dollar-rally-continues-2026-11-16/"
-      },
-      {
-        "name": "Retail Gazette：Christmas 'dupes' boom as shoppers turn to cut-price luxury alternatives（11/16）",
-        "url": "https://www.retailgazette.co.uk/blog/2026/11/christmas-dupes-boom-as-shoppers-turn-to-cut-price-luxury-alternatives/"
-      }
-    ],
-    "color": "#7c3aed"
-  },
-  {
-    "date": "2026-11-16",
-    "type": "daily",
-    "tags": [
-      "平台"
-    ],
-    "title": "【11/12】Amazon 歐盟八站旺季 Prime 配送門檻暫調：11/15–2027/1/9 生效，德法西準時率須 ≥92%",
-    "summary": "旺季 Prime 資格改看另一套配送速度分布，11/15 起已生效：\n        ① 範圍（Seller Central 德國站論壇公告）：FBA、FBM 與 Amazon 自營商品，涵蓋德、法、西、荷、波、瑞、比、愛八站，英國、義大利不在名單；期間 2026/11/15–2027/1/9，1/10 恢復一般標準。Amazon 說明旺季配送量大，賣家與物流商可能延誤。\n        ② 標準尺寸與低價商品：德國境內須 10% 一天內、35% 兩天內、65% 四天內送達；其他七站境內 25% 兩天、65% 四天；跨境 5% 三天、15% 四天、35% 六天內。\n        ③ 大件：特大件境內 5% 五天、15% 六天內；超大件境內 10% 三天、30% 四天、45% 十天內。\n        ④ 準時送達率（OnlinehändlerNews，11/12）：所有品類德法西須 ≥92%，荷波瑞比愛 ≥90%；成績看「Prime 由賣家配送」儀表板與 FBA「Prime 資格」庫存報告。\n        結論：跨境配送有獨立門檻，從德國出貨到其他站的訂單要分開看。",
-    "public_impact": "Amazon 在德、法、西、荷、波、瑞、比、愛八個歐洲站，自 2026 年 11 月 15 日至 2027 年 1 月 9 日暫時調整 Prime 資格的配送要求，適用於 FBA、FBM 與自營商品。標準尺寸商品在德國境內須 65% 在四天內送達，其他七站境內須 25% 兩天、65% 四天內，跨境配送須 35% 在六天內送達；準時送達率德法西須至少 92%，其他五站至少 90%。英國與義大利不在名單內。黑五與聖誕檔期都在這段期間，自行配送 Prime 訂單的賣家最需要注意準時率。",
-    "public_action": "① 自行配送 Prime 訂單的賣家每週檢查配送表現，準時率接近門檻時就調整承運商或處理時間；② 從德國出貨到其他歐洲站的賣家，分開檢視跨境訂單的送達天數；③ FBA 賣家確認黑五主力商品仍具 Prime 資格；④ 2027 年 1 月 10 日起恢復一般標準，屆時重新檢視表現。",
-    "sources": [
-      {
-        "name": "Amazon Seller Central DE 賣家論壇：Anforderungen des Seller Prime-Programms für die Hauptsaison angepasst",
-        "url": "https://sellercentral.amazon.de/seller-forums/discussions/t/38988a0d-1f10-430c-947e-f8647a9c740c"
-      },
-      {
-        "name": "OnlinehändlerNews：Prime-Berechtigung im Weihnachtsgeschäft: Diese Lieferquoten gelten bis 9. Januar（11/12）",
-        "url": "https://ohn.haendlerbund.de/amazon/marktplatz/prime-berechtigung-weihnachtsgeschaeft-lieferquoten-bis-9-januar"
-      }
-    ],
-    "color": "#0369a1"
-  },
-  {
-    "date": "2026-11-16",
-    "type": "daily",
-    "tags": [
-      "合規"
-    ],
-    "title": "【11/20 生效】歐盟消費信貸新指令 CCD II：先買後付全面納管，賣家自製分期廣告須加風險警語",
-    "summary": "距生效剩 4 天，短期、零利率的先買後付（BNPL）首度成為正式消費信貸：\n        ① 法規（PayPal 德國商家說明）：CCD II（指令 (EU) 2023/2225）取代 2008 年舊指令，原則上自 2026/11/20 起適用於當日以後簽訂的信貸契約，實際範圍依各國轉換立法；PayPal 列出法、西、義、德、奧的受影響產品。\n        ② 德國細節（OnlinehändlerNews，11/13）：€200 以下小額與零利率延後付款的豁免取消，每筆都要做信用評估；信貸契約另有 14 天撤回權，撤回信貸可能連帶解除買賣契約，賣家要收回商品並與支付商協調退款。\n        ③ 廣告責任在賣家（Klarna 德國行銷規範）：自製廣告提到「30 天後付款」「分 3 期」，11/20 起須在旁加同等醒目的風險警語；寫「零利率」或分期金額者另須附完整代表性範例。Klarna 會自動稽核商家網站，違規可能被停用。\n        ④ 不變的部分：信用評估與契約文件由 PayPal、Klarna 負責，技術串接多半不用改。\n        結論：影響集中在獨立站與站外廣告的分期文案。",
-    "public_impact": "歐盟修訂後的消費信貸指令（CCD II）原則上自 2026 年 11 月 20 日起適用，短期、零利率的先買後付服務首度納入消費信貸規範，德國取消 €200 以下小額信貸的豁免，每筆交易都要做信用評估，信貸契約也另有 14 天撤回權，可能連帶解除買賣契約。信用評估與契約文件由 PayPal、Klarna 等支付商負責，但賣家自製的分期或延後付款廣告須加上風險警語，提到零利率或分期金額者還要附完整範例。生效日落在黑五檔期中，有歐洲獨立站的品牌受影響最大。",
-    "public_action": "① 11 月 19 日前檢查獨立站與社群廣告中「0%」「分期」「30 天後付款」等字眼，改用支付商核准的文案與警語；② 結帳頁不要預選先買後付，並測試分期被拒時能改用其他付款方式；③ 更新退貨流程，處理消費者只撤回信貸的情況；④ 法、西、義、奧等國的轉換立法進度不同，以支付商當地公告為準。",
-    "sources": [
-      {
-        "name": "PayPal DE：Buy Now, Pay Later (BNPL) und die neue Verbraucherkreditrichtlinie (CCD II)",
-        "url": "https://www.paypal.com/de/cshelp/article/buy-now-pay-later-bnpl-und-die-neue-verbraucherkreditrichtlinie-ccd-ii--help1405"
-      },
-      {
-        "name": "OnlinehändlerNews：BNPL-Regulierung: Das ändert sich für deinen Shop（11/13）",
-        "url": "https://ohn.haendlerbund.de/recht/politik-gesetze/bnpl-checkliste"
-      },
-      {
-        "name": "Klarna Docs：Partner marketing legal guidelines - Germany",
-        "url": "https://docs.klarna.com/acquirer/klarna/resources/marketing-tools/partner-marketing-legal-guidelines/germany/"
-      }
-    ],
-    "color": "#dc2626"
-  },
-  {
-    "date": "2026-11-16",
-    "type": "daily",
-    "tags": [
-      "貿易"
-    ],
-    "title": "【11/13 Eurostat】歐盟 9 月貿易逆差 €168 億、去年同期為順差：自中國進口 +12.2%，對美出口 −10.6%",
-    "summary": "能源推高進口、對美出口下滑，歐盟前三季由順差轉為逆差：\n        ① 歐盟（Eurostat，11/13）：9 月對外貿易逆差 €168 億，去年同期為順差 €114 億；進口年增 17.9% 到 €2,569 億，出口 +4.7%。1–9 月累計逆差 €832 億，去年同期為順差 €855 億。\n        ② 夥伴與品項：自中國進口 €582 億、+12.2%，對中逆差擴大到 €417 億；對美出口 −10.6% 到 €477 億；能源進口 +51.3%。\n        ③ 歐元區（Eurostat、Trading Economics）：9 月逆差 €103 億，市場預期 €45 億；進口 €2,830 億為史上第三高。\n        ④ 成長（Eurostat 第二次估計）：歐元區 Q3 GDP 季增 0.4%，年增由 1.2% 上修到 1.3%（FXStreet），就業持平；法國 −0.1%、義大利 0.0%，西班牙 +0.6%、波蘭 +0.8%。\n        結論：逆差主因是能源，但中國商品流入也在加速，貿易防衛壓力會升高。",
-    "public_impact": "Eurostat 11 月 13 日公布，歐盟 9 月對外貿易逆差 €168 億，去年同期為順差 €114 億，進口年增 17.9%，主因是能源進口增加 51.3%；自中國進口 €582 億、年增 12.2%，對美出口則減少 10.6%。歐元區第三季 GDP 季增 0.4%，法國負成長、義大利持平，西班牙與波蘭維持強勁。中國商品流入加速，代表家居、3C 配件等品類的價格競爭會延續，歐盟對中國商品採取貿易防衛措施的壓力也會升高；各國成長分化，也影響賣家的站點優先順序。",
-    "public_action": "① 黑五期間記錄同款競品的價格與評論數變化，作為明年第一季定價依據；② 在中國生產的商品，先整理原產地證明與商品分類編號，因應可能的配額或調查；③ 評估新市場時參考各國成長差異，西班牙、波蘭成長較強；④ 追蹤 12 月 7 日第三季 GDP 第三次估計與 12 月 16 日 10 月貿易數據。",
-    "sources": [
-      {
-        "name": "Eurostat：Euro area international trade in goods deficit €10.3 bn（11/13）",
-        "url": "https://ec.europa.eu/eurostat/product?code=6-13112026-bp"
-      },
-      {
-        "name": "Eurostat：GDP up by 0.4% and employment stable in the euro area（11/13）",
-        "url": "https://ec.europa.eu/eurostat/product?code=2-13112026-ap"
-      },
-      {
-        "name": "Trading Economics：Eurozone Trade Gap Larger than Expected（11/13）",
-        "url": "https://tradingeconomics.com/euro-area/balance-of-trade/news/601103"
-      },
-      {
-        "name": "FXStreet：EUR/USD Weekly Forecast（11/13）",
-        "url": "https://www.fxstreet.com/analysis/eur-usd-weekly-forecast-hawkish-fed-likely-to-push-the-us-dollar-even-higher-202611131523"
-      }
-    ],
-    "color": "#ea580c"
-  },
-  {
-    "date": "2026-11-16",
-    "type": "daily",
-    "tags": [
-      "物流"
-    ],
-    "title": "【11/13】IEA：歐洲柴油仍比戰前貴 77%、約 $180／桶；德國 10 月批發價 +8.8%，DHL 明年櫃台寄件最多貴 €2",
-    "summary": "原油回落沒有傳到柴油，運輸與進貨成本壓力延續到明年：\n        ① IEA 11 月石油市場報告（11/13）：北海 Dated 原油從 10/8 高點 $136 跌 32% 到約 $93，但歐洲柴油同期只跌 11%，約 $180／桶、比戰前高 77%。IEA 稱柴油短缺仍是市場「最主要的擔憂」，俄羅斯能源設施持續遭攻擊；全球供給 10 月升到每日 1.054 億桶，自伊朗戰爭以來首度超過需求（Euronews）。\n        ② 德國批發價（Destatis，11/13）：10 月年增 8.8%，2023 年 2 月以來最高；礦物油製品 +47.6%、化學品 +18.6%、電腦與周邊設備 +13.4%。\n        ③ DHL 2027 年價格（wortfilter，11/15）：1/1 起線上與櫃台分開定價，櫃台最多貴 €2；10 kg 以上包裹線上 +€1；小包重量上限由 2 kg 降到 1 kg。價格仍待聯邦網路局核准。\n        結論：油價下跌不等於運費下跌，2027 年物流預算不宜下修。",
-    "public_impact": "國際能源署 11 月 13 日報告指出，北海原油從 10 月初高點 $136 跌到約 $93，但歐洲柴油同期只跌 11%，約每桶 $180，仍比戰前高 77%，柴油短缺仍是市場最大擔憂。德國 10 月批發價年增 8.8%，為 2023 年 2 月以來最高，電腦與周邊設備上漲 13.4%。DHL 也公布 2027 年價格，櫃台寄件最多貴 €2，小包重量上限由 2 公斤降到 1 公斤，仍待主管機關核准。油價下跌並未帶動陸運成本下降，自行配送與在歐洲採購的成本壓力會延續到明年。",
-    "public_action": "① 2027 年物流預算以柴油價格為基準，不要因原油下跌就下修；② 盤點以 DHL 小包寄送、重量 1 到 2 公斤的商品，試算改用其他包裝或倉儲配送的成本；③ 3C 類賣家可參考批發價漲幅調整明年報價；④ 追蹤 12 月國際能源署報告與 DHL 新價格核准進度。",
-    "sources": [
-      {
-        "name": "IEA：Oil Market Report - November 2026（11/13）",
-        "url": "https://www.iea.org/reports/oil-market-report-november-2026"
-      },
-      {
-        "name": "Euronews：European diesel prices stay high as global oil supply overtakes demand, IEA says（11/13）",
-        "url": "https://www.euronews.com/2026/11/13/european-diesel-prices-stay-high-as-global-oil-supply-overtakes-demand-iea-says"
-      },
-      {
-        "name": "Destatis：Wholesale prices in October 2026: +8.8% on October 2025（11/13）",
-        "url": "https://www.destatis.de/EN/Press/2026/11/PE26_396_61281.html"
-      },
-      {
-        "name": "wortfilter：DHL Paketpreise 2027: In der Filiale bis zu 2 Euro teurer（11/15）",
-        "url": "https://wortfilter.de/dhl-paketpreise-2027/"
-      }
-    ],
-    "color": "#7c3aed"
-  },
-  {
-    "date": "2026-11-16",
-    "type": "daily",
-    "tags": [
-      "總經"
-    ],
-    "title": "【11/13】歐元跌到 1.10 附近、2025 年春以來最低：Fed 升息預期升溫，ECB 總裁人選與法國財政添變數",
-    "summary": "美元因 Fed 鷹派走強，歐元逼近 1.10 關卡：\n        ① 匯價（FXStreet，11/13）：EUR/USD 週五最低 1.1043，為 2025 年 4 月以來低點，週線自 2025 年 3 月以來首度跌破 200 週均線。Trading Economics 報 11/16 為 1.1020，一個月跌 1.72%、一年跌 4.93%；EUR/CNY 一年跌 10.77%。\n        ② 美方：美國 10 月 CPI 月增 0.4%，高於預期 0.3%；Fed 理事 Waller 稱 12 月升息 2 碼不能排除。\n        ③ 歐方：法國 10 年期公債殖利率逾 5%；ECB 首席經濟學家 Lane 稱 12 月升息是「審慎」做法。\n        ④ ECB 總裁人選（Euronews，11/13）：候選人為西班牙 De Cos 與荷蘭 Knot，西班牙《國家報》稱法德接近共識由 De Cos 出線；Costa 擬在 11/26 峰會開始諮詢歐洲議會與 ECB 管理委員會，另兩個執委職缺提名期限 11/18。\n        結論：12 月美歐都可能升息，但 Fed 力道預期更大，歐元短期偏弱。",
-    "public_impact": "歐元兌美元 11 月 13 日最低跌到 1.1043，為 2025 年 4 月以來低點，11 月 16 日約 1.1020，一年下跌 4.93%；歐元兌人民幣一年下跌 10.77%。美國 10 月通膨高於預期，Fed 官員表示 12 月升息 2 碼不能排除，美元走強；歐洲則有法國公債殖利率逾 5% 與歐洲央行總裁人選兩項變數。以美元或台幣計成本、以歐元收款的賣家，同樣營收換回的金額減少約 5%；以人民幣計成本的賣家受影響更大，部分低價商品可能漲價。",
-    "public_action": "① 歐元回款量大的賣家可分批換匯，避免集中在單一時點；② 2027 年報價用較弱的歐元匯率試算毛利，不要假設歐元回升；③ 黑五後觀察競品是否因匯率調漲售價；④ 追蹤 11 月 26 日歐盟峰會的歐洲央行總裁人選，以及 12 月美歐央行會議。",
-    "sources": [
-      {
-        "name": "FXStreet：EUR/USD Weekly Forecast: Hawkish Fed likely to push the US Dollar even higher（11/13）",
-        "url": "https://www.fxstreet.com/analysis/eur-usd-weekly-forecast-hawkish-fed-likely-to-push-the-us-dollar-even-higher-202611131523"
-      },
-      {
-        "name": "Trading Economics：Euro US Dollar Exchange Rate（11/16）",
-        "url": "https://tradingeconomics.com/euro-area/currency"
-      },
-      {
-        "name": "Euronews：France and Germany near deal on De Cos for ECB top job（11/13）",
-        "url": "https://www.euronews.com/2026/11/13/france-and-germany-near-deal-on-de-cos-for-ecb-top-job-as-eu-confirms-two-candidates"
-      }
-    ],
-    "color": "#0891b2"
   }
 ]

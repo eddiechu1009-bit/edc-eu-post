@@ -1,5 +1,147 @@
 [
   {
+    "date": "2026-12-18",
+    "type": "daily",
+    "tags": [
+      "合規"
+    ],
+    "title": "【12/15 全會】歐洲議會通過 PPWR 授權代表暫停：只限歐盟境內業者、單一國年投放包裝 <1 噸",
+    "summary": "進展：議會與理事會先前已談定文字（本報關鍵日期已列），12/15 議會全會正式表決通過，剩理事會通過與公報刊登：\n        ① 表決（歐洲議會新聞稿 12/15）：570 票贊成、8 票反對、68 票棄權。理事會通過後刊登公報，刊登 3 天後生效。\n        ② 誰可免（同上）：包裝法規（PPWR）原本要求生產者在每個銷售會員國指定 EPR 授權代表。新規只對歐盟境內設立、且每年在另一會員國投放包裝未滿 1 噸的生產者暫停這項義務；超過門檻的微型企業（10 人以下、年營收或資產負債表 €200 萬以下），會員國可自行決定是否也豁免。\n        ③ 不變的（同上）：EPR 費用、減廢等其他義務不受影響。這是只針對包裝的暫行措施；電池、紡織、電子廢棄物等留給之後的《循環經濟法》處理。\n        ④ 時程與細節（Ecommerce News 12/17）：1 噸門檻按每個會員國、每個曆年計算，豁免適用到 2032/1/1（官方原文未核對）；理事會預期跟進，最快年底前生效。\n        結論：鬆綁的是「歐盟境內的小量跨境賣家」。依議會新聞稿文字，歐盟境外直接賣進歐盟的業者不在暫停範圍內。",
+    "public_impact": "歐洲議會 12/15 以 570 票贊成通過包裝法規（PPWR）修正：歐盟境內設立、且每年在另一會員國投放包裝未滿 1 噸的生產者，暫停在該國指定 EPR 授權代表的義務；會員國可另行豁免微型企業。EPR 費用與減廢等其他義務不變。依議會新聞稿，暫停只適用歐盟境內業者，歐盟境外直接銷售的賣家仍須在各國指定授權代表。理事會通過並刊登公報後 3 天生效；媒體報導豁免適用到 2032/1/1，正式條文待公報確認。",
+    "public_action": "① 歐盟境外賣家不要因「包裝授權代表取消」的標題停掉現有服務；② 有歐盟法人的賣家逐國計算年包裝重量，低於 1,000 kg 的國家請 EPR 服務商確認是否適用；③ 正式生效前維持現有合約；④ 留意理事會通過與公報刊登日期。",
+    "sources": [
+      {
+        "name": "歐洲議會：Simplifying obligations on packaging waste management for small producers（12/15 新聞稿）",
+        "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49334/simplifying-obligations-on-packaging-waste-management-for-small-producers"
+      },
+      {
+        "name": "Ecommerce News：EU eases packaging rules for smaller cross-border online retailers（12/17）",
+        "url": "https://ecommercenews.eu/eu-eases-packaging-rules-for-smaller-cross-border-online-retailers/"
+      },
+      {
+        "name": "EUR-Lex：COM(2025) 980 執委會環境法規簡化通訊（背景）",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=COM:2025:980:FIN"
+      }
+    ],
+    "color": "#0369a1"
+  },
+  {
+    "date": "2026-12-18",
+    "type": "daily",
+    "tags": [
+      "總經"
+    ],
+    "title": "【12/17】ECB 升息 1 碼到 2.75%（12/23 生效）、明年通膨預測上修到 3.1%；歐元區 11 月 HICP 降到 3.7%",
+    "summary": "進展：12/11 期報導 Reuters 調查全數預期升息；12/17 決議落地，同日公布 11 月通膨終值：\n        ① 決議（ECB 新聞稿）：三大利率各升 25 個基點，存款利率 2.75%、主要再融資 2.90%、邊際放款 3.15%，12/23 生效；Reuters 指這是今年第三次升息。ECB 不預設之後的利率路徑。\n        ② 預測（ECB 員工預測、Reuters 對照）：整體通膨 2026、2027 年都是 3.1%（9 月預測 2027 年為 2.5%），2028 年 2.3%；核心通膨 2027 年 2.8%（原 2.6%）。GDP 2026 年 1.1%、2027 年 1.4%。\n        ③ 11 月 HICP（Eurostat 12/17）：3.7%，10 月 4.0%；能源 +17.9%、非能源工業品 +1.1%、服務 +3.1%。德 2.7%、法 3.1%、義 5.6%、西 4.1%、荷 2.9%。\n        ④ 市場解讀（Reuters）：Deutsche Bank 認為這可能是本輪最後一次升息；AFS 認為 2027 年第一季仍可能再升。決議時歐元約 $1.0714。歐洲議會 12/15 已同意由 Hernández de Cos 接任 ECB 總裁。\n        結論：通膨從高點回落，但 ECB 把回到 2% 的時間推到 2028 年，歐元利率短期不會降。",
+    "public_impact": "ECB 12/17 將三大利率各調高 25 個基點，存款利率 2.75%，12/23 生效，並把 2027 年通膨預測由 2.5% 上修到 3.1%、核心通膨 2.8%，預估 2028 年才回到 2% 附近。同日 Eurostat 公布歐元區 11 月通膨 3.7%（10 月 4.0%），義大利 5.6% 最高、德國 2.7%。歐元融資成本短期不會下降；非能源工業品價格只漲 1.1%，多數品類以通膨為由漲價的空間有限。",
+    "public_action": "① 有歐元借款的賣家以 2.75% 存款利率重估明年第一季補貨成本，庫存天數長的 SKU 優先調整；② 義大利站消費者對價格較敏感，促銷與定價可與德國站分開規劃；③ 留意 1/6 歐元區 12 月通膨快估與 2/3–2/4 ECB 會議。",
+    "sources": [
+      {
+        "name": "ECB：Monetary policy decisions（12/17 新聞稿）",
+        "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+      },
+      {
+        "name": "Eurostat：Annual inflation down to 3.7% in the euro area（12/17）",
+        "url": "https://ec.europa.eu/eurostat/product?code=2-17122026-ap"
+      },
+      {
+        "name": "Reuters：ECB raises key inflation projection（12/17）",
+        "url": "https://www.reuters.com/markets/europe/ecb-raises-key-inflation-projection-2026-12-17/"
+      },
+      {
+        "name": "Reuters：VIEW ECB raises rates for third time this year（12/17）",
+        "url": "https://www.reuters.com/markets/europe/view-ecb-raises-rates-third-time-this-year-2026-12-17/"
+      },
+      {
+        "name": "歐洲議會新聞室：MEPs endorse Pablo Hernández de Cos for ECB president（12/15）",
+        "url": "https://www.europarl.europa.eu/news/en/press-room"
+      }
+    ],
+    "color": "#dc2626"
+  },
+  {
+    "date": "2026-12-18",
+    "type": "daily",
+    "tags": [
+      "總經"
+    ],
+    "title": "【12/17】BoE 以 5 比 4 意外維持 4%、暗示 2 月可升；Currys 稱遊戲主機缺貨、筆電需求轉弱，股價跌 15%",
+    "summary": "進展：12/14 期報導 BofA 押 BoE 以 5 比 4 升息；結果同樣 5 比 4，但方向相反：\n        ① 決議（BoE 貨幣政策摘要 12/17）：MPC 5 比 4 維持 4%，4 人主張升到 4.25%。11 月 CPI 3.6%、服務通膨 3.7%，都與 10 月持平；預期明年年中升到約 4%，因能源價格反映到家用帳單，但高點比 11 月預估低。11 月剛升息，委員會認為不需連升，最快 2 月可再升；下次會議 2/4。\n        ② 市場反應（Reuters、Guardian）：許多投資人原本押升息；英鎊對美元跌 0.2% 到 $1.2729，對歐元 84.05 便士，Guardian 指英鎊觸及 20 個月低點。Moneycorp 認為這是延後而非放棄升息。\n        ③ Currys（Reuters 12/17）：英國最大家電 3C 零售商表示 10 月底後銷售成長「略為放緩」，原因是記憶體晶片短缺造成 PS5、Xbox 缺貨，以及筆電需求轉弱；股價早盤 −15%。上半年營收 +6% 到 £44.7 億，全年獲利展望不變，1/21 公布旺季業績。Peel Hunt 提到明年第一季要面對升息與能源漲價；Reuters 另報英國 1 月能源價格上限 +26%。\n        結論：英國利率暫停但沒有轉向，3C 品類的供給與需求兩端同時出現壓力。",
+    "public_impact": "英格蘭銀行 12/17 以 5 比 4 維持利率 4%，4 位委員主張升到 4.25%，並表示最快 2 月可能再升。英國 11 月 CPI 3.6%，預期明年年中升到約 4%。決議後英鎊對美元跌到約 $1.273，Guardian 指觸及 20 個月低點。同日英國家電 3C 零售商 Currys 表示，記憶體短缺造成遊戲主機缺貨、加上筆電需求轉弱，10 月底後銷售成長放緩，股價跌 15%。英國 1 月能源價格上限再升 26%，消費壓力延續。",
+    "public_action": "① 英國站營收占比高的賣家，以目前英鎊匯率重算 1 月毛利；② 3C 與週邊賣家 1 月補貨以近 8 週實際銷量為準，不沿用旺季預測；③ 留意 1/21 Currys 旺季業績與 2/4 英格蘭銀行會議。",
+    "sources": [
+      {
+        "name": "Bank of England：Bank Rate maintained at 4% - December 2026 Monetary Policy Summary（12/17）",
+        "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+      },
+      {
+        "name": "Reuters：VIEW Bank of England surprises with decision to leave rates on hold（12/17）",
+        "url": "https://www.reuters.com/world/uk/view-bank-england-surprises-with-decision-leave-rates-hold-2026-12-17/"
+      },
+      {
+        "name": "Guardian：Bank of England holds interest rates at 4%, but hints at rate rise in February（12/17）",
+        "url": "https://www.theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates"
+      },
+      {
+        "name": "Reuters：UK's Currys shares tumble as gaming console shortage slows sales growth（12/17）",
+        "url": "https://www.reuters.com/business/retail-consumer/uks-currys-sales-growth-moderates-shortage-gaming-consoles-2026-12-17/"
+      }
+    ],
+    "color": "#ea580c"
+  },
+  {
+    "date": "2026-12-18",
+    "type": "daily",
+    "tags": [
+      "物流"
+    ],
+    "title": "【12/10 公告】奧地利郵政約 €1 億收購 Seven Senders 九成股權：跨境包裹平台、服務 22 國，預計明年 Q1 完成",
+    "summary": "歐洲國營郵政往跨境電商物流平台擴張：\n        ① 交易（奧地利郵政新聞稿 12/10）：收購柏林 Seven Senders 90% 股權，價格約 €1 億；須取得主管機關核准，預計 2027 年第一季完成。兩位創辦人保留 10%，續任總經理。\n        ② Seven Senders 是什麼（同上、LOGISTIK HEUTE）：2015 年成立的跨境包裹平台，不自有運輸、串接各地承運商，從結帳、最後一哩到退貨都包；服務逾 100 家寄件客戶、活躍於 22 國，2026 年營收預估逾 €1.8 億、約 180 名員工、有獲利。\n        ③ 集團布局（Ecommerce News、LOGISTIK HEUTE）：奧地利郵政今年已持有保加利亞 euShipments.com 70% 股權，該公司又買下斯洛伐克 FHB Group；三家合計年營收約 €3 億，將成為集團新事業部，目標是泛歐跨境與電商倉配業務。\n        結論：繼 DHL、DPD 之後，又一家郵政集團用收購方式補跨境電商的軟體與網路。",
+    "public_impact": "奧地利郵政 12/10 宣布以約 €1 億收購柏林跨境包裹平台 Seven Senders 九成股權，預計 2027 年第一季完成。Seven Senders 不自有運輸、串接各地承運商，涵蓋結帳、最後一哩與退貨，服務 22 國、2026 年營收預估逾 €1.8 億。奧地利郵政今年也已入主保加利亞 euShipments.com 與斯洛伐克 FHB Group，三家合計年營收約 €3 億。歐洲跨境電商物流持續整合，從歐盟倉跨國出貨的方案選擇增加，特別是中東歐方向。",
+    "public_action": "① 交易尚未完成，先列入觀察；② 有自營網站或多平台的賣家，比較跨境出貨方案時列出到貨天數、退貨處理與每件總成本；③ 留意主管機關核准與交割後的服務整合公告。",
+    "sources": [
+      {
+        "name": "Austrian Post：Austrian Post acquires 90 per cent stake in Seven Senders（12/10 新聞稿）",
+        "url": "https://news.post.at/presse/en/post/id/2375480/AUSTRIAN%20POST%20ACQUIRES%2090%20PER%20CENT%20STAKE%20IN%20SEVEN%20SENDERS"
+      },
+      {
+        "name": "LOGISTIK HEUTE：Österreichische Post übernimmt Seven Senders（12/11）",
+        "url": "https://logistik-heute.de/news/e-commerce-oesterreichische-post-uebernimmt-seven-senders-297507.html"
+      },
+      {
+        "name": "Ecommerce News：Austrian Post acquires Seven Senders（12/15）",
+        "url": "https://ecommercenews.eu/austrian-post-acquires-seven-senders/"
+      }
+    ],
+    "color": "#7c3aed"
+  },
+  {
+    "date": "2026-12-18",
+    "type": "daily",
+    "tags": [
+      "貿易"
+    ],
+    "title": "【12/16–12/17 全會】歐洲議會同意歐盟—印尼 CEPA（逾 98% 稅目取消關稅）與歐韓數位貿易協定",
+    "summary": "議會本週連過兩項亞洲貿易協定，都只剩理事會締結：\n        ① 歐盟—印尼 CEPA（歐洲議會 12/16）：471 票贊成、91 反對、80 棄權；投資保護協定 528 票贊成。CEPA 取消雙邊幾乎所有商品的進口關稅，涵蓋逾 98% 稅目；11/21 簽署，是歐盟繼新加坡、越南後第三個與東協成員的雙邊貿易協定。\n        ② 原產地規則（執委會稅務與關務總署 12/15）：已公布 CEPA 第 3 章原產地規則指引文件；網頁寫「即將適用」，適用日尚未公布。\n        ③ 歐韓數位貿易協定（歐洲議會 12/17）：473 票贊成、85 反對、25 棄權。內容包括移除不合理的跨境資料流限制、永久禁止對電子傳輸課關稅、電子合約與簽章的法律確定性、加強線上消費者保護；最快 2027 年春季生效，日期未定。\n        結論：歐盟在對中國依賴的政策背景下，加速與東南亞、韓國的貿易連結。",
+    "public_impact": "歐洲議會 12/16 以 471 票贊成同意歐盟—印尼全面經濟夥伴協定（CEPA），雙邊逾 98% 稅目將取消進口關稅；執委會已公布原產地規則指引，適用日尚未公布，仍待理事會締結。12/17 議會也同意歐韓數位貿易協定，永久禁止對電子傳輸課關稅，最快 2027 年春季生效。在印尼生產的商品，符合原產地規則後進歐盟的關稅成本可望下降。",
+    "public_action": "① 在印尼有生產或代工的賣家，先閱讀執委會 CEPA 原產地規則指引，確認商品是否符合；② 以現行關稅與 0% 試算主力商品到岸成本差；③ 留意理事會締結與適用日公告。",
+    "sources": [
+      {
+        "name": "歐洲議會：More trade with Indonesia, less dependence on China（12/16）",
+        "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49335/more-trade-with-indonesia-less-dependence-on-china"
+      },
+      {
+        "name": "執委會稅務與關務總署：EU-Indonesia CEPA 原產地規則指引（12/15）",
+        "url": "https://taxation-customs.ec.europa.eu/customs/international-affairs/third-countries/indonesia_en"
+      },
+      {
+        "name": "歐洲議會：EU and South Korea cut digital barriers（12/17）",
+        "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49337/from-online-shopping-to-cloud-services-eu-and-south-korea-cut-digital-barriers"
+      }
+    ],
+    "color": "#0891b2"
+  },
+  {
     "date": "2026-12-15",
     "type": "daily",
     "tags": [
