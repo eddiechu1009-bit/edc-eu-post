@@ -17,6 +17,7 @@ build.py — 從 eu-intel/ 目錄的 HTML 日報解析新聞，
 """
 
 import os
+import time
 import re
 import json
 import glob
@@ -294,11 +295,40 @@ def parse_weekly_report(filepath):
     return articles
 
 
+def retry_on_permission_error(action, label, attempts=3, wait_seconds=15):
+    """執行讀寫動作；只有存取遭拒（PermissionError）才等一下重試，用盡就原樣拋出。
+
+    2026-12-21：排程的保險重跑寫 articles.json 時遇到 PermissionError，
+    40 秒前 agent 已經同步完成，網站其實是最新的，卻還是寄了失敗信。
+    """
+    for attempt in range(1, attempts + 1):
+        try:
+            return action()
+        except PermissionError:
+            if attempt == attempts:
+                raise
+            print(f"   ⚠ {label} 時存取遭拒，{wait_seconds} 秒後重試 "
+                  f"({attempt}/{attempts})")
+            time.sleep(wait_seconds)
+
+
+def _write_text(path, text):
+    with open(path, 'w', encoding='utf-8', newline='\n') as f:
+        f.write(text)
+
+
+def write_text_with_retry(path, text):
+    retry_on_permission_error(lambda: _write_text(path, text),
+                              f"寫入 {os.path.basename(path)}")
+
+
 def update_last_date(output_dir, all_articles):
     """更新 index.html 的最後更新日期（不再注入 JSON，改由前端 fetch）"""
     html_path = os.path.join(output_dir, 'index.html')
-    with open(html_path, 'r', encoding='utf-8') as f:
-        html = f.read()
+    def _read_html():
+        with open(html_path, 'r', encoding='utf-8') as f:
+            return f.read()
+    html = retry_on_permission_error(_read_html, "讀取 index.html")
 
     latest_date = all_articles[0]['date'] if all_articles else datetime.now().strftime('%Y-%m-%d')
     update_pattern = r'<span id="lastUpdate">.*?</span>'
@@ -307,8 +337,7 @@ def update_last_date(output_dir, all_articles):
 
     # newline='\n'：CLAUDE.md 規定 HTML/JSON 用 LF。不指定的話 Windows 會寫成 CRLF，
     # 每天跟 git 的 autocrlf 來回打架（2026-09-04 假警報的成因之一）。
-    with open(html_path, 'w', encoding='utf-8', newline='\n') as f:
-        f.write(new_html)
+    write_text_with_retry(html_path, new_html)
 
 
 def main():
@@ -365,8 +394,7 @@ def main():
 
     # 輸出全量 JSON（保留：搜尋 / 歷史瀏覽 / 分類切換時前端 lazy fetch 這份）
     output_path = os.path.join(output_dir, 'articles.json')
-    with open(output_path, 'w', encoding='utf-8', newline='\n') as f:
-        json.dump(all_articles, f, ensure_ascii=False, indent=2)
+    write_text_with_retry(output_path, json.dumps(all_articles, ensure_ascii=False, indent=2))
 
     print(f"\n✅ 已產出 {len(all_articles)} 則新聞 → {output_path}")
 
@@ -385,8 +413,7 @@ def main():
         except (ValueError, KeyError):
             recent_articles = all_articles  # 日期異常時退回全量，寧可大也不要漏
     recent_path = os.path.join(output_dir, 'articles-recent.json')
-    with open(recent_path, 'w', encoding='utf-8', newline='\n') as f:
-        json.dump(recent_articles, f, ensure_ascii=False, indent=2)
+    write_text_with_retry(recent_path, json.dumps(recent_articles, ensure_ascii=False, indent=2))
     _full_kb = os.path.getsize(output_path) / 1024
     _recent_kb = os.path.getsize(recent_path) / 1024
     print(f"   ✅ 首屏精簡檔：近 {RECENT_DAYS} 天 {len(recent_articles)} 則 "
