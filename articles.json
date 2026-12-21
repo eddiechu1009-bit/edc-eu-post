@@ -1,5 +1,139 @@
 [
   {
+    "date": "2026-12-21",
+    "type": "daily",
+    "tags": [
+      "總經"
+    ],
+    "title": "【12/18】德國央行估 2027 年通膨 3.2%（6 月估 2.7%）；1 月消費氣候跌到 −31.2，購買意願四月來最低",
+    "summary": "德國經濟預測往上修，但錢包沒有跟著打開：\n        ① 德國央行預測（Bundesbank 12/18）：實質 GDP 2026 年 1.0%、2027 年 1.1%（Reuters：先前估 0.8%）。HICP 通膨從 2026 年 2.7% 升到 2027 年 3.2%，2028 年 2.6%、2029 年 2.1%；扣除能源與食品的核心通膨 2027 年 3.1%。主因是能源漲價延遲傳到其他商品。\n        ② 消費氣候（NIM／GfK 12/18）：2027 年 1 月預測值 −31.2，比上月（修正後 −30.1）跌 1.1 點。所得預期跌 4.5 點到 −18.4；購買意願跌 2.1 點到 −13.6，今年 4 月以來最低；儲蓄意願小升。NIM 稱民間消費對明年約 1% 的成長「不太會有明顯貢獻」。\n        ③ 零售與出口（Reuters 12/18、ifo）：ifo 調查 36.9% 零售商預期今年聖誕生意比去年差；ifo 12 月出口預期從 9.1 降到 2.1。\n        ④ 利率（Reuters 12/18）：ECB 管委 Kocher、Kazimir 稱明年可能需要再升息；市場估 3 月前再升一碼機率約 60%，6 月前已完全反映。關鍵在年初的工資協議與 1/1 調價。\n        結論：德國是「總體回升、家庭緊縮」的分歧：通膨預測上修，消費者買大件的意願反而變弱。",
+    "public_impact": "德國央行 12/18 把德國 2027 年通膨預測上修到 3.2%（6 月估 2.7%），核心通膨 3.1%，GDP 成長 1.1%。同日公布的 NIM／GfK 消費氣候，2027 年 1 月預測值跌到 −31.2，購買大件商品的意願降到今年 4 月以來最低；ifo 調查 36.9% 零售商預期今年聖誕生意比去年差。德國是總體經濟回升、家庭消費緊縮的分歧局面，3C、家具、家電等大件品類明年上半年需求可能偏弱，而倉儲、物流與包材成本仍在上漲。ECB 官員也表示明年可能需要再升息，市場估 3 月前再升一碼的機率約 60%。",
+    "public_action": "① 德國站大件品類在 1 月前盤點庫存天數，庫齡長的 SKU 提早安排促銷；② 2027 年定價以通膨約 3% 的成本假設重算毛利；③ 消費者挑著買時，強調耐用、節能與性價比；④ 留意 1/26 ifo 出口預期、1/28 消費氣候與 2 月初 ECB 會議。",
+    "sources": [
+      {
+        "name": "Deutsche Bundesbank：The Bundesbank's Forecast for Germany（12/18 新聞稿）",
+        "url": "https://www.bundesbank.de/en/press/press-releases/the-bundesbank-s-forecast-for-germany-german-economy-in-an-upswing-1019410"
+      },
+      {
+        "name": "NIM：Consumer Climate: A Cautious Start to the New Year（12/18）",
+        "url": "https://www.nim.org/en/press/article/konsumklima-verhaltener-start-ins-neue-jahr"
+      },
+      {
+        "name": "ifo：Export Expectations December 2026",
+        "url": "https://www.ifo.de/en/survey/ifo-export-expectations"
+      },
+      {
+        "name": "Reuters：Bundesbank sees sharply higher German inflation（12/18）",
+        "url": "https://www.reuters.com/world/europe/bundesbank-sees-sharply-higher-german-inflation-2026-12-18/"
+      },
+      {
+        "name": "Reuters：Inflation-wary Germans keep wallets shut for Christmas（12/18）",
+        "url": "https://www.reuters.com/business/retail-consumer/inflation-wary-germans-keep-wallets-shut-christmas-hit-retailers-2026-12-18/"
+      },
+      {
+        "name": "Reuters：ECB policymakers put further rate hike on the table（12/18）",
+        "url": "https://www.reuters.com/business/finance/ecb-policymakers-put-further-rate-hike-table-2026-12-18/"
+      }
+    ],
+    "color": "#0369a1"
+  },
+  {
+    "date": "2026-12-21",
+    "type": "daily",
+    "tags": [
+      "總經"
+    ],
+    "title": "【12/18 ONS】英國 11 月零售量月增 0.3%（預期 −0.2%）、GTA VI 與黑五撐場；GfK 大額購買指數降到 −19",
+    "summary": "單月數字意外好看，但三個月趨勢與消費者信心都在走弱：\n        ① 零售量（ONS 12/18）：11 月月增 0.3%、年增 2.7%；10 月下修為 +0.6%。非食品店月增 1.1%，零售商回報遊戲與主機帶動，家具與百貨受促銷帶動；線上服飾零售商把成長歸功於黑五。Reuters 調查經濟學家原本預期 −0.2%。\n        ② 底層趨勢（ONS、Reuters）：三個月累計只 +0.1%，扣除燃油為 −0.1%，是今年 1 月以來首次負成長；無店面零售（以線上為主）三個月比較下滑。\n        ③ 單一爆款（BBC 12/18）：RSM UK 稱 GTA VI 上市讓電子產品銷售年增 35%，主機、手把、耳機一起賣。\n        ④ 消費者信心（GfK／NIQ 12/18）：12 月總指數持平 −22；大額購買指數跌 2 點到 −19，比去年同期低 8 點。GfK 指黑五期間 3C 與耐久財支出比去年約低 7%；五項指標全部低於去年 12 月。\n        ⑤ 1 月壓力（Reuters）：受管制家用能源費率 1 月漲 26%；Capital Economics 估英國消費支出成長從今年 1.4% 放緩到 2027 年 0.8%。\n        結論：11 月是「爆款＋促銷」撐出來的，扣掉燃油後的三個月趨勢已轉負。",
+    "public_impact": "英國 11 月零售量月增 0.3%，優於市場預期的 −0.2%，主要靠燃油回升、GTA VI 等遊戲上市與黑五促銷；但三個月累計只成長 0.1%，扣除燃油為 −0.1%，線上為主的無店面零售三個月比較下滑。GfK 12 月消費者信心持平在 −22，大額購買指數降到 −19，黑五期間 3C 與耐久財支出比去年約低 7%。1 月英國家用能源費率上漲 26%，聖誕後需求回落的風險偏高。遊戲周邊受惠於爆款，但不能代表整個 3C 品類。",
+    "public_action": "① 遊戲周邊賣家檢查英國站庫存，避免聖誕後禮品卡消費期斷貨；② 大件與高單價品類 1 月廣告預算保守設定，依轉換率逐週調整；③ 多站經營時，預算優先給轉換率高、退貨率低的站點；④ 留意 1/22 公布的英國 12 月零售與 1 月消費者信心。",
+    "sources": [
+      {
+        "name": "ONS：Retail sales, Great Britain: November 2026（12/18）",
+        "url": "https://www.ons.gov.uk/businessindustryandtrade/retailindustry/bulletins/retailsales/latest"
+      },
+      {
+        "name": "Reuters：Fuel sales and Grand Theft Auto drive up UK retail sales（12/18）",
+        "url": "https://www.reuters.com/business/retail-consumer/uk-retail-sales-show-surprise-rise-november-ons-says-2026-12-18/"
+      },
+      {
+        "name": "BBC：Huge demand for Grand Theft Auto VI drives up shop sales（12/18）",
+        "url": "https://www.bbc.com/news/articles/ckvg22dl1nq2o"
+      },
+      {
+        "name": "GfK／NIQ：Consumer confidence unchanged at -22 in December（12/18）",
+        "url": "https://nielseniq.com/global/en/news-center/2026/consumer-confidence-unchanged-at-22-in-december/"
+      }
+    ],
+    "color": "#dc2626"
+  },
+  {
+    "date": "2026-12-21",
+    "type": "daily",
+    "tags": [
+      "物流"
+    ],
+    "title": "【12/16 SFO】英國重大詐欺署調查 Evri：疑包裹重量尺寸分級造假、壓低司機薪資，2 人被捕、總部被調資料",
+    "summary": "英國年送約 10 億件包裹的物流商，遭官方以詐欺調查：\n        ① 指控內容（SFO 12/16 新聞稿）：懷疑 Evri 內部有人把包裹的重量或尺寸分錯級，墊高公司營收，同時讓按件計酬的司機少領薪資。SFO 搜索兩處住宅、逮捕 2 名男子，並強制 Evri 里茲總部交出相關資料。\n        ② 公司層級（同上）：SFO 同時調查 Evri 是否違反 2023 年《經濟犯罪與企業透明法》（ECCTA）的「未能防止詐欺」罪；SFO 稱這被認為是該新罪名首宗公開調查。\n        ③ 規模（同上）：Evri 約 1.2 萬名員工、3 萬名配送員，去年送約 10 億件包裹，送達英國近九成家庭。\n        ④ 各方回應（ChannelX 12/16）：Evri 表示配合調查、不再評論，「優先維持客戶依賴的服務」。ChannelX 指出指控核心是寄件方付了正確運費、司機卻被少付，不是寄件方被多收。\n        結論：目前是「涉嫌」階段，尚無起訴；直接受害者依 SFO 說法是配送員，不是寄件賣家。",
+    "public_impact": "英國重大詐欺署（SFO）12/16 宣布調查物流商 Evri，懷疑內部有人把包裹重量或尺寸分錯級，墊高公司營收並讓按件計酬的配送員少領薪資；已逮捕 2 人，並強制總部交出資料。SFO 同時調查 Evri 是否違反 2023 年《經濟犯罪與企業透明法》的「未能防止詐欺」罪，據稱為該罪名首宗公開調查。Evri 去年在英國送約 10 億件包裹，表示配合調查。依目前資訊，指控不涉及寄件方被多收運費，也未見停運訊號，但英國自配送賣家可留意旺季後的準時率。",
+    "public_action": "① 用 Evri 寄送英國訂單的賣家，檢查近期準時送達率與延誤件，必要時備妥備援物流商；② 定期抽查物流商計費重量、尺寸與自家紀錄是否一致；③ 留意 SFO 後續是否起訴，以及 Evri 服務有無異動。",
+    "sources": [
+      {
+        "name": "GOV.UK／Serious Fraud Office：Investigation into fraud at courier company Evri（12/16 新聞稿）",
+        "url": "https://www.gov.uk/government/news/investigation-into-fraud-at-courier-company-evri"
+      },
+      {
+        "name": "ChannelX：Evri Serious Fraud Office investigation sees two arrested and offices raided（12/16）",
+        "url": "https://channelx.world/2026/12/evri-serious-fraud-office-investigation-sees-two-arrested-and-offices-raided/"
+      }
+    ],
+    "color": "#ea580c"
+  },
+  {
+    "date": "2026-12-21",
+    "type": "daily",
+    "tags": [
+      "總經"
+    ],
+    "title": "【12/18】法國 2027 預算闖過 14 次不信任案：赤字目標 5.0%、加稅約 €270 億，待憲法委員會審查",
+    "summary": "進展：本報 12/11 報導法國下修成長、預算表決待定，12/18 預算全部過關：\n        ① 表決（Reuters 12/18、Euronews 12/19）：總理 Lecornu 7 度動用憲法 49.3 條不經表決通過預算，12/18 撐過最後 4 項不信任案，總計撐過 14 項；國民聯盟（RN）未倒閣，換取退休金全面隨通膨調整等讓步。這是馬克宏卸任前最後一份預算。\n        ② 數字（Euronews）：赤字從 2026 年 GDP 5.4% 降到 2027 年 5.0%；公共債務約 GDP 120%。財政高等委員會（HCFP）認為成長預測 2026 年 0.2%、2027 年 0.5% 合理，並計算加稅約 €270 億，約三分之二負擔落在納稅人。\n        ③ 誰付錢（同上）：大企業暴利稅延長 1 年；高所得退休者多繳；學齡兒童家長、長期病假者等多類家庭因取消部分稅務優惠而所得稅上升。兩篇報導都未提到電商或小包裹的專項措施。\n        ④ 下一步（同上）：送憲法委員會審查，政府目標 12/31 前簽署成法、1/1 起適用（官方原文未核對）。\n        ⑤ 背景（Reuters）：法國消費支出與企業投資正在下滑；明年 4–5 月總統大選，民調顯示 RN 有機會勝選。",
+    "public_impact": "法國政府 12/18 撐過最後 4 項不信任案，2027 年國家與社會安全預算全部通過。預算目標把赤字從 GDP 5.4% 降到 5.0%，財政高等委員會計算加稅約 €270 億，約三分之二由納稅人負擔，包括延長大企業暴利稅與取消部分家庭稅務優惠；兩篇報導都未提到電商或小包裹專項措施。預算還要經憲法委員會審查，政府目標年底前成法、1/1 起適用。年底無預算的政治風險暫時解除，但法國 2027 年成長只估 0.5%，家庭負擔加重，消費端偏弱；明年 4–5 月總統大選後，部分措施可能再調整。",
+    "public_action": "① 法國站 2027 年第一季備貨與廣告以消費偏弱為假設；② 預算未見電商專項稅，但個別稅務影響請向稅務代理確認；③ 留意憲法委員會審查結果與 2027 年總統大選後的政策變化。",
+    "sources": [
+      {
+        "name": "Reuters：France passes 2027 budget, Macron's last, ahead of presidential vote（12/18）",
+        "url": "https://www.reuters.com/world/europe/french-government-passes-budget-after-surviving-all-no-confidence-votes-2026-12-18/"
+      },
+      {
+        "name": "Euronews：France passes 2027 budget after no-confidence motions fail（12/19）",
+        "url": "https://www.euronews.com/2026/12/19/frances-2027-budget-adopted-after-14-no-confidence-motions-rejected"
+      }
+    ],
+    "color": "#7c3aed"
+  },
+  {
+    "date": "2026-12-21",
+    "type": "daily",
+    "tags": [
+      "平台"
+    ],
+    "title": "【12/17 單一研究／待證】ReFiBuy 分析 1,000 萬次 Alexa 購物回應：42% 推薦理由是規格事實，風格與送禮不到 5%",
+    "summary": "AI 購物助理挑商品時，看的是規格欄位，不是品牌文案（美國數據、廠商研究）：\n        ① 研究範圍（ChannelX 12/17 轉載 ReFiBuy 研究）：10/15–11/14 在美國跑 1,000 萬次不帶品牌的購物提問、涵蓋 30 個品類，收集 4,390 萬次商品露出、3,620 萬則推薦說明。\n        ② 推薦理由（同上）：42% 的說明以「單純的商品事實」為主要賣點：盒內內容、材質、尺寸、成分。內容物與材質各約 14%，評分與評論 7%，設計風格只 2.5%；以風格、多用途、送禮、永續為主的不到 5%。\n        ③ 排序（同上）：84% 的回答會把商品分成不同「貨架」標題，多以品類、用途、尺寸或材質命名；第一、二名的評分中位數都是 4.5 星，但評論數中位數 549 vs. 368，差 49%。\n        ④ listing 品質（同上）：ReFiBuy 另稽核 100 個品牌、1,000 個 Amazon 商品頁，81% 頁面內有互相矛盾的資訊。\n        ⑤ 使用規模（Amazon Q3 財報 10/29）：Alexa for Shopping 過去 12 個月使用者逾 4 億，互動次數年增 570%。\n        注意：研究只有 ReFiBuy 一個來源，對方販售相關優化工具；數據是美國站，歐洲站是否相同未驗證。",
+    "public_impact": "AI 優化工具商 ReFiBuy 發布研究，在美國跑 1,000 萬次不帶品牌的購物提問，分析 Amazon Alexa for Shopping 的推薦說明：42% 以包裝內容、材質、尺寸、成分等商品事實為主要賣點，設計風格只占 2.5%，以風格、送禮、永續為主的不到 5%；排名前兩名評分相同時，評論數差 49%。該公司另稽核 1,000 個商品頁，81% 有互相矛盾的資訊。Amazon 第三季財報稱 Alexa for Shopping 過去 12 個月使用者逾 4 億。研究僅有單一廠商來源、為美國數據，歐洲站是否相同未驗證，但 listing 屬性完整與前後一致本來就是基本功。",
+    "public_action": "① 挑主力商品自查標題、五點描述與屬性欄位的數量、材質、尺寸是否一致；② 歐洲各站逐站補齊在地語言的屬性值；③ 這份研究可作為 listing 健檢的理由，但屬單一廠商研究、美國數據，不宜當作平台規則。",
+    "sources": [
+      {
+        "name": "ChannelX：How Amazon's Alexa for Shopping relies on Product Specifications（12/17，轉載 ReFiBuy 研究）",
+        "url": "https://channelx.world/2026/12/how-amazons-alexa-for-shopping-relies-on-product-specifications/"
+      },
+      {
+        "name": "Amazon：Third Quarter Results（10/29，Alexa for Shopping 使用者數）",
+        "url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/default.aspx"
+      }
+    ],
+    "color": "#0891b2"
+  },
+  {
     "date": "2026-12-18",
     "type": "daily",
     "tags": [
