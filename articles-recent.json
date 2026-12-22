@@ -1,5 +1,135 @@
 [
   {
+    "date": "2026-12-22",
+    "type": "daily",
+    "tags": [
+      "平台"
+    ],
+    "title": "【12/9 IFH／12/21 拆解】德國 B2C 電商今年約 €1,140 億（年增最多 6%），Amazon 市集佔 46.1%；Temu、Shein 下半年需求轉弱",
+    "summary": "德國電商還在長，但速度回到 4–6%，增量集中在市集：\n        ① 市場規模（IFH 12/9《Branchenreport Onlinehandel 2026》）：2025 年約 €1,080 億，2026 年約 €1,140 億、年增最多 6%。2030 年三種情境 €1,230／1,340／1,480 億，中位情境年均成長逾 4%（含 VAT、只算消費品）。\n        ② 品類：日用品（FMCG）成長逾 10%、健康與保健約 7%、文具辦公約 3%；二手商品再度兩位數成長。\n        ③ 通路分布（IFH 2025 年）：Amazon 市集 46.1%、Amazon 自營 17.2%，合計約 63%；其他市集 10.8%。Temu＋Shein 約 5%，IFH 稱下半年需求「明顯回落」，可能與歐盟新關稅與手續費有關，Amazon 市集最可能接手。\n        ④ 旺季對照（Mastercard Economics Institute，Euronews 12/21）：11/1–12/26 德國線上消費估年增 4.7%，九國最低（西班牙 11.2%、英國 9.3%）；含實體的總消費 +2.5% 也墊底。\n        結論：德國是大而慢的市場，新增的錢多半流向市集；Wortfilter 12/21 指出報告沒拆中小賣家的份額與成本。",
+    "public_impact": "IFH 12/9 的報告估德國 B2C 電商 2026 年約 €1,140 億，年增最多 6%，2030 年中位情境約 €1,340 億，年均成長逾 4%。2025 年 Amazon 市集佔德國電商 46.1%、Amazon 自營 17.2%，其他市集 10.8%；Temu 與 Shein 合計約 5%，IFH 稱下半年需求明顯回落，可能與歐盟新關稅與手續費有關。品類差異大：日用品成長逾 10%、健康保健約 7%、文具辦公約 3%。Mastercard Economics Institute 估 11/1–12/26 德國線上消費年增 4.7%，在其調查的九國中最低，西班牙 11.2% 最高。德國仍是歐洲最大的電商市場之一，但增量有限，賣家之間的份額競爭會更直接。",
+    "public_action": "① 2027 年德國銷售目標以市場年增 4–6% 為基準，超出的部分要靠份額與品類選擇；② €10–30 的家居、日用與小型 3C 賣家，確認歐盟倉庫存與配送時效，承接低價直郵需求轉移；③ 品類規劃優先看日用品、健康保健等成長較快的類別；④ 以德國為主的賣家可評估西班牙等線上成長較快的市場。",
+    "sources": [
+      {
+        "name": "IFH KÖLN：Onlinehandel 2026 – bis zu sechs Prozent Wachstum erwartet（12/9 新聞稿）",
+        "url": "https://www.ifhkoeln.de/onlinehandel-2026-bis-zu-sechs-prozent-wachstum-erwartet-plattformwettbewerb-in-bewegung/"
+      },
+      {
+        "name": "IFH KÖLN：Neue Dynamik im Amazon-Markt（研究頁）",
+        "url": "https://www.ifhkoeln.de/teilen/landingpage-amazon/"
+      },
+      {
+        "name": "Wortfilter：Onlinehandel bis 2030 – Wer profitiert vom Umsatzplus?（12/21）",
+        "url": "https://wortfilter.de/onlinehandel-bis-2030/"
+      },
+      {
+        "name": "Euronews：Christmas shopping – Which Europeans are set to spend more this year?（12/21，引 Mastercard Economics Institute）",
+        "url": "https://www.euronews.com/2026/12/21/christmas-shopping-which-european-countries-are-set-to-spend-more-this-year"
+      }
+    ],
+    "color": "#0369a1"
+  },
+  {
+    "date": "2026-12-22",
+    "type": "daily",
+    "tags": [
+      "物流"
+    ],
+    "title": "【12/18–12/21】比利時 bpost 遭網攻、出貨標籤系統停擺三天，約四分之一年末包裹受影響；12/21 部分恢復",
+    "summary": "聖誕前最後一個出貨週末，比利時郵政的標籤系統掛了：\n        ① 事件（RetailDetail 12/21）：12/18（五）晚間 bpost 遭網路攻擊，關閉中小網店主要用來產生標籤的 Shipping Manager，數百家比利時網店整個週末無法出貨；Sendcloud、MyParcel 等出貨平台也受影響。bol 改走 PostNL，小網店多半沒有替代方案。\n        ② 規模：bpost 稱停擺影響約 四分之一 的年末正常量。平日約 50 萬件、尖峰逾 80 萬件，旺季已加派 1,800 名臨時人員。\n        ③ 恢復進度（RetailDetail 12/21）：12/21（一）上午郵局與取件點的 Shipping Manager 恢復，部分網店可再出貨，但仍有網店無法產生標籤。bpost 稱週一寄出的包裹「原則上」聖誕前送達。\n        ④ 出貨平台狀態（Sendcloud 狀態頁，12/22 查詢）：bpost 標籤預報問題仍列「進行中」。\n        結論：這是單一承運商的系統風險，旺季最後幾天沒有備援承運商的賣家直接停單。",
+    "public_impact": "比利時郵政 bpost 12/18 晚間遭網路攻擊，關閉中小網店產生出貨標籤的 Shipping Manager 系統，數百家網店在聖誕前最後一個出貨週末無法寄件，Sendcloud、MyParcel 等出貨平台也受影響。bpost 稱停擺影響約四分之一的年末正常包裹量，平日約 50 萬件、尖峰逾 80 萬件。12/21 郵局與取件點已恢復，部分網店可再出貨，但仍有網店無法產生標籤，週一寄出的包裹原則上聖誕前送達。截至 12/22，Sendcloud 狀態頁仍將 bpost 標籤問題列為進行中。以 bpost 自配送的比利時與荷蘭賣家，這幾天的訂單可能延遲。",
+    "public_action": "① 以 bpost 自配送的賣家，確認延遲訂單的出貨日與追蹤號已在各平台更新；② 保存 12/18–12/22 標籤系統停擺的截圖與通知，作為日後績效說明依據；③ 旺季後評估第二承運商或平台代配送，避免單一承運商停擺就整個停單；④ 持續關注 bpost 與出貨平台的狀態公告。",
+    "sources": [
+      {
+        "name": "RetailDetail：Bpost cyberattack – Christmas gifts stuck at online stores（12/21）",
+        "url": "https://www.retaildetail.eu/news/algemeen/bpost-cyberattack-christmas-gifts-may-be-left-unclaimed-at-online-stores/"
+      },
+      {
+        "name": "RetailDetail：Bpost resumes parcel service after cyberattack（12/21）",
+        "url": "https://www.retaildetail.eu/news/general/bpost-resumes-package-delivery-after-cyberattack-christmas-deliveries-seem-to-be-saved/"
+      },
+      {
+        "name": "Sendcloud Status：BPOST – Label announcement issues（12/22 查詢）",
+        "url": "https://status.sendcloud.sc/incidents/01MA5A0Q390SHMSJK7HSCAMWXF"
+      }
+    ],
+    "color": "#dc2626"
+  },
+  {
+    "date": "2026-12-22",
+    "type": "daily",
+    "tags": [
+      "貿易"
+    ],
+    "title": "【12/21 英歐夥伴理事會】電動車與電池原產地規則延兩年：原定 1/1 起的 10% 關稅，暫免到 2028 年底",
+    "summary": "英歐在關稅懸崖前 11 天拍板，零關稅的前提仍是「原產地」：\n        ① 決定（GOV.UK 12/21）：英歐夥伴理事會同意放寬《貿易與合作協定》中電動車與電池的原產地規則；符合條件的電動車與電池在英歐間維持零關稅，避開原定 1/1 起不符規則即課的 10% 關稅，風險降低「至少到 2028 年底」。英國也與土耳其談妥相同彈性。\n        ② 細節（Reuters 12/21）：原規則要求電動車 45% 英歐成分、電池芯與電池包 50–60%，2023 年 12 月已延一次到 2027 年。新安排下，車廠到 2028 年底可沿用 2026 年 的供應商聲明；再多一年（到 2029 年底），電池或正極材料產量不低於出口量者也免稅。\n        ③ 產業反應（ACEA 12/21、Reuters）：ACEA 稱決定「及時」避開關稅懸崖，估關稅到 2028 年底會讓歐盟業者付出約 €30 億；但時程仍緊，部分會員 2029 年起可能被課稅。\n        結論：這是車廠與電池供應鏈的延期，不改變其他商品的英歐原產地規則。",
+    "public_impact": "英國與歐盟 12/21 在夥伴理事會同意放寬電動車與電池的原產地規則，避開原定 2027/1/1 起不符規則即課的 10% 關稅，英國政府稱風險降低至少到 2028 年底。Reuters 報導，車廠到 2028 年底可沿用 2026 年的供應商聲明，再多一年則看電池或正極材料產量是否不低於出口量。這次延期只處理車用電池與電動車，其他商品的規則不變。對一般跨境賣家，重點是英歐零關稅只適用於英歐原產商品：台灣或中國製造、放在歐盟倉的商品轉到英國，仍要照英國關稅表課稅並繳進口 VAT，反之亦然。",
+    "public_action": "① 同時經營英國與歐盟市場的賣家，確認跨英歐配送的訂單已把關稅、進口 VAT 與清關費算進售價；② 非英歐製造的商品，不要假設英歐之間零關稅；③ 汽車零件與充電設備賣家若供應鏈含電池，向供應商確認 2026 年供應商聲明是否齊全；④ 留意理事會決定的正式刊登與 2028 年底後的規則。",
+    "sources": [
+      {
+        "name": "GOV.UK：Support for vital auto industry as UK and EU agree electric vehicles will avoid tariffs（12/21）",
+        "url": "https://www.gov.uk/government/news/support-for-vital-auto-industry-as-uk-and-eu-agree-electric-vehicles-will-avoid-tariffs"
+      },
+      {
+        "name": "Reuters：EU, Britain pause EV trade rules for two years to avoid 10% tariffs（12/21）",
+        "url": "https://www.reuters.com/business/retail-consumer/eu-britain-delay-ev-trade-rules-avoid-10-tariffs-2026-12-21/"
+      },
+      {
+        "name": "ACEA：Response to the EU-UK Partnership Council decision on rules of origin for batteries（12/21）",
+        "url": "https://www.acea.auto/news/acea-response-to-the-eu-uk-partnership-council-decision-on-rules-of-origin-for-batteries/"
+      }
+    ],
+    "color": "#ea580c"
+  },
+  {
+    "date": "2026-12-22",
+    "type": "daily",
+    "tags": [
+      "總經"
+    ],
+    "title": "【12/21】ifo 就業晴雨表連兩月下滑到 93.4、車業續減人；德國 11 月稅收年增 3.3%，VAT +6.8%",
+    "summary": "德國企業準備在年初減人，消費稅收卻撐住：\n        ① 就業（ifo 12/21）：12 月就業晴雨表從 94.7 降到 93.4，連兩個月下滑。製造業減人壓力再升，汽車業尤其明顯，電機設備是少數仍在招人的產業；服務業不想招人的比例增加，人力派遣業先前的樂觀「明顯消退」。ifo 的 Wohlrabe：「復甦還沒走到勞動市場」，2027 年初多數產業可能繼續減人。\n        ② 稅收（德國財政部月報，Reuters 12/21）：11 月聯邦與各邦稅收 €622 億、年增 3.3%；薪資稅 +5.3%、VAT +6.8%。聯邦稅收 −3.2%，主因燃油漲價壓低消費、能源稅收減少。1–11 月累計只增 0.8%。財政部稱勞動市場疲弱、就業減少。\n        ③ 背景（ifo 12/17）：12 月企業景氣 90.7，僅比 11 月高 0.1 點，企業對明年上半年更悲觀。\n        結論：VAT 增幅含漲價成分，不等於買得更多；就業轉弱是明年上半年消費的下行風險。",
+    "public_impact": "ifo 12/21 公布 12 月德國就業晴雨表從 94.7 降到 93.4，連兩個月下滑，製造業特別是汽車業持續減人，服務業招人意願也轉弱，ifo 預期 2027 年初多數產業可能繼續減人。德國財政部 11 月月報顯示稅收年增 3.3%，其中 VAT 收入年增 6.8%，但聯邦能源稅收因燃油漲價、使用減少而下滑，1–11 月累計稅收只增 0.8%。VAT 增幅含價格上漲因素，不代表消費量同步增加。就業轉弱加上能源支出排擠，德國明年上半年非必需品與大件商品的需求可能偏弱。",
+    "public_action": "① 檢討德國業績時把訂單件數與平均單價分開看，判斷成長來自量還是價；② 大件與高單價品類的第一季需求預測保守處理，補貨避免過量；③ 第一季主推中低價、必需與節能商品，高單價品搭配組合或分期優惠；④ 留意 1 月初德國勞動市場數據、1 月下旬 ifo 景氣與 1/28 消費氣候。",
+    "sources": [
+      {
+        "name": "ifo：Companies in Germany Plan More Job Cuts（12/21 新聞稿）",
+        "url": "https://www.ifo.de/en/press-release/2026-12-21/companies-germany-plan-more-job-cuts-december-2026"
+      },
+      {
+        "name": "ifo：Press（12/17 企業景氣摘要）",
+        "url": "https://www.ifo.de/en/press"
+      },
+      {
+        "name": "Reuters：German tax revenues rise 3.3% in November, finance ministry says（12/21）",
+        "url": "https://www.reuters.com/sustainability/boards-policy-regulation/german-tax-revenues-rise-33-november-finance-ministry-says-2026-12-21/"
+      }
+    ],
+    "color": "#7c3aed"
+  },
+  {
+    "date": "2026-12-22",
+    "type": "daily",
+    "tags": [
+      "總經"
+    ],
+    "title": "【12/21】義大利 2027 預算以 216 比 134 過眾院信任投票：赤字升到 3.4%、金融業加稅約 €140 億；產業界稱經濟「幾乎停滯」",
+    "summary": "明年大選前的預算鬆了財政，但經濟沒有動起來：\n        ① 表決（Reuters 12/21）：Meloni 政府以 216 比 134（4 票棄權）通過眾院信任投票，參議院預計下週最終表決。這是 2027 年大選前最後一份預算。\n        ② 數字（Reuters）：2027 年赤字從今年目標 2.9% 升到 GDP 的 3.4%，動用歐盟國防與能源支出的例外條款；債務比 2027 年達高峰 138.5%。GDP 目標今年 +1%、明年 +0.8%。到 2029 年對銀行、保險與金融交易加稅約 €140 億，ECB 警告可能讓銀行緊縮放款；另要求大型電力公司以固定價格供應部分電力。\n        ③ 景氣（Confindustria 研究中心，ANSA 12/21）：義大利經濟「幾乎停滯」，第三季 GDP 僅 +0.1%，第四季預期仍疲弱；通膨受能源與轉嫁推升，利率上升加重家庭與企業負債。\n        結論：財政擴張集中在國防、能源與選前措施，消費端短期沒有明顯支撐。",
+    "public_impact": "義大利 Meloni 政府 12/21 以 216 比 134 通過 2027 年預算的眾院信任投票，參議院預計下週最終表決。預算把 2027 年赤字從今年目標 2.9% 提高到 GDP 的 3.4%，債務比 2027 年達 138.5% 高峰，GDP 目標今年 +1%、明年 +0.8%；到 2029 年對銀行、保險與金融交易加稅約 €140 億，ECB 曾警告可能使銀行收緊放款。義大利工業聯合會研究中心同日稱經濟「幾乎停滯」，第三季 GDP 僅 +0.1%，通膨與利率上升壓抑消費與投資。義大利消費者明年對價格可能更敏感，高單價與靠分期的品類受影響較大。",
+    "public_action": "① 義大利市場第一季以中低價、高性價比商品為主，高單價品搭配組合或折扣；② 確認 1/1 起適用的義大利新增值稅法典與 OSS 細則已與稅務代理對齊；③ 規劃南歐擴展時，可同時比較西班牙與義大利的線上成長速度；④ 留意參議院最終表決與 ISTAT 通膨數據。",
+    "sources": [
+      {
+        "name": "Reuters：Italy government wins budget confidence vote after voter-friendly revisions（12/21）",
+        "url": "https://www.reuters.com/business/finance/italy-hold-budget-confidence-vote-after-voter-friendly-revisions-2026-12-21/"
+      },
+      {
+        "name": "ANSA：Italian economy close to standstill says Confindustria（12/21）",
+        "url": "https://www.ansa.it/english/news/business/2026/12/21/italian-economy-close-to-standstill-says-confindustria_d389ea31-8d18-49e2-af74-0cb1a0e0dec5.html"
+      }
+    ],
+    "color": "#0891b2"
+  },
+  {
     "date": "2026-12-21",
     "type": "daily",
     "tags": [
