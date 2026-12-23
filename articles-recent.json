@@ -1,5 +1,151 @@
 [
   {
+    "date": "2026-12-23",
+    "type": "daily",
+    "tags": [
+      "平台"
+    ],
+    "title": "【12/17–12/22】德國電商 ERP Afterbuy 遭駭、停擺約 60 小時，個資可能外流；Otto、ManoMano 串接 12/22 仍未完全恢復",
+    "summary": "賣場沒停，停的是賣家管訂單的後台：\n        ① 事件（Afterbuy 狀態頁）：12/17 上午 9:30 發現攻擊跡象後主動離線，12/19 晚間 10 點恢復登入。Afterbuy 替賣家集中處理 Amazon、eBay、Kaufland、Otto 的訂單、發票與庫存；停擺期間賣場照常進單，但訂單不匯入、庫存不同步。\n        ② 個資（狀態頁 12/19）：鑑識人員判斷「可能」有個資外流，範圍仍在查；建議用戶先向所屬資料保護機關通報。heise 12/22 查到，單是下薩克森邦就收到 48 件通報。\n        ③ 復原（狀態頁 12/22）：平台大致穩定，但訊息系統未恢復、ManoMano 串接不通、Otto 訂單匯入仍在處理。用戶須重設密碼、換發 Afterbuy API 憑證；Amazon 與 eBay 串接不必重設。\n        ④ 績效：eBay 承諾移除因此產生的負評與缺失；Amazon 則建議延遲出貨的賣家聯絡 Seller Support 說明（heise 引述 Afterbuy）。\n        ⑤ 同期（RetailDetail 12/22）：評論工具 Yotpo 外洩，IKEA 比利時約 93.5 萬會員受影響。\n        結論：繼 bpost 之後，一週內又一個旺季供應商出事，風險在賣家共用的工具上。",
+    "public_impact": "德國電商 ERP 軟體 Afterbuy 12/17 上午因攻擊跡象離線，12/19 晚間恢復登入，停擺約 60 小時。期間 Amazon、eBay 等賣場照常進單，但訂單無法匯入、庫存無法同步，自配送賣家可能延遲出貨或超賣。官方表示個資「可能」已外流，範圍仍在調查，並建議用戶先向資料保護機關通報；下薩克森邦已收到 48 件通報。截至 12/22，ManoMano 串接與訊息系統尚未恢復，Otto 訂單匯入仍在處理。同期評論工具 Yotpo 也發生外洩。沒有使用 Afterbuy 的賣家同樣要留意：一家第三方工具往往握有所有站點的訂單與買家資料。",
+    "public_action": "① 使用 Afterbuy 的賣家，確認所有帳號已重設密碼、API 憑證已換發；② 以各賣場後台的訂單報表為準，核對 12/17 之後的訂單有無漏單或重複出貨；③ 保存停擺期間的公告截圖與延遲訂單編號，績效受影響時向平台客服說明；④ 盤點已授權的第三方應用程式，停用不再使用的授權，並準備 ERP 停擺時的手動出貨流程；⑤ 若買家個資可能受影響，向當地法律顧問確認通報義務。",
+    "sources": [
+      {
+        "name": "Afterbuy：Status（官方狀態頁，最後更新 12/22 13:00）",
+        "url": "https://afterbuy.de/status/"
+      },
+      {
+        "name": "heise online：Afterbuy nach Cyberangriff – Neustart im Weihnachtsgeschäft（12/22）",
+        "url": "https://www.heise.de/news/Afterbuy-nach-Cyberangriff-Neustart-im-Weihnachtsgeschaeft-11569823.html"
+      },
+      {
+        "name": "Wortfilter：Afterbuy Ausfall – Schadenersatz für Händler（12/22）",
+        "url": "https://wortfilter.de/afterbuy-ausfall-schadenersatz/"
+      },
+      {
+        "name": "Wortfilter：Update zum Hackerangriff（12/19）",
+        "url": "https://wortfilter.de/afterbuy-ausfall-update/"
+      },
+      {
+        "name": "RetailDetail：Ikea customers also affected by Yotpo data breach（12/22）",
+        "url": "https://www.retaildetail.eu/news/home/ikea-customers-also-affected-by-yotpo-data-breach/"
+      }
+    ],
+    "color": "#0369a1"
+  },
+  {
+    "date": "2026-12-23",
+    "type": "daily",
+    "tags": [
+      "合規"
+    ],
+    "title": "【12/21 解析】歐盟化妝品新規定案：網路刊登須列全成分、產地與歐盟負責人，公報刊登生效後 12 個月適用",
+    "summary": "原本只管包裝的標示，之後要搬上商品頁：\n        ① 條文（理事會文件 PE-CONS 48/1/26，第 2 條）：《化妝品法規》1223/2009 第 19 條新增第 7 項，遠距銷售的「刊登內容」須清楚標示同條第 1 項 (a)、(b)、(d)、(f)、(g) 款。前言第 35 點點名包含線上市集。\n        ② 五類資訊（IT-Recht Kanzlei 12/21）：歐盟負責人（RP）名稱與地址、進口品的原產國、淨含量、使用注意事項、用途（外觀看得出來者免）、完整成分表。有效期限與批號不必列。\n        ③ 時程：公報刊登後第 20 天生效，本項再過 12 個月 才適用。IT-Recht 稱理事會 11/19 通過、11/25 簽署，截至 12/21 未見刊登；若 12 月刊登，約 2028 年 1 月 適用。\n        ④ 現況（Händlerbund）：現行化妝品法規沒有明文要求網頁標示，但德國卡爾斯魯厄高等法院 2018 年已把成分（至少天然化妝品）認定為重要消費資訊，缺漏可能被發警告信。\n        結論：還有約一年，但成分與 RP 資料要向工廠和代理要，不是改文案就好。",
+    "public_impact": "歐盟修改《化妝品法規》1223/2009，在第 19 條新增第 7 項：透過網路銷售化妝品時，刊登內容須清楚標示歐盟負責人名稱與地址、進口品的原產國、淨含量、使用注意事項、用途與完整成分表，線上市集也包含在內。有效期限與批號不在要求之列。修法在公報刊登後第 20 天生效，這項規定再過 12 個月才適用；截至 12/21 尚未見刊登，若 12 月刊登，約 2028 年 1 月適用。台灣製造的保養品屬進口品，商品頁之後須寫明原產國。化妝品負責人與 GPSR 聯絡人可能是不同公司，現有刊登資料未必足夠。",
+    "public_action": "① 盤點歐洲站所有化妝品 SKU，確認化妝品負責人的名稱與地址完整；② 向工廠取得最新版 INCI 成分表，確認與實際出貨批次一致，並以文字放進商品頁，不要只放在圖片；③ 進口品補上原產國；④ 德國市場現在就可能因缺少成分資訊收到警告信，不必等新規適用；⑤ 追蹤歐盟公報刊登日，以推算確切適用日期。",
+    "sources": [
+      {
+        "name": "歐盟理事會文件庫：PE-CONS 48/1/26 REV 1（法規全文，第 2 條第 4 點、第 6 條）",
+        "url": "https://data.consilium.europa.eu/doc/document/PE-48-2026-REV-1/en/pdf"
+      },
+      {
+        "name": "IT-Recht Kanzlei：Kosmetik im Online-Handel – EU beschließt neue Kennzeichnungspflichten（12/21）",
+        "url": "https://www.it-recht-kanzlei.de/kosmetik-online-verkaufen-pflichtangaben-im-angebot.html"
+      },
+      {
+        "name": "Händlerbund：Kosmetikverordnung（現行規定說明）",
+        "url": "https://www.haendlerbund.de/de/ratgeber/branchen/3844-kosmetikverordnung"
+      }
+    ],
+    "color": "#dc2626"
+  },
+  {
+    "date": "2026-12-23",
+    "type": "daily",
+    "tags": [
+      "稅務"
+    ],
+    "title": "【2027/1/1 起】德國 B2B 強制開電子發票：只適用德國境內企業、2026 年營收逾 €80 萬者；其餘境內企業延到 2028 年",
+    "summary": "剩 9 天上路，先分清楚自己是不是「境內企業」：\n        ① 誰要開（德國財政部 FAQ）：境內企業之間的交易。境內企業＝公司所在地、管理地或參與該交易的常設機構在德國。2026 年營收逾 €80 萬 者 2027/1/1 起，其餘 2028/1/1 起。\n        ② 誰不用：財政部寫明，只在德國登記 VAT、沒有固定據點的外國企業，可在發票註明這一點，說明為何不開電子發票。賣給個人消費者、含稅 €250 以下的小額發票、小規模企業也除外。\n        ③ Amazon 做法（Seller Central 論壇公告）：已用 VAT 計算服務（VCS）、委託 Amazon 開票、且各出貨國 VAT 號都已驗證者，不必動作。自行開票者要上傳 ZUGFeRD 格式，目前不收 XRechnung。\n        ④ 不照做的後果：財政部稱目前不構成行政違規，但買方原則上不能憑錯誤格式的發票扣抵進項稅。Amazon 公告則提醒有受罰風險，兩者說法不同。\n        結論：義務看據點，不看有沒有德國 VAT 號。",
+    "public_impact": "德國境內企業之間的 B2B 交易，2026 年營收逾 €80 萬者自 2027/1/1 起必須開立符合 EN 16931 的電子發票，其餘境內企業自 2028/1/1 起適用。關鍵在「境內企業」：公司所在地、管理地或參與交易的常設機構在德國才算。德國財政部說明，只在德國登記 VAT、沒有固定據點的外國企業，可在發票註明此情況，說明為何不開電子發票。賣給個人消費者與含稅 €250 以下的小額發票也不在範圍內。Amazon 公告，已使用 VAT 計算服務、委託 Amazon 開票且各出貨國 VAT 號均已驗證的賣家，不需額外動作；自行開票者須上傳 ZUGFeRD 格式。",
+    "public_action": "① 先確認自己在德國是否有公司或常設機構，有疑問由稅務代理判斷；② 有德國公司且 2026 年營收逾 €80 萬者，12/31 前完成 VAT 計算服務設定，或測試上傳一張 ZUGFeRD 發票；③ 沒有德國據點的賣家，與稅務代理確認發票上的註明文字；④ 不論是否適用，企業客戶的發票仍要準時提供，避免影響發票缺失率；⑤ 2027/1/1 前完成的交易，6/30 前仍可開立舊格式發票。",
+    "sources": [
+      {
+        "name": "德國財政部：Fragen und Antworten zur obligatorischen E-Rechnung（FAQ 第 3、4、11、12b、12c 題）",
+        "url": "https://www.bundesfinanzministerium.de/Content/DE/FAQ/e-rechnung.html"
+      },
+      {
+        "name": "Amazon Seller Central 論壇公告：Anforderungen an die elektronische Rechnungsstellung in Deutschland",
+        "url": "https://sellercentral.amazon.de/seller-forums/discussions/t/61a935ab-4738-420a-97ac-f9dcb0f83633"
+      },
+      {
+        "name": "OnlinehändlerNews：E-Rechnungspflicht ab 2027 – Was Amazon-Händler jetzt wissen müssen（12/15）",
+        "url": "https://ohn.haendlerbund.de/amazon/marktplatz/e-rechnungspflicht-2027-amazon-haendler-jetzt-wissen"
+      }
+    ],
+    "color": "#ea580c"
+  },
+  {
+    "date": "2026-12-23",
+    "type": "daily",
+    "tags": [
+      "合規"
+    ],
+    "title": "【12/16–12/18】《數位服務法》三案：TikTok 罰 €19.1 億；AliExpress 9/4 前補強證書與品牌查核；eBay 半年內改賣家資訊",
+    "summary": "三天內三個平台被要求改產品，賣家會間接感受到：\n        ① TikTok（執委會 12/17）：因「成癮設計」罰 €19.1 億，須停用無限捲動等功能、加入有效的使用休息、防止未成年人夜間使用。2027 年 5 月底 前交行動計畫，不遵守可能按期罰款。TikTok 在歐盟有 1.89 億用戶，已表示會提訴訟（LTO）。\n        ② AliExpress（執委會 12/16）：7 月被罰 €5.5 億後的改善計畫獲接受，2027/9/4 前完成。內容含足夠的人工審核、落實重複違規賣家的處罰、查核商品證書、查核品牌授權，連賣家標「未指定品牌」的商品也要查。\n        ③ eBay（德國聯邦網路局 12/18）：承諾具拘束力，最遲 6 個月 內讓檢舉入口更清楚、賣家資訊更容易找到。eBay 仍認為自己合法（heise）。\n        結論：監管重點從「平台有沒有規則」走到「規則有沒有執行」，查核成本會往賣家身上傳。",
+    "public_impact": "歐盟《數位服務法》一週內有三案進展。執委會 12/17 對 TikTok 開罰 €19.1 億，要求停用無限捲動等設計，2027 年 5 月底前提交行動計畫，TikTok 表示將提訴訟。AliExpress 的改善計畫 12/16 獲接受，須在 2027/9/4 前落實人工審核、商品證書查核、品牌授權查核與重複違規賣家的處罰。德國聯邦網路局 12/18 宣布 eBay 的承諾具拘束力，最遲六個月內改善檢舉入口與賣家資訊的可見度。對賣家而言，多平台的證書與品牌查核可能趨嚴，缺少文件的低價商品更難上架；依賴 TikTok 引流者，2027 下半年的觸及存在變數。",
+    "public_action": "① 將各平台的公司名稱、地址、電話與 Email 統一為最新版本；② 自有品牌商品避免以無品牌上架，備妥商標或授權文件；③ 玩具、電子、化妝品等高風險品類，將測試報告與符合性聲明依商品歸檔；④ 靠短影音引流的賣家，提前測試其他流量管道，分散 2027 下半年的風險；⑤ 追蹤 5 月底 TikTok 行動計畫與 9/4 AliExpress 改善期限。",
+    "sources": [
+      {
+        "name": "執委會：Commission fines TikTok €1.91 billion for breaching the Digital Services Act（12/17）",
+        "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854"
+      },
+      {
+        "name": "執委會：AliExpress outlines corrective measures to terminate breaches of the DSA（12/16）",
+        "url": "https://digital-strategy.ec.europa.eu/en/news/aliexpress-outlines-corrective-measures-terminate-breaches-digital-services-act"
+      },
+      {
+        "name": "德國聯邦網路局：DSC hat ein Verfahren gegen eBay abgeschlossen（12/18）",
+        "url": "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261218_DSC_ebay.html"
+      },
+      {
+        "name": "LTO：EU verhängt Milliardenstrafe gegen TikTok（12/17）",
+        "url": "https://www.lto.de/recht/nachrichten/n/eu-kommission-tiktok-strafe-1-9-millarden-euro-sucht"
+      },
+      {
+        "name": "heise online：eBay will sich DSA-Vorschriften anpassen（12/18）",
+        "url": "https://www.heise.de/news/eBay-will-sich-DSA-Vorschriften-anpassen-11566696.html"
+      }
+    ],
+    "color": "#7c3aed"
+  },
+  {
+    "date": "2026-12-23",
+    "type": "daily",
+    "tags": [
+      "總經"
+    ],
+    "title": "【12/22 ONS】英國第三季 GDP 下修到 +0.6%、人均實質可支配所得零成長；Lloyds：12 月零售業信心掉 10 點到 30%",
+    "summary": "企業整體樂觀，但家庭收入停住、零售業轉悲觀：\n        ① GDP（ONS 12/22）：第三季季增從初估 0.7% 下修到 0.6%，第二季 0.5% 不變；年增 1.8%。Reuters 調查的多數經濟學家原本預期不修正。\n        ② 家庭（ONS）：人均實質可支配所得 0.0%（前季 +0.8%）；名目所得 +1.1%，被 1.0% 的物價漲幅吃掉。儲蓄率降 0.2 個百分點到 7.9%。家庭支出名目 +1.6%，主要增在住房水電燃料與交通。\n        ③ 企業（Lloyds 12/23）：12 月整體信心 46%、比 11 月高 2 點，53% 的企業明年要增員；但 零售業掉 10 點到 30%，低於 12 個月平均 46%，主因是成本壓力。55% 的企業打算漲價。\n        ④ 前瞻（Reuters 12/22）：10 月 GDP 持平，1 月家用能源費率漲逾 25%，通膨可能很快到 4%，BoE 稱 2 月可能升息。ICAEW 首席經濟學家認為這季「大概是一段時間內的高點」。\n        結論：錢流向帳單而非商品，1 月起壓力更大。",
+    "public_impact": "英國統計局 12/22 將第三季 GDP 季增從 0.7% 下修到 0.6%，人均實質可支配所得零成長，家庭支出的增加主要落在住房水電燃料與交通。Lloyds 12 月調查顯示整體企業信心升到 46%，但零售業信心下降 10 點到 30%，低於 12 個月平均 46%，主因是成本壓力。Reuters 指出，10 月 GDP 持平，1 月家用能源費率將漲逾 25%，通膨可能很快到 4%，英國央行 2 月可能升息。家庭可動用支出受帳單擠壓，2027 年第一季英國市場的非必需品與高單價商品需求可能偏弱，消費者對價格也會更敏感。",
+    "public_action": "① 英國市場第一季的高單價與非必需品需求保守預估，避免過量補貨；② 1–2 月可主推省電、保暖、收納與耗材等實用品類；③ 調價前先以 1/15 起的新配送費重算毛利，漲幅宜小步測試；④ 留意 1/22 英國零售數據、2/4 英國央行會議與 2/12 第四季 GDP 初估。",
+    "sources": [
+      {
+        "name": "ONS：GDP quarterly national accounts, UK – July to September 2026（12/22）",
+        "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/quarterlynationalaccounts/julytoseptember2026"
+      },
+      {
+        "name": "Reuters：UK economic growth revised down in Q3 as slowdown signs mount（12/22）",
+        "url": "https://www.reuters.com/world/uk/uk-economic-growth-q3-revised-down-06-official-data-shows-2026-12-22/"
+      },
+      {
+        "name": "Lloyds：UK businesses end 2026 more confident than in January（12/23）",
+        "url": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/uk-businesses-end-2026-more-confident-than-in-january.html"
+      }
+    ],
+    "color": "#0891b2"
+  },
+  {
     "date": "2026-12-22",
     "type": "daily",
     "tags": [
