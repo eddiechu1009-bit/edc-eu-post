@@ -1,5 +1,175 @@
 [
   {
+    "date": "2026-12-24",
+    "type": "daily",
+    "tags": [
+      "平台"
+    ],
+    "title": "【12/23 vzbv】五大市集一年通報下架 3.5 億筆「不安全商品」，99.9% 只記為違反平台條款；消保團體要求上架前先查核",
+    "summary": "德國消費者團體把 5 月的單月抽查擴大成一整年，結論更強硬：\n        ① 範圍（vzbv 報告）：Amazon、AliExpress、eBay、Temu、Otto 在 2025/11–2026/10 送交歐盟 DSA 透明度資料庫的通報，共 7.77 億筆，其中 3.52 億筆 屬「不安全、不合規或禁售商品」。只計平台主動、自動偵測的案件。\n        ② 理由欄：99.9% 寫「違反平台條款」，只有 0.1% 寫「違法」，外界看不出多少商品真的違反產品安全法。\n        ③ 停留時間：不計 Amazon，平均 80 天 才下架；Temu 7–10 月升到 182 天，vzbv 認為可能是在清查舊商品。Amazon 的 2.15 億筆，上架日與下架日都填同一天，vzbv 認為不合理、無法判讀。\n        ④ 重複上架：AliExpress 有 4.1 萬筆連到歐盟 Safety Gate 警示，80% 在上架前就已有警示，平均早 273 天。\n        ⑤ 訴求：上架前先比對 Safety Gate；歐盟境內沒有負責業者時，由市集負責。\n        結論：這份數據會被拿去推動審議中的《歐洲產品法》。",
+    "public_impact": "德國消費者團體 vzbv 分析五大線上市集一年的下架通報，約 3.52 億筆屬於不安全、不合規或禁售商品，其中 99.9% 只記為違反平台條款。不計 Amazon，這些商品平均上架 80 天才被移除；部分商品在上架前就已列入歐盟 Safety Gate 警示。這是通報筆數，不等於商品數，各平台歸類方式也不同，不宜直接比較。vzbv 要求市集在上架前比對官方警示，並在歐盟境內沒有負責業者時由市集負責。這與審議中的《歐洲產品法》方向一致。查核若提前，文件不齊的合規商品也可能先被擋下，兒童用品與小家電尤其要留意。",
+    "public_action": "① 到歐盟 Safety Gate 網站，用品名、型號與代工廠名稱查詢，確認沒有同款公模商品被警示；② 每個商品備妥測試報告、符合性聲明、歐盟負責人資料與標示照片，型號須與商品頁一致；③ 選新品時，把 Safety Gate 查詢列為下單前的必查步驟；④ 發現同款被警示時，先暫停進貨，請工廠提供差異說明與新的測試報告。",
+    "sources": [
+      {
+        "name": "vzbv：Produktsicherheit auf Online-Marktplätzen – Teil 2（報告全文 PDF）",
+        "url": "https://www.vzbv.de/sites/default/files/2026-12/26-12-16_vzbv_Untersuchungsbericht_Produktsicherheit%20auf%20Online%20Marktpl%C3%A4tzen.pdf"
+      },
+      {
+        "name": "vzbv：新聞稿（12/23）",
+        "url": "https://www.vzbv.de/pressemitteilungen/weiterhin-millionen-angebote-fuer-unsichere-produkte-auf-amazon-temu-co"
+      },
+      {
+        "name": "heise online：DSA-Datenbank – Marktplätze verschleiern illegale Ware mit AGB-Labels（12/23）",
+        "url": "https://www.heise.de/news/DSA-Datenbank-Marktplaetze-verschleiern-illegale-Ware-mit-AGB-Labels-11570959.html"
+      },
+      {
+        "name": "Caschys Blog：Unsichere Produkte – Trotz Warnungen monatelang im Onlinehandel（12/23）",
+        "url": "https://stadt-bremerhaven.de/unsichere-produkte-trotz-warnungen-monatelang-im-onlinehandel/"
+      }
+    ],
+    "color": "#0369a1"
+  },
+  {
+    "date": "2026-12-24",
+    "type": "daily",
+    "tags": [
+      "物流"
+    ],
+    "title": "【12/23】海運準班率 11 月僅 48.2%、亞洲—北歐剩 45.1%；港口壅塞撐住運價到農曆年，空運量減但運價年增 15%",
+    "summary": "船開得出去，但不到一半準時到：\n        ① 海運（Sea-Intelligence，The Loadstar 12/23）：11 月全球準班率 48.2%，年減 15.8 個百分點，是歷年 11 月第二低；遲到船平均晚 5.86 天。10–11 月亞洲—北歐只剩 45.1%，Gemini 聯盟在這條線從 83.1% 掉到 65.9%。\n        ② 壅塞與運價（The Loadstar 12/23）：全球受壅塞影響的運能有 33% 卡在北亞。上海—北歐每 40 呎櫃 $4,859，船公司 1 月報價 $6,500–7,000。顧問公司 Linerlytica 估高檔撐到 2/6 農曆新年；之後運能增加，運價有下跌壓力。\n        ③ 空運（WorldACD，12/7–12/13）：亞太到歐洲貨量年減 14%，連 11 週雙位數下滑，主因是 7/1 起的歐盟海關新制；運價仍年增 15%。\n        ④ 貨機撤離（Rotate，Air Cargo Week 12/23）：中歐電商空運量近乎腰斬，布達佩斯、馬德里、列日的進口運能大減，飛機轉往北美。\n        結論：海運不準、空運不便宜，只能提早出貨。",
+    "public_impact": "Sea-Intelligence 統計，11 月全球貨櫃船準班率只有 48.2%，亞洲—北歐航線 10–11 月為 45.1%，遲到船平均晚 5.86 天。北亞港口壅塞加上農曆年前搶出貨，運價預計高檔維持到 2 月 6 日農曆新年，之後才可能鬆動。空運方面，7 月起的歐盟海關新制使亞太到歐洲貨量年減 14%，但貨機同步撤離，運價仍比去年高 15%，臨時改走空運並不便宜。Gemini 聯盟的 2027 年新航網，也將取消南安普敦等四個歐洲港口的亞洲直靠航線。旺季後需要補貨的賣家，1–2 月的斷貨風險偏高。",
+    "public_action": "① 盤點歐洲倉熱銷商品的可售天數，優先補會在農曆年前後斷貨的品項；② 海運到倉日除了貨代報的天數，再多留約一週；③ 向貨代確認農曆年前最後收貨日、船公司近期準班率與是否需要轉運；④ 主力商品分兩批、不同船期出貨；⑤ 不急的貨可在農曆年後重新詢價；⑥ 考慮空運前，先用當下報價重算單件毛利。",
+    "sources": [
+      {
+        "name": "The Loadstar：Ocean carrier schedule reliability at its worst since Covid（12/23）",
+        "url": "https://theloadstar.com/ocean-carrier-schedule-reliability-at-its-worst-since-covid/"
+      },
+      {
+        "name": "The Loadstar：Asian port congestion restricts capacity（12/23）",
+        "url": "https://theloadstar.com/asian-port-congestion-restricts-capacity-released-by-suez-transit-returns/"
+      },
+      {
+        "name": "Sea-Intelligence：10 月準班率 46.6%（前月官方新聞稿，供對照）",
+        "url": "https://www.sea-intelligence.com/press-room/425-global-schedule-reliability-drops-3-7-pp-m-m-in-october-2026"
+      },
+      {
+        "name": "WorldACD：Peak season end sees volume retreat（第 50 週）",
+        "url": "https://worldacd.com/weekly/peak-season-end-sees-volume-retreat-while-rates-inch-higher/"
+      },
+      {
+        "name": "Air Cargo Week：Europe’s e-commerce drop（12/23）",
+        "url": "https://aircargoweek.com/europes-e-commerce-drop-leaves-airfreight-capacity-searching-for-new-markets/"
+      }
+    ],
+    "color": "#dc2626"
+  },
+  {
+    "date": "2026-12-24",
+    "type": "daily",
+    "tags": [
+      "稅務"
+    ],
+    "title": "【12/21 奧地利憲法法院】Zalando 包裹稅案因程序不合被退回，未審是否違憲；大平台每單含稅 €2.40 照收，1 月起改走稅務救濟",
+    "summary": "包裹稅的第一場官司有結果，但實質問題還沒審：\n        ① 裁定（憲法法院 G 197/2026，12/4 作成）：Zalando 在法律生效前就聲請廢止，法院以不合法退回。理由是 10/1 生效後已有其他途徑：先申請核定稅額，再對核定提救濟，之後才能把違憲疑慮送進憲法法院。\n        ② 下一步（Krone 12/21）：Zalando 說 1 月起照這條路走。Otto 也將對稅單提異議；奧地利零售公會與 EuroCommerce 已分別向執委會申訴。\n        ③ 稅的內容（Krone，官方原文未核對）：在奧地利年營收逾 €1 億 的郵購業者，每件包裹或每筆訂單 €2，含 VAT 為 €2.40。約 15 家業者適用，包括 Amazon、Temu、Zalando；在市集上銷售的約 4,000 家本地商家也受影響。\n        ④ 衝擊（ORF）：奧地利郵政執行長稱包裹量與包裹營收都減 10%。零售公會 11 月調查，43% 消費者會湊單。\n        結論：2027 年上半年，先當作這筆稅會一直在。",
+    "public_impact": "奧地利憲法法院 12/21 公布，Zalando 要求廢止包裹稅的聲請因程序不合被退回，沒有審查是否違憲。法院指出，業者可先申請核定稅額，再循救濟程序提出。Zalando 表示 1 月起會照此進行，因此短期內包裹稅維持不變：據媒體報導，在奧地利年營收逾 €1 億的郵購業者，每件包裹或每筆訂單 €2，含增值稅 €2.40，在大型市集上銷售的小賣家同樣受影響。奧地利郵政表示包裹量減少約 10%，零售公會調查有 43% 消費者會湊單。低單價、單件購買的商品受影響最大。",
+    "public_action": "① 查看寄往奧地利的訂單佔比與平均客單價，佔比低的不必調整；② 奧地利訂單較多的低單價商品，可測試多入組合或滿件優惠，降低每件分攤的稅額；③ 耗材類賣家先記錄目前的定期購訂閱數，方便比較 2027 年改制後的變化；④ 買家詢問時，說明這是奧地利法定稅捐；⑤ 追蹤後續救濟程序，在有結果前以稅額不變來規劃。",
+    "sources": [
+      {
+        "name": "奧地利憲法法院：VfGH weist Antrag des Versandhändlers Zalando SE zur Paketsteuer als unzulässig zurück（G 197/2026）",
+        "url": "https://www.vfgh.gv.at/medien/Paketsteuer-Zalando.de.php"
+      },
+      {
+        "name": "Krone：Zalando will Paketsteuer erneut vor VfGH bringen（12/21）",
+        "url": "https://www.krone.at/4422581"
+      },
+      {
+        "name": "Krone：VfGH weist Antrag auf Aufhebung ab（12/21）",
+        "url": "https://www.krone.at/4421988"
+      },
+      {
+        "name": "Krone：2027 fällt diese Amazon-Ausnahme（12/7）",
+        "url": "https://www.krone.at/4405043"
+      },
+      {
+        "name": "Krone：Paketsteuer-Bilanz „dramatischer als gedacht“（11/13）",
+        "url": "https://www.krone.at/4374835"
+      },
+      {
+        "name": "ORF：Paketsteuer – Weniger Pakete und Briefe im Dezember",
+        "url": "https://noe.orf.at/stories/3384805/"
+      }
+    ],
+    "color": "#ea580c"
+  },
+  {
+    "date": "2026-12-24",
+    "type": "daily",
+    "tags": [
+      "稅務"
+    ],
+    "title": "【12/23】德國總理 Merz 不排除 2027 年調高增值稅，柏林討論 19% → 21%；尚無決議，業界媒體估若談成最可能 2028/1/1 上路",
+    "summary": "還只是討論，但總理被直接問到時沒有否認：\n        ① 發言（Focus、Merkur 12/23）：Merz 在 Podcast「Machtwechsel」被問 2027 年能否排除調高 VAT，回答不知道政府還會面臨哪些任務。沒有宣布任何方案。\n        ② 流傳的版本（Focus）：一是標準稅率 19% 升到 21%；二是 21% 之外，優惠稅率 7% 升到 10%、基本食品免稅。每升 1 個百分點，稅收約增 €156 億。\n        ③ 各方立場：預定接任 SPD 黨魁的 Schwesig 3 月稱這是「經濟的毒藥」，CSU 黨魁 Söder 春天也說不會支持。DIW 所長 Fratzscher 反對，但預期聯合政府最後會調高 2 個百分點。\n        ④ 時間（Wortfilter）：若談成，2028/1/1 最有可能；2027 年要完成立法，也需聯邦參議院同意。\n        ⑤ 前例（Wortfilter）：2007 年由 16% 升到 19%，消費者提前在 2006 年買大件，2007 年實質民間消費減 0.5%。\n        結論：現在不必改價，但值得先算一次。",
+    "public_impact": "德國總理 Merz 在訪談中不排除 2027 年調高增值稅，媒體報導柏林正討論把標準稅率從 19% 升到 21%。目前沒有法案，也沒有決議，執政聯盟內部仍有反對；業界媒體認為，若談成最可能在 2028/1/1 實施。歐洲站售價含稅，若價格不變，21% 會讓每 €100 售價的未稅收入從 €84.03 降到 €82.64，少 €1.39；要完全打平，€49.99 的商品須調到 €50.83。依德國增值稅法，修法原則上適用於生效後執行的交易，寄送商品從交給物流商時起算。2007 年調高稅率時，消費者曾提前購買大件商品。",
+    "public_action": "① 目前不需調整價格，等待正式法案；② 用含稅售價除以 1.21，重算德國站主力商品的未稅收入與毛利；③ 找出接近價格關卡的商品，先想好漲價、改規格或吸收成本三種做法；④ 簽訂跨到 2028 年的含稅報價時，加入稅率變動條款；⑤ 家電、家具、3C 賣家留意實施前可能出現的提前購買與之後的回落。",
+    "sources": [
+      {
+        "name": "FOCUS online：Merz öffnet die Tür zur Mehrwertsteuererhöhung（12/23）",
+        "url": "https://www.focus.de/finanzen/und-ploetzlich-oeffnet-merz-die-tuer-zur-mehrwertsteuererhoehung_895c3507-3aaa-4aa6-b49d-7639a3bb51a2.html"
+      },
+      {
+        "name": "Merkur：Merz schließt höhere Mehrwertsteuer nicht mehr aus（12/23）",
+        "url": "https://www.merkur.de/wirtschaft/mehrwertsteuer-erhoehung-das-bedeutet-sie-fuer-verbraucher-zr-94652294.html"
+      },
+      {
+        "name": "Wortfilter：Mehrwertsteuer-Erhöhung – Was 21 % deine Marge kosten würden（12/23）",
+        "url": "https://wortfilter.de/mehrwertsteuer-erhoehung-onlinehaendler/"
+      },
+      {
+        "name": "德國增值稅法 § 12（現行 19%／7%）",
+        "url": "https://www.gesetze-im-internet.de/ustg_1980/__12.html"
+      },
+      {
+        "name": "§ 27（修法適用時點）",
+        "url": "https://www.gesetze-im-internet.de/ustg_1980/__27.html"
+      },
+      {
+        "name": "§ 3（寄送起算）",
+        "url": "https://www.gesetze-im-internet.de/ustg_1980/__3.html"
+      }
+    ],
+    "color": "#7c3aed"
+  },
+  {
+    "date": "2026-12-24",
+    "type": "daily",
+    "tags": [
+      "總經"
+    ],
+    "title": "【12/23 Destatis】德國 11 月進口物價年增 11.3%、五個月來首度月減；扣除能源仍漲 5.9%，電子零件 +20.7%、塑膠原料 +23.9%",
+    "summary": "總數降溫靠油價，賣家在意的零組件仍比去年貴很多：\n        ① 總數（Destatis）：進口物價年增 11.3%，低於 10 月的 12.2% 與市場預期 11.6%；月減 0.3%，是五個月來第一次下跌。\n        ② 能源：年增 68.1%、月減 2.6%。原油月減 13.5%，但電價月增 42.0%。\n        ③ 扣除能源：年增 5.9%、月增 0.1%。塑膠原料年增 23.9%、電子零件 20.7%、鋁材 19.2%、銅材 27.2%。\n        ④ 消費品：進口價只年增 1.4%，其中耐久財 2.8%，月增分別為 0.3% 與 0.4%。上游漲幅還沒完全傳到成品。\n        ⑤ 買氣（bevh，iBusiness 12/23）：德國 10–11 月線上商品銷售名目增 2.6% 到 €157.8 億，略低於 11 月商品通膨預估 2.7%；市集增 3.0%、佔 58.6%，兼營實體店與網店的零售商減 1.8%。\n        結論：成本漲得比售價快，2027 上半年毛利可能先被擠壓。",
+    "public_impact": "德國 11 月進口物價年增 11.3%，低於 10 月的 12.2%，月減 0.3%，主因是油價回落。扣除能源後仍年增 5.9%，其中電子零件漲 20.7%、塑膠原料漲 23.9%、銅材漲 27.2%。進口消費品只漲 1.4%，代表上游成本還沒有完全反映在成品價格，3C、家電、塑膠製品賣家的下一批進貨可能更貴。需求端則偏平：德國 10–11 月線上商品銷售名目增 2.6%，略低於商品通膨；市集銷售增 3.0%，表現優於兼營實體店的零售商。2027 年上半年，成本上升快於售價的情況可能持續。",
+    "public_action": "① 農曆年前向工廠確認 2027 年上半年報價與有效期限；② 用新的進貨成本與平台費率重算德國站最低可售價，再決定 1 月促銷幅度；③ 漲價先從評價多、競品少的商品開始，小幅調整並觀察轉換率；④ 塑膠製品與 3C 賣家可評估調整規格或組合來分攤成本；⑤ 留意 1 月 6 日公布的歐元區 12 月通膨快估。",
+    "sources": [
+      {
+        "name": "Destatis：Import prices in November 2026（新聞稿 No. 455，12/23）",
+        "url": "https://www.destatis.de/EN/Press/2026/12/PE26_455_614.html"
+      },
+      {
+        "name": "investingLive：German import prices ease in November（12/23，市場預期值）",
+        "url": "https://investinglive.com/news/german-import-prices-ease-in-november-but-underlying-price-pressures-remain-sticky/"
+      },
+      {
+        "name": "Yahoo Finance：German import price inflation moderates（12/23）",
+        "url": "https://finance.yahoo.com/economy/articles/german-import-price-inflation-moderates-090316495.html"
+      },
+      {
+        "name": "iBusiness：Weihnachtsgeschäft – Marktplätze wachsen, Multichannel-Händler verlieren（12/23，引 bevh）",
+        "url": "https://www.ibusiness.de/aktuell/db/013786sh.html"
+      }
+    ],
+    "color": "#0891b2"
+  },
+  {
     "date": "2026-12-23",
     "type": "daily",
     "tags": [
