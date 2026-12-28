@@ -1,5 +1,159 @@
 [
   {
+    "date": "2026-12-28",
+    "type": "daily",
+    "tags": [
+      "平台"
+    ],
+    "title": "【1/5–1/6 起】法國冬季折扣季破例延長到五週（至 2/9），網路賣家同樣適用；義大利 1/5 開跑，原價看前 30 天最低價",
+    "summary": "1 月第一週，法、義兩站同時進入法定折扣季：\n        ① 法國日期（Service Public，12/23 更新）：1/6 早上 8 點到 2/9。平常是四週，12/22 部長令破例延為 五週。電商照全國日期走，不論公司設在哪裡。\n        ② 為什麼延長（FranceTransactions）：政府要幫受秋季社會運動影響的商家。今年初的冬季折扣季，服飾連鎖門市銷售年減 1.8%，線上年增 1.4%。\n        ③ 法國規則（Mediaterranee）：打折品須已上架至少一個月，賣完不能再補貨用折扣價賣。非法定期間使用「soldes」字樣，公司最高罰 €75,000（官方原文未核對）。\n        ④ 義大利日期（Confcommercio）：多數大區 1/5 開始、約 60 天；奧斯塔谷 1/2 開始。原價要寫開跑前 30 天內的最低價。多數大區在開跑前 15–40 天禁止促銷。\n        ⑤ 搶跑爭議（Confesercenti，12/27）：業者用郵件、WhatsApp 提前打折，估計分走最多 €5 億買氣；協會要求加強查核線上促銷。\n        結論：檔期變長，但標價規則沒有放寬。",
+    "public_impact": "法國 2027 年冬季折扣季為 1 月 6 日早上 8 點至 2 月 9 日，因部長令破例由四週延為五週。電商適用全國日期，不論公司設在哪個國家。義大利多數大區自 1 月 5 日開始，多為期約 60 天，各地結束日不同。義大利的原價標示，要以開跑前 30 天內的最低價為準，因此 12 月做過深折促銷的商品，1 月可標示的折扣幅度會變小。法國規定折扣季商品須已販售至少一個月，且不能中途補貨再以折扣價銷售；在法定期間以外使用「soldes」字樣可能受罰。",
+    "public_action": "① 先查法、義站主力商品在 12 月 7 日至 1 月 5 日的最低售價，再決定 1 月折扣；② 法國活動設在 1 月 6 日至 2 月 9 日，義大利由 1 月 5 日開始，結束日依大區確認；③ 商品圖文若使用「Soldes」或「Saldi」，只在法定期間露出，結束後撤下；④ 開跑前確認歐洲倉庫存足以支撐活動；⑤ 不符合折扣季條件的商品，改用一般促銷，並避免使用折扣季字樣。",
+    "sources": [
+      {
+        "name": "Service Public（法國官方）：Dates des soldes d’hiver 2027（12/23 更新）",
+        "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17952"
+      },
+      {
+        "name": "Confcommercio：Saldi invernali 2027, calendario regione per regione",
+        "url": "https://www.confcommercio.it/-/saldi-invernali-regole-e-calendario"
+      },
+      {
+        "name": "Mediaterranee：Les soldes d’hiver 2027 dureront cinq semaines（12/23）",
+        "url": "https://www.mediaterranee.com/2332026-les-soldes-dhiver-2027-dureront-cinq-semaines-jusquau-9-fevrier.html"
+      },
+      {
+        "name": "FranceTransactions：Une semaine supplémentaire, vraiment utile ?（12/21）",
+        "url": "https://www.francetransactions.com/actus/actualites-socio-economiques/soldes-d-hiver-2027.html"
+      },
+      {
+        "name": "Sestopotere：Fismo Confesercenti, caos pre-saldi（12/27）",
+        "url": "https://sestopotere.com/saldi-invernali-2027-fismo-confesercenti-e-di-nuovo-caos-pre-saldi-fino-a-500-milioni-di-euro-di-acquisti-anticipati/"
+      }
+    ],
+    "color": "#0369a1"
+  },
+  {
+    "date": "2026-12-28",
+    "type": "daily",
+    "tags": [
+      "合規"
+    ],
+    "title": "【12/23 公報、12/26 生效】包裝授權代表豁免上路：只限歐盟境內業者、單一國年投放 <1 噸；境外賣家仍看各國規定",
+    "summary": "進展：12/18 期報導議會通過，現在公報已刊登，(EU) 2026/2859 正式生效：\n        ① 生效日（EUR-Lex）：12/23 刊登，刊登後第三天生效，即 12/26；豁免到 2032/1/1 為止。這個期限先前標「官方原文未核對」，現已核對。\n        ② 誰可免（第 1 條第 1 項）：設在某一會員國的生產者，在另一會員國一個曆年投放的包裝 不到 1 噸，在該國就不必指定 EPR 授權代表。超過門檻的微型企業，由各國決定是否豁免，且要自行舉證。\n        ③ 誰不適用（前言第 9 點）：歐盟境外業者維持原規定，會員國可以要求他們指定授權代表。理由是境外業者較難追查與執法。\n        ④ 會被收回（第 1 條第 2 項）：主管機關若認定業者違反 EPR 義務，或為了壓在 1 噸以下而拆分業務，可以要求重新指定。\n        ⑤ 沒變的（前言第 7、8 點）：其他 EPR 義務照舊；已有代表的業者可以自願保留。\n        結論：這是省一筆代表費，不是免除包裝 EPR。",
+    "public_impact": "歐盟法規 2026/2859 於 12 月 23 日刊登公報、12 月 26 日生效，豁免至 2032 年 1 月 1 日。設在歐盟會員國的業者，若在另一會員國每年投放的包裝不到 1 噸，就不必在該國指定包裝 EPR 授權代表。歐盟境外設立的業者不適用這項豁免，各會員國仍可要求其指定代表。其他包裝 EPR 義務沒有改變。主管機關若發現業者違反 EPR 義務，或為了低於門檻而拆分業務，可以要求重新指定代表。",
+    "public_action": "① 先確認簽約公司設立地；以歐盟境外公司銷售者，維持現有授權代表安排，並向各國 EPR 服務商確認要求；② 有歐盟公司的賣家，逐國估算全年包裝重量，低於 1,000 公斤的國家才評估是否停用代表；③ 終止合約前，先確認 EPR 登記是否會受影響、之後由誰負責申報；④ 保留重量計算紀錄，以備主管機關查核；⑤ 不要為了符合門檻而拆分業務。",
+    "sources": [
+      {
+        "name": "EUR-Lex：Regulation (EU) 2026/2859（OJ L, 23.12.2026）",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602859"
+      },
+      {
+        "name": "The Brussels Times：New exemption of EU packaging rules enters into force（12/25）",
+        "url": "https://www.brusselstimes.com/eu-affairs/2463758/new-exemption-of-eu-packaging-rules-for-small-firms-enters-into-force/"
+      },
+      {
+        "name": "EUR-Lex：Regulation (EU) 2025/40（PPWR 本文，前言第 123 點）",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202500040"
+      }
+    ],
+    "color": "#dc2626"
+  },
+  {
+    "date": "2026-12-28",
+    "type": "daily",
+    "tags": [
+      "合規"
+    ],
+    "title": "【12/24】阿姆斯特丹法院禁止 Meta 在荷蘭賣智慧眼鏡：外觀像普通眼鏡、錄影燈不夠有效，違者 1/18 起每天罰 €10 萬",
+    "summary": "荷蘭法院以隱私為由，用臨時裁定要求一款消費電子產品停售：\n        ① 判決（荷蘭法院官網）：Meta 須 立即停止 在荷蘭提供這款眼鏡，也不得再用荷蘭居民的影像訓練 AI。不遵守者，2027/1/18 起每天罰 €10 萬、上限 €1,000 萬。\n        ② 理由（同上）：外型不顯眼、LED 錄影燈效果不足，降低偷拍門檻。使用者要為自己的行為負責，但 Meta 仍要為「沒有足夠防護就上市」負責。\n        ③ 範圍說法不一：官網寫的是禁止 Meta；NOS 報導其他公司也不能再賣這款眼鏡。對鏡框商 Luxottica 的請求因舉證不足遭駁回。\n        ④ 後續（RTÉ）：Meta 表示會上訴。這是快速程序的暫時裁定，雙方還可以打本案訴訟。\n        ⑤ 不只一個牌子（荷蘭個資機關 AP，11/19）：實測六款 AI 眼鏡，幾乎每款的錄影燈都不明顯、容易遮住，因此建議消費者先不要買。\n        結論：判的是 Meta，但「旁人看不出在錄影」這個問題，同類產品也會被檢驗。",
+    "public_impact": "阿姆斯特丹法院 12 月 24 日以臨時裁定，禁止 Meta 在荷蘭提供智慧眼鏡，理由是外型不顯眼、錄影指示燈效果不足，可能造成大規模隱私侵害。若不遵守，2027 年 1 月 18 日起每天罰 10 萬歐元，上限 1,000 萬歐元。Meta 表示將上訴。裁定針對的是 Meta 的眼鏡，並未直接禁止其他品牌的同類產品，但荷蘭個資機關 11 月測試六款 AI 眼鏡時，也指出幾乎每款的錄影燈都不明顯且容易遮蔽。銷售含鏡頭穿戴裝置或隱藏式攝影機的賣家，宜提高對荷蘭市場的合規警覺。",
+    "public_action": "① 盤點含鏡頭眼鏡、穿戴式攝影機與偽裝型攝影機，優先檢查荷蘭站；② 確認錄影時旁人看得見指示燈，且遮住指示燈後會停止錄影；③ 備妥影像儲存位置、處理者與用途的說明文件；④ 商品文案避免使用「隱藏錄影」「不被察覺」等字眼；⑤ 荷蘭站大量備貨前，先觀察 1 月 18 日後的執行與上訴進度，必要時諮詢當地律師。",
+    "sources": [
+      {
+        "name": "Rechtspraak.nl（荷蘭法院官網）：Verkoop Meta-bril in Nederland verboden（12/24）",
+        "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden"
+      },
+      {
+        "name": "NOS：Rechter verbiedt verkoop van Meta-camerabrillen（12/24）",
+        "url": "https://nos.nl/artikel/2645225-rechter-verbiedt-verkoop-van-meta-camerabrillen-in-nederland"
+      },
+      {
+        "name": "RTÉ：Dutch court orders Meta to halt sales of smart glasses（12/24）",
+        "url": "https://www.rte.ie/news/2026/1224/1603985-meta-dutch-ban/"
+      },
+      {
+        "name": "荷蘭個資機關 AP：AP advises against purchasing AI smart glasses（11/19）",
+        "url": "https://www.autoriteitpersoonsgegevens.nl/en/current/ap-advises-against-purchasing-ai-camera-glasses-serious-risks-for-users-and-bystanders"
+      }
+    ],
+    "color": "#ea580c"
+  },
+  {
+    "date": "2026-12-28",
+    "type": "daily",
+    "tags": [
+      "總經"
+    ],
+    "title": "【12/28】歐元今年對美元貶約 9%、2015 年以來最差；對台幣約貶 4%，銀行對 2027 年底的預測從 1.05 到 1.17",
+    "summary": "進展：11/13 期歐元跌到 1.10 附近，現在剩 1.07：\n        ① 匯率（ECB 參考匯率）：12/24 為 1.0695，去年底 1.1750，貶約 9.0%；今年高點是 1/28 的 1.1974。12/28 早盤約 1.0705（Reuters）。\n        ② 對台幣（Yahoo Finance 收盤）：去年底約 36.70、12/24 約 35.28，貶約 3.9%。台幣對美元也走弱，抵掉一部分。\n        ③ 原因（Euronews）：ECB 今年升息三次到 2.75%，但 Fed 利率在 4–4.25%，還預告 2027 年再升兩次；AI 投資熱潮也把資金吸到美國。\n        ④ 升息預期（Reuters）：市場估 Fed 1 月再升一碼的機率 85%；ECB 委員 Stournaras 稱 2 月很可能不動。\n        ⑤ 2027 年底預測（Euronews、Exchange Rates UK）：摩根大通 1.05、德銀 1.15、ING 與 UBS 1.16、東方匯理 1.17。Euronews 整理的分析師，都沒有把平價當成主要情境。\n        結論：美元成本的賣家最吃緊，台幣成本的賣家影響小得多。",
+    "public_impact": "歐元今年對美元貶值約 9%，12 月 24 日 ECB 參考匯率為 1.0695，正朝 2015 年以來最差的一年邁進。同期歐元對台幣約由 36.70 降到 35.28，貶幅約 4%。同樣 1 萬歐元銷售額，換回美元約少 1,055 元，換回台幣約少 1.4 萬元（未計手續費）。以美元支付料件或運費的賣家，毛利壓力最大；以台幣成本為主的賣家影響較小。各銀行對 2027 年底的預測從 1.05 到 1.17 不等，方向並不一致，不宜只押單一情境。",
+    "public_action": "① 檢視歐洲業績時，分開看歐元原幣與換算後數字，避免把匯率影響誤認為銷售下滑；② 美元成本占比高的商品，以 1.05、1.07、1.15 三種匯率試算毛利；③ 與供應商或貨代討論改用歐元或台幣報價；④ 大額匯回前，先與往來銀行討論避險工具；⑤ 留意 1 月 Fed 會議與 2 月 3 至 4 日 ECB 會議。",
+    "sources": [
+      {
+        "name": "ECB：Euro reference exchange rate – US dollar（12/24）",
+        "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
+      },
+      {
+        "name": "Reuters（Moneycontrol 轉載）：Euro set for worst year since 2015（12/28）",
+        "url": "https://www.moneycontrol.com/news/currency/euro-set-for-worst-year-since-2015-yen-on-intervention-watch-14112099.html"
+      },
+      {
+        "name": "Euronews：The ‘AI dollar’ is crushing the euro（12/26）",
+        "url": "https://www.euronews.com/2026/12/26/the-ai-dollar-is-crushing-the-euro-could-parity-be-next-in-2027"
+      },
+      {
+        "name": "Exchange Rates UK：Five banks and their 2027 predictions（12/24）",
+        "url": "https://www.exchangerates.org.uk/news/48046/2026-12-24-euro-to-dollar-end-of-year-forecasts-five-banks-and-their-2027-predictions.html"
+      },
+      {
+        "name": "Yahoo Finance：EUR/TWD 每日收盤（原始資料）",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/EURTWD=X?range=1y&amp;interval=1d"
+      }
+    ],
+    "color": "#7c3aed"
+  },
+  {
+    "date": "2026-12-28",
+    "type": "daily",
+    "tags": [
+      "總經"
+    ],
+    "title": "【12/26】英國 Boxing Day 人流年減 9.4%、商店街減 13%；八成折扣季買家打算上網買，65% 的人準備逛 1 月特賣",
+    "summary": "實體人流掉得明顯，買家則表示會更常上網買、也會逛 1 月特賣：\n        ① 人流（MRI Software）：全天年減 9.4%；商店街 −13%、零售園區 −9%、購物中心 −2.7%。中午前只差 0.2%，下午天氣轉壞後拉開。去年基期也高（+4.4%）。\n        ② 另一家統計（Sensormatic，Guardian 12/27）：年減 6.5%。12 月到目前只有一天的人流高於去年。\n        ③ 預算（Barclays／Opinium 事前調查）：當天預估花 £30 億，低於去年 £36 億；82% 的人說生活成本會影響消費。\n        ④ 線上與 1 月（同上）：Boxing Day 買家有 80% 打算上網買，去年 69%；65% 的成年人要逛 1 月特賣，去年 39%。\n        ⑤ 不信折扣（同上）：51% 不相信標示的折扣是真的；41% 購物時會用 AI 或智慧工具。\n        結論：人流不等於銷售額，12 月實際零售要等 1/22 ONS 公布。",
+    "public_impact": "MRI Software 統計，英國 Boxing Day 實體人流年減 9.4%，商店街減 13%；另一家統計 Sensormatic 為年減 6.5%。天氣轉壞與家庭預算吃緊可能都是原因。Barclays 事前調查顯示，Boxing Day 買家有 80% 打算上網買，高於去年的 69%；65% 的成年人準備逛 1 月特賣，去年是 39%。另有 51% 不相信標示的折扣是真的。這些是人流與意向數據，不等於實際銷售，英國 12 月零售額要到 2027 年 1 月 22 日才公布。",
+    "public_action": "① 英國站廣告與促銷預算可延續到 1 月中，不必在年底前用完；② 折扣以真實的近期售價為基準，避免先漲後降；③ 優先推服飾配件、美妝、居家與科技類，並設計客單價在 £169 以內的組合；④ 商品頁清楚標示規格與價格，方便使用 AI 或比價工具的消費者比較；⑤ 1 月 22 日官方零售數據公布後，再調整第一季的備貨。",
+    "sources": [
+      {
+        "name": "365 Retail：UK Boxing Day Footfall Falls 9.4%（MRI Software，12/27 更新）",
+        "url": "https://365retail.co.uk/uk-boxing-day-footfall-2026-mri-software/"
+      },
+      {
+        "name": "The Guardian：Boxing Day shopper numbers down almost 10%（12/27）",
+        "url": "https://www.theguardian.com/business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather"
+      },
+      {
+        "name": "365 Retail：Shoppers to spend £3bn, says Barclays（12/26）",
+        "url": "https://365retail.co.uk/barclays-boxing-day-sales-2026-spending-forecast/"
+      },
+      {
+        "name": "BBC：Boxing Day sales footfall down 11% year on year（12/26，截至下午 5 點）",
+        "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo"
+      }
+    ],
+    "color": "#0891b2"
+  },
+  {
     "date": "2026-12-24",
     "type": "daily",
     "tags": [
@@ -2379,518 +2533,6 @@
       {
         "name": "Euronews：Black Friday: Where in Europe are shoppers the gloomiest?（11/27）",
         "url": "https://www.euronews.com/2026/11/27/black-friday-where-in-europe-are-shoppers-the-gloomiest"
-      }
-    ],
-    "color": "#0891b2"
-  },
-  {
-    "date": "2026-11-27",
-    "type": "daily",
-    "tags": [
-      "平台"
-    ],
-    "title": "【11/26】Amazon.de 取消月結、改單筆 14 天發票付款：賣家發票款最晚到期後 15 天入帳，回款約提前 30 天",
-    "summary": "Amazon 德國站個人買家的「月結」付款已停用，賣家端的回款時程跟著縮短：\n        ① 改了什麼（OnlinehändlerNews，11/2 更新）：月結已在 10 月底關閉，改為每筆訂單一張發票、14 天付款期；原本月結最長約六週才付款。信用卡、直接扣款等付款方式不變。\n        ② 為何現在（wortfilter，11/26）：歐盟消費信貸新指令 CCD II 11/20 在德國生效，大型遠距業者自行給的免息延後付款以 14 天為限；月結透過第三方 Riverty 辦理、期間約 45 天，不符豁免條件。Amazon 未證實兩者有關。\n        ③ 賣家回款（wortfilter 引 Seller Central 說明）：Amazon 承擔呆帳風險，發票款最晚在到期日後 15 天入帳；以 10/1 訂單為例，月結約 60 天入帳，現在約 30 天。\n        ④ 賣家回報（Amazon 德國賣家論壇）：賣家發現近幾天發票付款入帳明顯變多；Amazon Business 的企業發票 30 天付款期不受影響。\n        結論：德國站發票付款訂單的回款週期大約減半。",
-    "public_impact": "Amazon 德國站已停用個人買家的月結付款，改為每筆訂單一張發票、14 天內付款。依 Seller Central 說明，發票付款由 Amazon 承擔呆帳風險，款項最晚在到期日後 15 天撥給賣家；與過去月結約 60 天相比，回款約提前 30 天，年底旺季的貨款能更早回到賣家手上。時間點與 11 月 20 日在德國生效的歐盟消費信貸新指令（CCD II）重疊，Amazon 未說明兩者關聯。企業買家的發票 30 天付款期不受影響。",
-    "public_action": "① 對照付款報告，確認 11 月起發票付款訂單是否在到期日後 15 天內入帳；② 更新第四季到明年第一季的現金流預估，把德國發票付款訂單的回款天數改為約 30 天；③ 發票付款由平台收款，不要直接向買家催款；④ 自建站若提供延後付款或先買後付，檢查是否符合 CCD II 的天數與第三方墊付限制。",
-    "sources": [
-      {
-        "name": "wortfilter：Amazon Monatsabrechnung weg wegen CCD II: Händler-Geld bis zu 30 Tage früher（11/26）",
-        "url": "https://wortfilter.de/amazon-monatsabrechnung-abgeschafft/"
-      },
-      {
-        "name": "OnlinehändlerNews：Aus für die Monatsrechnung（11/2 更新）",
-        "url": "https://ohn.haendlerbund.de/amazon/marktplatz/monatsrechnung-amazon"
-      },
-      {
-        "name": "Amazon Seller Forums（DE）：Gute Neuigkeiten zur Monatsrechnung",
-        "url": "https://sellercentral.amazon.de/seller-forums/discussions/t/c11f614e-a887-4046-a1e9-43ae0ec4f389"
-      }
-    ],
-    "color": "#0369a1"
-  },
-  {
-    "date": "2026-11-27",
-    "type": "daily",
-    "tags": [
-      "合規"
-    ],
-    "title": "【11/25–11/26】德國高院：膠囊保健品也要標「每公斤基本價」，只標總價與粒數構成不正當競爭",
-    "summary": "法蘭克福高等法院推翻達姆施塔特地方法院的見解，膠囊型保健食品須標示基本價：\n        ① 案情（Kanzlei Dr. Bahr，11/25）：一名賣家在 Amazon 販售益生菌膠囊，廣告只標總價與膠囊數，沒有每單位法定數量的基本價（Grundpreis）；競爭協會申請假處分，地院以「膠囊按粒販售」為由駁回。\n        ② 高院裁定（OLG Frankfurt，2026/8/12，案號 6 W 49/26）：膠囊不是消費者眼中的「天然計量單位」，只是可選的劑型，同樣成分也有粉、錠、液體；淨含量須以重量標示，因此適用《價格標示條例》第 4 條的基本價義務。每粒價或依建議食用量算出的每日價，都不能取代基本價。\n        ③ 司法一致性（OnlinehändlerNews，11/26）：與杜塞道夫、漢堡高院見解一致，漢堡案已獲聯邦最高法院確認；本案雖屬假處分程序，賣家仍應預期會收到警告函（Abmahnung）。\n        結論：膠囊、錠劑、分包粉的保健品，在德國都要加標每公斤價格。",
-    "public_impact": "法蘭克福高等法院 2026 年 8 月 12 日裁定（案號 6 W 49/26），膠囊型保健食品不是按「粒」計量的商品，淨含量須以重量標示，因此必須在總價之外標示每公斤基本價；每粒價或每日價都不能取代。這推翻了達姆施塔特地方法院先前的見解，並與杜塞道夫、漢堡高院一致，漢堡案已獲聯邦最高法院確認。本案被告是在 Amazon 販售益生菌膠囊的賣家。在德國販售膠囊、錠劑、分包粉保健品，只標粒數與總價，可能收到競爭協會或律所的警告函。",
-    "public_action": "① 盤點德國站的膠囊、錠劑、分包粉商品，確認前台是否顯示每公斤或每 100 公克價格；② 單位計價屬性改用重量（公克）並填淨含量，不要用粒數；③ 自建站、購物廣告與社群標價一併加上基本價；④ 收到警告函時不要立即簽署不作為聲明，先請德國律師評估。",
-    "sources": [
-      {
-        "name": "Kanzlei Dr. Bahr：OLG Frankfurt a.M.: Grundpreispflicht gilt (doch) auch für Kapselprodukte（11/25）",
-        "url": "https://www.dr-bahr.com/news/grundpreispflicht-gilt-doch-auch-fuer-kapselprodukte.html"
-      },
-      {
-        "name": "OnlinehändlerNews：Grundpreispflicht gilt doch für Kapseln（11/26）",
-        "url": "https://ohn.haendlerbund.de/recht/urteile-entscheidungen/grundpreispflicht-kapseln"
-      }
-    ],
-    "color": "#dc2626"
-  },
-  {
-    "date": "2026-11-27",
-    "type": "daily",
-    "tags": [
-      "總經"
-    ],
-    "title": "【11/26】歐元區領袖支持 de Cos 接任 ECB 總裁、12 月正式任命；10 月紀要：12/17 升息近乎定案",
-    "summary": "進展：11/17 德國表態支持後，歐元區領袖 11/26 在布魯塞爾正式背書人選；同日公布的 ECB 會議紀要確認升息傾向：\n        ① 人事（Euronews，11/26）：多數歐元區國家支持西班牙籍、現任國際清算銀行總經理 Hernández de Cos 接替 Lagarde，支持度高於荷蘭前央行總裁 Knot。法國 Boone 預計接手 Schnabel 的市場操作職責，德國 Brunnermeier 預計接任首席經濟學家。歐洲理事會預計 12 月正式任命。\n        ② 政策傾向（Euronews 引 Jefferies、MUFG）：de Cos 被視為略偏鴿的務實中間派，但換人不太會改變升息路徑；MUFG 預測 3 月再升 1 碼，那是他上任後第一次會議。\n        ③ 10 月紀要（ING THINK，11/26）：「相當多委員」表示 10 月就可支持升息，但未過半；紀要提到核心通膨可能黏在 2.5% 左右。ING 判斷 12 月升息「幾乎定案」。\n        ④ 日程（ECB 官網）：下次會議 12/16–12/17，之後是 2027/2/3–2/4。\n        結論：人事落定，升息路徑不因換人改變。",
-    "public_impact": "多數歐元區國家 11 月 26 日支持西班牙籍的 Hernández de Cos 接任 ECB 總裁，預計 12 月由歐洲理事會正式任命；分析師認為他略偏鴿派，但換人不太會改變升息路徑。同日公布的 ECB 10 月會議紀要顯示，相當多委員當時就可支持升息，ING 判斷 12 月 16–17 日會議升息幾乎定案，MUFG 預測 2027 年 3 月再升一碼。紀要也提到融資條件收緊會壓抑投資與消費，能源價格的間接效應會逐步擴大，2027 年上半年歐洲高單價商品需求與物流成本都有壓力。",
-    "public_action": "① 歐元收入比重高的賣家，旺季回款換匯可在 12 月 17 日 ECB 會議前後分批進行；② 2027 年第一季預算以「12 月升息、3 月再升一碼」為基準情境，高單價品類銷量保守估；③ 留意 12 月 16–17 日 ECB 決議與新預測、12 月 17 日歐元區 11 月通膨、12 月正式任命結果。",
-    "sources": [
-      {
-        "name": "Euronews：Eurozone leaders back Hernández de Cos to succeed Lagarde at ECB（11/26）",
-        "url": "https://www.euronews.com/2026/11/26/eurozone-leaders-back-hernandez-de-cos-to-succeed-lagarde-at-ecb"
-      },
-      {
-        "name": "ING THINK：Minutes of ECB's October meeting confirm tightening bias（11/26）",
-        "url": "https://think.ing.com/articles/minutes-of-ecbs-october-meeting-confirm-tightening-bias/"
-      },
-      {
-        "name": "ECB：Meetings of the Governing Council（會議日程）",
-        "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
-      }
-    ],
-    "color": "#ea580c"
-  },
-  {
-    "date": "2026-11-27",
-    "type": "daily",
-    "tags": [
-      "總經"
-    ],
-    "title": "【11/26 NIM】德國 12 月消費氣候 −30.2、僅回升 0.7 點且低於去年：景氣預期六連升後首度轉跌、物價預期回升",
-    "summary": "NIM（GfK 創辦機構）消費氣候指標顯示，德國聖誕檔期消費缺乏動能：\n        ① 總指標（NIM，11/26）：12 月預測值 −30.2，較上月修正值 −30.9 回升 0.7 點，仍低於去年同期。調查期 10/28–11/9，早於 Black Friday Week。\n        ② 分項：收入預期 +1.8 點到 13.9，但年減近 14 點；購買意願 +0.4 點到 −11.5，年減 5.5 點；儲蓄意願連兩月下降、−1.6 點到 15.6；景氣預期六連升後首度轉跌、−3.7 點到 −1.6；物價預期 +1.8 點到 2.8。\n        ③ NIM 評論：消費氣候「原地踏步」，對聖誕檔期「不是好兆頭」，近期送禮調查也顯示購物意願保守。\n        ④ ING 解讀（ING THINK，11/26）：ifo 與 PMI 顯示企業端回溫，但消費者「錢包仍關著」；勞動市場不確定與高物價下，預防性儲蓄是 2027 年最可能的情境，物價預期上升對 ECB 是警訊。\n        結論：企業景氣回升沒有傳到消費端。",
-    "public_impact": "NIM 消費氣候 12 月預測值為 −30.2，只比上月回升 0.7 點，仍低於去年同期。購買意願 −11.5、年減 5.5 點，收入預期年減近 14 點，景氣預期在連續六個月上升後首度轉跌，物價預期則回升。調查在 10 月 28 日到 11 月 9 日進行，早於 Black Friday 檔期。NIM 認為這對聖誕檔期不是好兆頭；ING 指出企業端景氣回溫尚未傳到消費者，2027 年預防性儲蓄是較可能的情境。德國買家價格敏感度偏高，高單價非必需品壓力較大。",
-    "public_action": "① 德國站 12 月補貨以 Black Friday 檔期的實際銷量為基準，不要用企業景氣指標外推；② 主力商品以折扣或優惠券維持轉換，高單價品類檢查比價位置；③ 旺季後的庫存若明顯偏高，提前安排出清或移倉；④ 留意 12 月 17 日德國 ifo 與 12 月 18 日 NIM 消費氣候。",
-    "sources": [
-      {
-        "name": "NIM：Konsumklima: Wenig Rückenwind für das Weihnachtsgeschäft（11/26）",
-        "url": "https://www.nim.org/presse/artikel/konsumklima-wenig-rueckenwind-fuer-das-weihnachtsgeschaeft-1"
-      },
-      {
-        "name": "ING THINK：German consumers still don't share companies' optimism（11/26）",
-        "url": "https://think.ing.com/snaps/german-consumer-confidence-nov26/"
-      }
-    ],
-    "color": "#7c3aed"
-  },
-  {
-    "date": "2026-11-27",
-    "type": "daily",
-    "tags": [
-      "平台"
-    ],
-    "title": "【11/24–11/26 更新】TikTok Shop 稱 72% 德國賣家已跨境、ECDB 估德國 GMV €6.6 億；京東 Joybuy 倉日處理 35 萬件",
-    "summary": "進展：繼 10/6 報導 TikTok Shop 擴大歐盟與英國互賣、11/13 京東完成收購 MediaMarkt 母公司後，兩家在德國的賣家端與物流端出現新數據：\n        ① TikTok Shop（Ecommerce News，11/26；PF Global，11/24，TikTok 委託研究）：72% 德國賣家表示已透過 TikTok Shop 賣到其他歐盟國家、80% 稱跨境變容易；ECDB 估德國今年 GMV €6.6 億、約為上線首年的兩倍；今年春天德國約 2.5 萬名賣家。PF Global 估 TikTok 能見度帶動德國 €10 億出口。\n        ② 京東 Joybuy（wortfilter，11/26 引京東）：奧伯豪森 4 萬平方公尺倉庫導入逾 700 台自研機器人，日處理最多 35 萬件、存放逾 900 萬件，最快 15 分鐘出庫，分揀機每小時逾 5,000 件；京東持有 Ceconomy 59.8%。\n        結論：TikTok Shop 補跨境導流，京東補自建倉配速度。",
-    "public_impact": "TikTok 委託 PF Global 的研究顯示，72% 德國 TikTok Shop 賣家已透過平台賣到其他歐盟國家，80% 認為跨境變容易；ECDB 估 TikTok Shop 德國今年 GMV 約 €6.6 億，約為上線首年的兩倍，但與大型市集相比規模仍小。京東旗下 Joybuy 在德國奧伯豪森的倉庫導入逾 700 台機器人，日處理最多 35 萬件、最快 15 分鐘出庫，加上已控股 MediaMarkt 母公司，3C 與家電品類的配送速度競爭升溫。對跨境賣家而言，平台選擇變多，但各平台的流量來源與物流能力差異很大。上述賣家比例來自平台委託研究，引用時需註明。",
-    "public_action": "① 評估新平台時，比較佣金、物流補貼與實際流量來源，不要只看平台委託研究的數字；② 3C、家電類賣家確認主要市場的庫存與配送時效，維持快速到貨；③ 已在做短影音的品牌，可把素材同步用在各平台的商品頁影片與影片廣告；④ 留意 12 月各平台公布的 Black Friday 成績。",
-    "sources": [
-      {
-        "name": "Ecommerce News：'72% of German TikTok Shop merchants sell across borders'（11/26）",
-        "url": "https://ecommercenews.eu/72-of-german-tiktok-shop-merchants-sell-across-borders/"
-      },
-      {
-        "name": "PF Global：The Impact of TikTok in Germany（11/24，TikTok 委託）",
-        "url": "https://pf.global/insights/the-impact-of-tiktok-in-germany"
-      },
-      {
-        "name": "wortfilter：Joybuy (JD.com) Lager Oberhausen: 700 Roboter, bis zu 350.000 Teile/Tag（11/26）",
-        "url": "https://wortfilter.de/joybuy-lager-oberhausen-roboter/"
-      }
-    ],
-    "color": "#0891b2"
-  },
-  {
-    "date": "2026-11-26",
-    "type": "daily",
-    "tags": [
-      "平台"
-    ],
-    "title": "【11/24–11/25】Amazon 歐洲五站自配退貨新規：12/10 起預付標籤退貨遺失或被拒收，系統自動退款給買家",
-    "summary": "Amazon 在德國賣家論壇公告，自配（FBM）退貨流程 12/10 起改為自動退款：\n        ① 範圍（Amazon 賣家論壇公告）：使用 Amazon 預付退貨標籤（APRL）的自配訂單，英國、德國、法國、義大利、西班牙五站適用，2026/12/10 起生效。\n        ② 退貨途中遺失：Amazon 自動退款給買家；若退件由 Amazon 營運或委託的承運商運送，賣家可提出 SAFE-T 索賠，其他承運商則須自行向承運商求償，不在 Amazon 補償範圍。\n        ③ 賣家拒收退件：同樣自動退款給買家，賣家不需手動處理；Amazon 建議收下退件，因為收下才保有索賠資格，商品損壞、與描述不符或詐欺可在 60 天內提 SAFE-T。賣家也可對特定條件或 SKU 設定「免退貨退款」。\n        ④ 賣家反應（OnlinehändlerNews、sellerforum.de，11/24–11/25）：多數持保留態度，擔心有人在 Packstation 掃描空包裹標籤就被判「遺失」，且 SAFE-T 多半不利賣家；也有人認為退件途中遺失極少見。Amazon 未說明這類案件的發生頻率。\n        結論：退款決定權從賣家移到系統，拒收退件不再是有效的自保手段。",
-    "public_impact": "Amazon 宣布自 2026 年 12 月 10 日起，英國、德國、法國、義大利、西班牙站的自配訂單，若使用 Amazon 預付退貨標籤寄回的退件在途中遺失，或被賣家拒收，系統會自動退款給買家。退件若由 Amazon 營運或委託的承運商運送，賣家可提出 SAFE-T 索賠；其他承運商則須自行求償。拒收退件會失去索賠資格，收下後若發現損壞、與描述不符或詐欺，可在 60 天內提出索賠。從海外直送或使用第三方海外倉的賣家，退件常走非合作承運商，遺失成本會更直接落在賣家身上。生效日正值年底退貨高峰。",
-    "public_action": "① 確認自配訂單的退貨設定是否使用 Amazon 預付標籤，以及退件實際由哪家承運商運送；② 12 月 10 日起不要拒收預付標籤退件，收下後檢查並保留開箱紀錄，必要時 60 天內提出索賠；③ 低單價、退回運費偏高的商品，可評估設定免退貨退款；④ 生效後定期查看自配退貨報告中的自動退款筆數，異常偏高時檢討物流方式。",
-    "sources": [
-      {
-        "name": "Amazon Seller Forums（DE）：Automatisierte Rückerstattungen für verlorene oder abgelehnte Rücksendungen … starten am 10. Dezember",
-        "url": "https://sellercentral.amazon.de/seller-forums/discussions/t/8f829e3d-093b-44a3-ae69-5ea9d23d6d55"
-      },
-      {
-        "name": "OnlinehändlerNews：Amazon verschärft Retourenprozess für FBM-Händler（11/25）",
-        "url": "https://ohn.haendlerbund.de/amazon/marktplatz/amazon-verschaerft-retourenprozess-fbm-haendler-automatische-erstattung"
-      },
-      {
-        "name": "sellerforum.de：賣家討論串（11/24–11/25）",
-        "url": "https://www.sellerforum.de/forum/thread/67301-aktualisierung-bez%C3%BCglich-verlorener-oder-abgelehnter-r%C3%BCcksendungen-am-10-dezembe/"
-      }
-    ],
-    "color": "#0369a1"
-  },
-  {
-    "date": "2026-11-26",
-    "type": "daily",
-    "tags": [
-      "貿易"
-    ],
-    "title": "【11/25 USTR】美國擬對 14 個經濟體加徵 301「產能過剩」關稅：歐盟、台灣、日韓最高 15%，越南 35%",
-    "summary": "8 個月的 301 調查結案，美國把關稅工具換成新的法源：\n        ① 認定（USTR，11/25）：中國、歐盟、台灣、日本、韓國、越南、印度等 14 個經濟體的產業政策造成結構性產能過剩、損害美國商業；墨西哥、挪威暫未認定。\n        ② 擬議稅率（USTR）：歐盟所有商品 15%、台灣、日本、韓國、瑞士最高 15%，皆扣除最惠國稅率與既有 301 關稅計算，並有豁免清單；中國最高 20%、越南 35%、印度 25%、新加坡 20%，其餘最高 18%。\n        ③ 時程：書面意見與聽證申請 2027/1/5 截止，1/25 起舉行聽證；USTR 未公布生效日（Euronews）。\n        ④ 歐盟回應（Euronews）：草案另列談判不滿意時最高 20% 的選項；已受 232 條款課稅的汽車、鋼鋁、專利藥、半導體豁免。執委會發言人 Olof Gill 稱「強烈反對歐洲是產能過剩來源的前提」。\n        ⑤ 解讀（ING，11/25）：9 月美國整體有效關稅率 6.8%，自中國約 21%、自歐盟 6.6%；Reuters 報導美方預期會遵守與歐盟議定的 15% 上限。\n        結論：IEEPA 關稅被判違法後，美國改用 301 重建關稅牆，稅率大致對齊既有協議。",
-    "public_impact": "美國貿易代表署 11 月 25 日認定 14 個經濟體的產業政策造成結構性產能過剩，並提議加徵 301 關稅：歐盟所有商品 15%，台灣、日本、韓國、瑞士最高 15%，皆扣除最惠國稅率與既有 301 關稅計算並設有豁免；中國最高 20%、越南 35%、印度 25%。書面意見 2027 年 1 月 5 日截止，1 月 25 日起聽證，生效日未定。台灣被點名的產業以電子、半導體與通訊為主。若較高稅率落地，部分原本銷往美國的亞洲商品可能轉向歐洲，歐洲站部分品類的價格競爭可能加劇。",
-    "public_action": "① 美國營收占比高的賣家，重新評估 2027 年的市場配置，把歐洲列入分散風險的選項；② 計算成本時依官方文件的「最高稅率、扣除既有關稅」口徑，不要直接疊加；③ 3C 周邊、小家電等品類，留意歐洲站新進競品與降價動態；④ 追蹤 1 月 5 日意見截止、1 月 25 日聽證與正式公告的豁免清單。",
-    "sources": [
-      {
-        "name": "USTR：Determinations and Proposed Actions in 14 Section 301 Investigations（11/25）",
-        "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
-      },
-      {
-        "name": "Euronews：US proposes new tariffs on 14 major trading partners, the EU included（11/25）",
-        "url": "https://www.euronews.com/2026/11/25/us-proposes-new-tariffs-on-14-major-trading-partners-the-eu-included"
-      },
-      {
-        "name": "ING THINK：The US tariff wall keeps changing, but it isn't coming down（11/25）",
-        "url": "https://think.ing.com/articles/the-us-tariff-wall-keeps-changing-but-it-isnt-coming-down/"
-      }
-    ],
-    "color": "#dc2626"
-  },
-  {
-    "date": "2026-11-26",
-    "type": "daily",
-    "tags": [
-      "稅務"
-    ],
-    "title": "【11/25 個案】德國賣家換稅局、VAT 號暫時查不到：Amazon 黑五週停用帳號，論壇管理員稱無法提前解封",
-    "summary": "一個德國賣家的帳號停用案，說明 VAT 號驗證沒有緩衝期：\n        ① 案情（Amazon 德國賣家論壇、wortfilter，11/25）：賣家換了主管稅局，新稅局把 VAT 號與新稅號連結前，德國聯邦中央稅務局（BZSt）查詢回傳錯誤，Amazon 因此停用帳號；OSS 申報也要重新設定。賣家稱 eBay 給了 7 天寬限，Amazon 沒有。\n        ② 法源（IHK München）：依德國增值稅法 §25e，2021/7/1 起平台只有在交貨當下取得 BZSt 確認的有效 VAT 號，才能免除替賣家負擔未繳稅款的連帶責任。\n        ③ Amazon 回覆（論壇管理員）：無法解封、加速審查或給時間點，由賣家支援團隊決定。建議向新稅局要書面確認、定期查 BZSt 並留存結果；註冊資料更新前，不要在 Seller Central 改 VAT 號、稅號或地址，也不要重複開案。\n        ④ 其他賣家經驗（論壇回覆）：VAT 號被判無效後，恢復有時要數週到數月。\n        結論：VAT 號在查詢系統「暫時無效」，平台端就當成無效處理。",
-    "public_impact": "德國一名賣家更換主管稅局後，VAT 號在新稅局完成連結前於德國聯邦中央稅務局查詢系統顯示錯誤，平台因此在 Black Week 期間停用其賣家帳號，OSS 申報也需重新設定。依德國增值稅法第 25e 條，平台只有在交貨當下確認賣家持有有效 VAT 號，才能免除替賣家負擔未繳稅款的責任，因此 VAT 號即使只是暫時查不到，平台也會視為無效。賣家經驗顯示，恢復有時需要數週到數月。換稅務代理、改公司地址、變更法人等動作都可能觸發同樣狀況。",
-    "public_action": "① 旺季期間避免進行任何會影響 VAT 號的變更；② 必須變更時，先與稅務代理確認切換日，切換後定期查詢 VAT 號狀態並留存紀錄；③ 若帳號因此受影響，在既有案件中補上稅局書面確認與 VAT 證書，不要在註冊資料更新前修改後台資料，也不要重複開案；④ 把 VAT 與 OSS 相關變更排入年度營運時程。",
-    "sources": [
-      {
-        "name": "Amazon Seller Forums（DE）：Umsatzsteuersignal wegen eines Finanzamtswechsels deaktiviert（含管理員回覆）",
-        "url": "https://sellercentral.amazon.de/seller-forums/discussions/t/fc416be0-cf9b-4e60-b0fd-bfc2b94dd5a7"
-      },
-      {
-        "name": "wortfilter：Amazon Konto deaktiviert: Eigentor durch Finanzamtswechsel（11/25）",
-        "url": "https://wortfilter.de/amazon-konto-deaktiviert-finanzamtswechsel/"
-      },
-      {
-        "name": "IHK München：Online-Plattformen und Umsatzsteuer（§25e UStG）",
-        "url": "https://www.ihk-muenchen.de/ratgeber/steuern/umsatzsteuer/online-marktplaetze/"
-      }
-    ],
-    "color": "#ea580c"
-  },
-  {
-    "date": "2026-11-26",
-    "type": "daily",
-    "tags": [
-      "合規"
-    ],
-    "title": "【11/24–11/25】資安研究員發現近 20 億組帳密公開外洩：含 Cookie 與登入憑證，德媒估 Amazon 約 3,660 萬筆",
-    "summary": "這次外洩的不只是密碼，還有可以直接登入的工作階段資料：\n        ① 發現（Jeremiah Fowler 報告，ExpressVPN 發布，11/24）：一個未設密碼、未加密的資料庫存放約 20 億筆帳密，8,471 個資料夾以明文存放；部分檔案依國別分類，含 US、UK、FR、DE、ES。\n        ② 性質：資料來自使用者電腦上的竊密惡意程式（infostealer），不是平台伺服器被駭；約 40 萬份檔案含瀏覽器 Cookie、工作階段權杖與裝置資料，攻擊者可能不用密碼就登入。\n        ③ 平台分布（wortfilter 引述報告表格，11/25）：估計 Amazon 約 3,660 萬筆、PayPal 1,520 萬、eBay 320 萬；為含該網域的行數估算，可能重複，不等於受害人數。\n        ④ 處置：Fowler 通報後，主機商數天後才封鎖存取，資料庫擁有者不明。他建議先清除惡意程式再換密碼，否則新密碼也會被偷；並撤銷所有登入工作階段、啟用多重驗證。\n        結論：賣家帳號安全的破口在自己的電腦，不在平台。",
-    "public_impact": "資安研究員 Jeremiah Fowler 11 月 24 日發布報告，指出一個未加密的公開資料庫存放約 20 億筆帳密，部分依國別分類並含歐洲國家；資料來自使用者裝置上的竊密惡意程式，並含瀏覽器 Cookie 與登入工作階段資料，攻擊者可能不需密碼即可登入。德國電商媒體引述報告估計，其中涉及 Amazon 約 3,660 萬筆、PayPal 1,520 萬筆、eBay 320 萬筆，但這是行數估算、可能重複。對賣家而言，多人共用後台與電腦的團隊風險較高，旺季帳號被盜的損失也最大。",
-    "public_action": "① 先用防毒軟體掃描處理後台的電腦，確認乾淨後再更換密碼，並登出所有裝置與工作階段；② 每位員工使用獨立登入，移除離職人員與不再合作的代營運帳號；③ 檢查撥款帳戶與付款資訊近期有無異動；④ 多重驗證改用驗證器 App 或實體金鑰，不安裝來路不明的瀏覽器擴充功能。",
-    "sources": [
-      {
-        "name": "ExpressVPN Research（Jeremiah Fowler）：2 Billion Credentials Exposed in Massive Database Leak（11/24）",
-        "url": "https://www.expressvpn.com/research/2billion-credentials-exposed"
-      },
-      {
-        "name": "wortfilter：Fast 2 Milliarden Zugangsdaten offen: Amazon, PayPal, eBay dabei（11/25）",
-        "url": "https://wortfilter.de/2-milliarden-zugangsdaten-datenleck/"
-      }
-    ],
-    "color": "#7c3aed"
-  },
-  {
-    "date": "2026-11-26",
-    "type": "daily",
-    "tags": [
-      "總經"
-    ],
-    "title": "【11/25】德國 Q3 GDP 下修到 +0.1%、設備投資 −3.5%；英國 1 月能源價格上限調升 26%，典型年帳單 £2,166",
-    "summary": "歐洲兩大電商市場同日傳出消費端壓力：\n        ① 德國 GDP（Destatis，11/25）：Q3 季增 0.1%，較 10/30 初值下修 0.1 個百分點，主因 9 月出口與零售營業額不如預期；年增 1.1%（日曆調整）。\n        ② 德國細項（Destatis）：家庭消費季增 0.1%，燃料、食品等非耐久財支出比上季保守；機器設備投資 −3.5%、出口 −1.0%；儲蓄率 9.1%。\n        ③ 解讀（ING）：連四季成長，即使 Q4 零成長，全年仍約 1.2%，是 2022 年來最好；但風險包括高氣價、美國新關稅與法國停滯。\n        ④ 英國能源（Euronews，引述 Ofgem）：1 月起價格上限調升 26%，典型家庭年帳單約 £2,166、多 £443，約 2,000 萬戶浮動費率家庭受影響；Ofgem 歸因中東戰爭推升氣價。10 月 CPI 已達 3.6%，帳單上漲可能推高明年通膨。\n        結論：德國復甦動能轉弱，英國家庭 1 月起多一筆固定支出，兩地 Q1 非必需品需求都偏保守。",
-    "public_impact": "德國聯邦統計局 11 月 25 日將第三季 GDP 季增率由初值 0.2% 下修為 0.1%，主因 9 月出口與零售營業額不如預期；家庭消費僅季增 0.1%，機器設備投資減少 3.5%。ING 指出全年成長仍約 1.2%，但高氣價、美國新關稅等風險仍多。英國方面，能源監管機關 Ofgem 將 1 月起的能源價格上限調升 26%，典型家庭年帳單約 2,166 英鎊、多 443 英鎊，約 2,000 萬戶受影響。兩地明年第一季非必需品需求可能偏保守，節能與保暖類商品則可能受惠。",
-    "public_action": "① 英國站家電與居家類賣家，可在 12 月中前備好節能、保暖相關商品的庫存與廣告；② 英國高單價品類第一季以促銷頻率維持轉換，暫緩調漲售價；③ 德國第一季補貨以去年同期為基準，不要直接依 Black Friday 銷量外推；④ 留意 12 月 16 日英國 CPI、12 月 17 日德國 ifo 與英國央行 12 月決議。",
-    "sources": [
-      {
-        "name": "Destatis：Gross domestic product: detailed results … 3rd quarter of 2026（11/25）",
-        "url": "https://www.destatis.de/EN/Press/2026/11/PE26_409_811.html"
-      },
-      {
-        "name": "ING THINK：German economic rebound lost steam in the third quarter（11/25）",
-        "url": "https://think.ing.com/snaps/german-gdp-q3-26-update/"
-      },
-      {
-        "name": "Euronews：British households' energy bills to rise to 70% above EU average（11/25）",
-        "url": "https://www.euronews.com/2026/11/25/british-households-energy-bills-to-rise-to-70-above-eu-average-as-energy-price-cap-rises-2"
-      }
-    ],
-    "color": "#0891b2"
-  },
-  {
-    "date": "2026-11-25",
-    "type": "daily",
-    "tags": [
-      "稅務"
-    ],
-    "title": "【11/24 執委會】Mind the Gap 2026：歐盟 VAT 合規缺口約 €1,250 億、占應繳 9.5%，點名數位申報與預填申報表",
-    "summary": "執委會 11/24 發布年度稅收缺口報告，VAT 是最大的一塊：\n        ① 缺口規模（執委會）：歐盟每年稅收合規缺口逾 €2,000 億；其中 VAT 在 2023 年約 €1,250 億，占應繳 VAT 的 9.5%，各國差異很大；公司稅缺口近 €500 億。\n        ② 工具（VAT 管理報告）：數位申報、線上收銀機、預填 VAT 申報表等，用來提高交易可追溯性、減少錯誤；並推動「compliance by design」，把稅務合規直接嵌進企業交易流程。\n        ③ 跨境：打擊跨境 VAT 詐欺要靠各國更緊密合作、更高品質的資料與更整合的交易監控；欠稅追討也要加強跨境互助。\n        ④ 解讀（VATupdate，11/24）：方向是更數位、資料驅動、接近即時的 VAT 查核，企業發票、主檔與交易資料的一致性會被放大檢視。\n        結論：不是新稅，但查核會更依賴資料比對。",
-    "public_impact": "歐盟執委會 11/24 發布 2026 年版 Mind the Gap 報告，估計歐盟每年稅收合規缺口逾 2,000 億歐元，其中 VAT 在 2023 年約 1,250 億歐元，占應繳 VAT 的 9.5%，各國差異很大。報告把數位申報、線上收銀機、預填 VAT 申報表列為提高交易可追溯性的工具，並推動把稅務合規嵌入企業交易流程；打擊跨境 VAT 詐欺則要靠各國更緊密合作、更高品質的資料與交易監控，欠稅追討也要加強跨境互助。這不是新稅，但對賣家而言，平台銷售資料、OSS 申報與各國本地申報之間的一致性會被更嚴格比對。",
-    "public_action": "① 有多國倉庫存的賣家，確認每個庫存所在國都已註冊 VAT；② 每季把平台 VAT 報表與稅務代理的實際申報數對帳一次，差異先釐清原因；③ 檢查發票、商品主檔與交易資料是否一致；④ 留意執委會後續公布的各國國別數據與 ViDA 各階段實施時程。",
-    "sources": [
-      {
-        "name": "European Commission DG TAXUD：Publication of the Mind the Gap Communication（11/24）",
-        "url": "https://taxation-customs.ec.europa.eu/news/publication-mind-gap-communication-2026-11-24_en"
-      },
-      {
-        "name": "VATupdate：EU VAT Gap Reached Approximately €125 Billion as Commission Calls for Faster Digitalisation（11/24）",
-        "url": "https://www.vatupdate.com/2026/11/24/eu-vat-gap-reached-approximately-e125-billion-as-commission-calls-for-faster-digitalisation/"
-      },
-      {
-        "name": "European Commission：Mind the Gap Report 專頁（含 ViDA 說明）",
-        "url": "https://taxation-customs.ec.europa.eu/taxation/vat/fight-against-vat-fraud/mind-gap-report_en"
-      }
-    ],
-    "color": "#0369a1"
-  },
-  {
-    "date": "2026-11-25",
-    "type": "daily",
-    "tags": [
-      "合規"
-    ],
-    "title": "【11/17–11/23】英國 Black Friday 折扣受檢：ASA 再用 AI 監測降價廣告，比價站稱 2,300 件「特價」先前更便宜",
-    "summary": "Black Friday 前三天，英國廣告監管機關先把標準講清楚：\n        ① ASA 表態（ASA 定價專案小組，Retail Gazette 專文 11/17）：今年 Black Friday 前後會再用 AI「Active Ad Monitoring」系統抓取含降價、省多少的線上廣告；被調查時，廣告主須提出價格歷史，證明參考價真實、折扣是真的。\n        ② 去年前例（ASA 裁決）：John Lewis、Debenhams、Boots 的 Black Friday 廣告被禁。John Lewis 一則 ASUS 筆電「省 £450」廣告，降價前以 £1,099 賣了 47 天，但 3 月到 11 月售價在 £749.99–£1,099.99 間變動，仍被認定違反 CAP Code 誤導、舉證與價格條款。\n        ③ 比價數據（Vouchernaut，Retail Gazette 11/23）：追蹤 98 家英國零售商、33.8 萬件商品，11 月以來降價 ≥5% 且 ≥£1 的有 55,007 件，其中 2,300 件（4.2%）在促銷前 24 天曾賣得更便宜。\n        結論：英國看的是「平常賣多少」，不是「曾經標過多少」。",
-    "public_impact": "英國廣告標準局（ASA）定價專案小組表示，今年 Black Friday 前後會再用 AI 監測系統抓取含降價與節省金額的線上廣告，被調查的廣告主須提出價格歷史，證明參考價真實、折扣確實存在。去年 John Lewis、Debenhams、Boots 的 Black Friday 廣告因無法證明節省金額而被禁；其中一則筆電廣告的原價已維持 47 天，但因前幾個月售價波動大，仍被認定違規。比價平台 Vouchernaut 追蹤 98 家英國零售商後發現，11 月以來降價的 55,007 件商品中，有 2,300 件在促銷前 24 天曾賣得更便宜。對在英國投放社群或展示廣告的賣家而言，折扣說法要能用實際售價紀錄支撐。",
-    "public_action": "① 檢查英國站外廣告素材，凡標示節省金額或折扣百分比的，備妥參考價的銷售期間與成交紀錄；② Black Friday 前不要先調高售價再降價；③ 保留促銷期間的售價與訂單報表，以備舉證；④ 多國投放的素材分站檢查，德國等歐盟國家另有 30 天最低價標示規則。",
-    "sources": [
-      {
-        "name": "Retail Gazette（ASA 定價專案小組撰文）：The real deal: Black Friday back under the ASA's microscope（11/17）",
-        "url": "https://www.retailgazette.co.uk/blog/2026/11/black-friday-asa/"
-      },
-      {
-        "name": "ASA Ruling on John Lewis plc（去年 Black Friday 廣告裁決）",
-        "url": "https://www.asa.org.uk/rulings/john-lewis-plc-a26-1326172-john-lewis-plc.html"
-      },
-      {
-        "name": "Retail Gazette：Black Friday price check finds 2,300 deals were cheaper before the sales（11/23）",
-        "url": "https://www.retailgazette.co.uk/blog/2026/11/black-friday-price-check-finds-2300-deals-were-cheaper-before-the-sales/"
-      }
-    ],
-    "color": "#dc2626"
-  },
-  {
-    "date": "2026-11-25",
-    "type": "daily",
-    "tags": [
-      "貿易"
-    ],
-    "title": "【11/24 公報】歐盟混合車進口配額 12/1 起實施 200 天：中國首年 35 萬輛、英國 19 萬輛，另立案調查玻纖複材",
-    "summary": "進展：10 月歐中混合車協議 11/24 在官方公報落地，配額擴及所有主要出口國：\n        ① 配額（歐盟官方公報；Guardian，11/24）：暫行防衛措施自 12/1 起實施 200 天，中國免關稅進口首年上限 35 萬輛（200 天約 19.1 萬輛）；日本 31 萬、土耳其 23 萬、南韓 10.5 萬、英國 19 萬，墨西哥、摩洛哥、塞爾維亞、美國也適用。\n        ② 背景（官方公報數據）：中國電動車進口由 2020 年 2.1 萬輛增到 2024 年 43.8 萬輛；課稅後明顯轉向混合車，中國混合車全球出口由 2023 年 19.1 萬輛增到 2025 年 112.4 萬輛。\n        ③ 新調查（Euronews，11/23）：執委會另對複合樹脂與玻璃纖維進口啟動防衛調查，為期 9–11 個月，可能設配額或關稅，適用所有貿易夥伴；原因是中國生產移到第三國規避既有關稅。\n        ④ 英國：英國輸歐電動車 2027/1/1 起將被課 10% 關稅（脫歐協定原產地規則），英方仍在爭取。\n        結論：歐盟防衛措施改成對所有來源國一體適用，移到第三國生產的規避空間變小。",
-    "public_impact": "歐盟 11/24 在官方公報公布混合動力車進口暫行防衛措施，自 12 月 1 日起實施 200 天，中國免關稅進口首年上限 35 萬輛，日本、土耳其、南韓、英國等主要出口國也各有配額。公報數據顯示，中國電動車對歐出口在課稅後轉向混合車，中國混合車全球出口由 2023 年 19.1 萬輛增至 2025 年 112.4 萬輛。執委會 11/23 另對複合樹脂與玻璃纖維進口啟動防衛調查，為期 9 到 11 個月，可能設配額或關稅並適用所有貿易夥伴，原因是生產移往第三國規避既有關稅。對賣家而言，歐盟防衛措施正改為對所有來源國一體適用，並擴及上游材料，原產地文件的重要性提高。",
-    "public_action": "① 產品含玻璃纖維或複合樹脂、且原料自中國進歐盟加工的賣家，先評估調查結束後的成本情境；② 備妥原產地證明與零組件來源資料，因應海關查詢；③ 留意 12 月 1 日配額實施後的執行情況，以及歐中明年初會談是否擴大到其他品類。",
-    "sources": [
-      {
-        "name": "EUR-Lex：Commission Implementing Regulation (EU) 2026/2614（混合車暫行防衛措施，官方公報）",
-        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202602614"
-      },
-      {
-        "name": "The Guardian：EU to impose cap on Chinese hybrid EV imports next month（11/24）",
-        "url": "https://www.theguardian.com/business/2026/nov/24/eu-cap-chinese-hybrid-ev-imports-tariff-uk"
-      },
-      {
-        "name": "Euronews：EU targets Chinese imports in fresh trade defence investigation（11/23）",
-        "url": "https://www.euronews.com/2026/11/23/eu-targets-chinese-imports-in-fresh-trade-defence-investigation"
-      }
-    ],
-    "color": "#ea580c"
-  },
-  {
-    "date": "2026-11-25",
-    "type": "daily",
-    "tags": [
-      "平台"
-    ],
-    "title": "【11/24】市集搶做跨平台後勤：eBay 徵才揭露要把物流與驗證賣給對手，OnBuy 與 Octopia 一次串接三個市集",
-    "summary": "兩則消息指向同一方向：平台開始賣後勤與通路串接，不只賣流量。\n        ① eBay（Value Added Resource 11/16、11/23 更新；wortfilter 11/24）：eBay 在班加羅爾、多倫多的徵才啟事寫明，eBay Shipping 要從市集功能變成「可重複使用的全球平台」，目標客戶含子公司、外部市集、物流平台與多通路賣家；驗證服務先從子公司 Depop 開始。eBay 未公布價格與時程，也未正式證實。\n        ② 現有基礎：合資的 Orange Connex 已向其他平台賣家提供 SpeedPAK，2026 年第一季在德國上線；eBay 稱至 2026 年 7 月已驗證逾 2,000 萬件商品。\n        ③ OnBuy × Octopia（OnBuy 新聞稿；Ecommerce News，11/24）：Cdiscount 旗下 Octopia 的合格賣家，可用單一串接進入 OnBuy、easyShop、Comet，觸及英法德義西荷比葡芬 9 國；經 Octopia 的 OnBuy 訂單 90% 為跨境。\n        結論：多通路賣家的後勤選項變多，與 Amazon MCF 正面競爭。",
-    "public_impact": "美國賣家媒體 Value Added Resource 與德國 wortfilter 報導，eBay 最新徵才啟事顯示，公司打算把物流（eBay Shipping）與商品驗證服務對外提供，目標客戶包括子公司、外部市集、物流平台與多通路賣家，驗證服務先從子公司 Depop 開始；eBay 尚未公布價格與時程，也未正式證實。同日，OnBuy 與 Cdiscount 旗下的 Octopia 宣布擴大合作，Octopia 網絡中的合格賣家可用單一串接進入 OnBuy、easyShop 與 Comet，觸及歐洲 9 國，透過此合作的訂單有九成是跨境。對多通路賣家而言，跨平台出貨與上架串接的選項正在增加。",
-    "public_action": "① 多通路經營的賣家，把各平台的跨通路出貨服務費用與自行配送成本並列比較；② 評估新通路時，限時免月費之外，也要比較實際流量、費率與退貨規則；③ eBay 對外物流服務仍待官方證實，先觀察價格與上線國家再做決定。",
-    "sources": [
-      {
-        "name": "Value Added Resource：eBay Looks To Monetize Shipping & Authentication Across Subsidiaries, Rival Marketplaces（11/16，11/23 更新）",
-        "url": "https://www.valueaddedresource.net/ebay-shipping-authentication-as-a-service/"
-      },
-      {
-        "name": "wortfilter：eBay Versand für Rivalen: Stellenanzeigen verraten den Plan（11/24，德文）",
-        "url": "https://wortfilter.de/ebay-versand-konkurrenz/"
-      },
-      {
-        "name": "Ecommerce News Europe：Onbuy and Octopia expand partnership（11/24）",
-        "url": "https://ecommercenews.eu/onbuy-and-octopia-expand-partnership/"
-      },
-      {
-        "name": "OnBuy 新聞稿：OnBuy and Octopia expand partnership to accelerate cross-border growth across Europe（11/24，PDF）",
-        "url": "https://prowly-prod.s3.eu-west-1.amazonaws.com/uploads/73165/assets/863805/-7db04f0587d3fe2497073ecbe1850727.pdf"
-      }
-    ],
-    "color": "#7c3aed"
-  },
-  {
-    "date": "2026-11-25",
-    "type": "daily",
-    "tags": [
-      "總經"
-    ],
-    "title": "【11/24】德國 11 月 ifo 升到 90.6、連七個月上升；英國 CBI 零售銷量 25 個月來首度成長，但網購仍萎縮",
-    "summary": "旺季前德英兩大市場的景氣調查同步改善，但力道不寬：\n        ① 德國 ifo（ifo，11/24）：商業景氣指數由 10 月 90.1 升到 90.6，現況與預期都改善；ifo 稱復甦「缺乏廣度」。ING 指出這是連續第 7 個月上升、三年多來最高，估德國今年成長約 1.3%、明年 1–1.5%。\n        ② 英國 CBI（CBI，11/24）：零售銷量年比差值由 −10% 轉為 +9%，連 25 個月下滑後首度成長；但 12 月預期只有 +1%，與季節常態相比 −12%。\n        ③ 網購與價格（CBI）：網路零售銷量差值 −16%（10 月 −39%），12 月預期 −17%；售價漲幅差值 +23%，是 2024 年 5 月以來最慢。\n        結論：德國延續 11/24 本報 PMI 的強勢，英國零售止跌，但線上仍弱。",
-    "public_impact": "德國 ifo 研究所 11/24 公布，11 月商業景氣指數由 90.1 升到 90.6，企業對現況與未來預期都更樂觀，ifo 認為復甦仍缺乏廣度；ING 指出這是連續第七個月上升、三年多來最高，估德國今年成長約 1.3%。同日英國工業聯合會（CBI）調查顯示，零售銷量年比差值由 −10% 轉為 +9%，是連續 25 個月下滑後首度成長，但 12 月預期僅 +1%，且相對季節常態偏弱；網路零售差值為 −16%，售價漲幅是 2024 年 5 月以來最慢。對賣家而言，德國旺季需求較強，英國零售止跌但線上仍弱、漲價空間有限。CBI 數字為受訪業者回報的增減差值，不是銷售金額。",
-    "public_action": "① 多國銷售的賣家，12 月預算可續向德國傾斜，再依實際轉換每週調整；② 英國 12 月補貨以 11 月實際銷量為上限，避免旺季後滯銷；③ 英國零售漲價放緩，旺季不宜靠漲價補毛利；④ 留意 12/17 德國 ifo 與 12/18 英國 11 月官方零售數據。",
-    "sources": [
-      {
-        "name": "ifo Institute：ifo Business Climate Rises (November 2026)",
-        "url": "https://www.ifo.de/en/survey/ifo-business-climate-index-germany"
-      },
-      {
-        "name": "ING THINK：Unbreakable, German business confidence continues to improve（11/24）",
-        "url": "https://think.ing.com/snaps/german-ifo-nov26/"
-      },
-      {
-        "name": "CBI：Retail sales rise for the first time in over two years in the run-up to the festive period（11/24）",
-        "url": "https://www.cbi.org.uk/media-centre/articles/retail-sales-rise-for-the-first-time-in-over-two-years-in-the-run-up-to-the-festive-period-cbi-distributive-trades-survey/"
-      }
-    ],
-    "color": "#0891b2"
-  },
-  {
-    "date": "2026-11-24",
-    "type": "daily",
-    "tags": [
-      "平台"
-    ],
-    "title": "【11/23】Google Merchant Center 新增：sale 價期間不應超過 30 天，11/1 起跑的聖誕檔期達 54 天",
-    "summary": "Black Friday 前 4 天，Google 悄悄加了一條 sale 價期限：\n        ① 新規定（Google 說明頁）：「About sale price annotations」英文版在 Requirements 下新增一句，sale 價（sale_price）期間「不應超過 30 天」，才會被認定為暫時降價。適用免費商品資訊、購物廣告與在地庫存廣告。\n        ② 語氣與範圍（wortfilter，11/23）：用的是「should」不是「must」，沒寫第 31 天會怎樣，也沒標修改日期；德文版說明頁（wortfilter 11/22 查閱）沒有這句。\n        ③ 不變的硬規則：折扣須大於 5%、小於 90%；原價須在過去 200 天中有 30 天有效。\n        ④ 檔期換算（wortfilter）：11/1 到 12/24 是 54 天，超過建議 24 天；從 Black Friday（11/27）開始則是 28 天。\n        結論：長檔期折扣在 Google 上可能拿不到「特價」標示，影響站外導流的點擊率。",
-    "public_impact": "Google Merchant Center「About sale price annotations」英文說明頁新增一句：sale 價期間不應超過 30 天，才會被認定為暫時降價，適用免費商品資訊、購物廣告與在地庫存廣告。德國賣家媒體 wortfilter 11/23 指出，這句用的是「should」，沒有說明第 31 天會如何處理，也沒有標示修改日期，德文版說明頁尚未出現。原有規則不變：折扣須大於 5%、小於 90%，原價須在過去 200 天中有 30 天有效。以聖誕檔期為例，11/1 到 12/24 共 54 天，從 Black Friday（11/27）開始則是 28 天。長檔期折扣可能拿不到劃線價與 Sale 標章，影響站外廣告點擊率。這條規則只適用 Google 渠道，與各電商平台站內促銷規則不同。",
-    "public_action": "① 檢查商品 feed 是否為 sale 價設定起訖日期（sale_price_effective_date），未設定則 sale 價立即生效且沒有結束日；② 11 月初就開跑的檔期，考慮從 Black Friday 起重新計算，或拆成兩段並讓原價單獨生效幾天；③ 確認原價在過去 200 天中至少有 30 天有效、折扣在 5%–90% 之間；④ 12 月起留意 Merchant Center 商品狀態與 Sale 標章是否消失。",
-    "sources": [
-      {
-        "name": "Google Merchant Center Help：About sale price annotations（英文版，含 30 天新句）",
-        "url": "https://support.google.com/merchants/answer/9017019?hl=en"
-      },
-      {
-        "name": "wortfilter：Sale-Preis im Merchant Center: Google will höchstens 30 Tage（11/23，德文）",
-        "url": "https://wortfilter.de/sale-preis-merchant-center-30-tage/"
-      }
-    ],
-    "color": "#0369a1"
-  },
-  {
-    "date": "2026-11-24",
-    "type": "daily",
-    "tags": [
-      "物流"
-    ],
-    "title": "【11/20–11/23】德國郵政 2027 新格式：Maxibrief 限高 5cm→3cm、€2.90→€5.00，eBay 要求賣家年底前改運費設定",
-    "summary": "進展：11/16 本報已報 DHL 櫃台寄件漲價，本期新增 eBay 正式通知賣家與信件格式細節：\n        ① eBay 通知（eBay.de 社群公告 11/20；OHN 11/23）：要賣家在 2027/1/1 前檢查四件事：運送選項是否還存在、重量尺寸、運費、國際信件與包裹變動。\n        ② 國內信件（Deutsche Post 官方頁）：Maxibrief 可到 2kg，但高度從 5cm 降到 3cm，價格 €2.90→€5.00；Großbrief 高度 2→3cm、重量到 1kg，€1.80→€2.35；標準信 €0.95→€1.15。超過 3cm 會退回寄件人或由收件人補郵資。\n        ③ 3–5cm 商品：可改用 Warensendung（仍 5cm，€2.70→€3.10，標準 4 個工作天），或改寄 Päckchen（限 1kg，新增追蹤與 €20 賠償）。\n        ④ 國際信件：Maxibrief International 取消，新增 Midibrief（€3.80，500g）；Großbrief International €3.30→€6.80。OHN 指出國內信件仍可寄商品，國際信件依萬國郵政規定本來就不能寄商品。\n        結論：德國小件自配的最低成本選項一月起消失。",
-    "public_impact": "eBay 德國站 11/20 通知賣家，Deutsche Post／DHL 自 2027 年 1 月 1 日起調整多項寄件產品，要求賣家事先檢查運送選項、重量尺寸、運費與國際寄件設定。依 Deutsche Post 官方頁面，國內 Maxibrief 重量上限提高到 2kg，但高度從 5cm 降到 3cm，價格由 €2.90 調到 €5.00；Großbrief 高度放寬到 3cm、重量 1kg，價格 €1.80 調到 €2.35；超過 3cm 的信件會被退回或由收件人補郵資。3 到 5cm 的商品可改用 Warensendung（€3.10，標準 4 個工作天）或 Päckchen（限 1kg，含追蹤）。國際寄件方面，Maxibrief International 取消，新增 Midibrief International。在德國以信件寄送小件商品的賣家，一月起物流成本或交期都會上升。",
-    "public_action": "① 盤點厚度 3 到 5cm、重量 2kg 以下、目前用信件寄送的商品；② 年底前決定改用 Warensendung、Päckchen 或包裹，並同步更新各平台的運費與處理時間；③ 以新價格重算每單毛利，評估是否改用平台倉儲配送；④ 留意 Deutsche Post 是否在 1 月 1 日前發布新版國內信件條款，以及 2028 年的包裹調價。",
-    "sources": [
-      {
-        "name": "Deutsche Post：Porto 2027: Neue Preise & Formate für Briefe und Pakete（官方價目與格式表，德文）",
-        "url": "https://www.deutschepost.de/de/a/aenderungen2027.html"
-      },
-      {
-        "name": "eBay.de Community：DHL und Deutsche Post: Änderungen bei Versandprodukten und Preisen ab 1. Januar 2027（11/20，德文）",
-        "url": "https://community.ebay.de/forum/ebay-news-44/topic/dhl-und-deutsche-post-%C3%A4nderungen-bei-versandprodukten-und-preisen-ab-1-januar-2027-15325/"
-      },
-      {
-        "name": "OnlinehändlerNews：Neue DHL-Konditionen: Ebay fordert Händler zur Anpassung der Angebote auf（11/23，德文）",
-        "url": "https://ohn.haendlerbund.de/themen/marktplaetze/neue-dhl-konditionen-ebay-haendler-anpassung-angebote"
-      },
-      {
-        "name": "OnlinehändlerNews：Warenversand im Brief verboten?（11/23，德文）",
-        "url": "https://ohn.haendlerbund.de/recht/rechtsfragen/warenversand-brief-verboten"
-      }
-    ],
-    "color": "#dc2626"
-  },
-  {
-    "date": "2026-11-24",
-    "type": "daily",
-    "tags": [
-      "總經"
-    ],
-    "title": "【11/23 PMI】歐元區 11 月綜合 PMI 持平 51.7：德國 55.0 創 2022 年 3 月來新高，法國 46.2 低於預期",
-    "summary": "歐元區整體穩住，但德法差距是六年來最大：\n        ① 歐元區（Reuters，11/23）：S&P Global 綜合 PMI 初值 51.7，與 10 月持平、略低於預期 51.9，連五個月擴張。服務業 51.2 是五個月低點，製造業升到 52.9。S&P 經濟學家 Williamson 估第四季成長約 0.3%。\n        ② 德國（Investing.com）：綜合 PMI 由 53.4 升到 55.0，2022 年 3 月以來最高；製造業產出 57.4 是 63 個月高點，服務業 54.0 是 13 個月高點。\n        ③ 法國（Trading Economics）：綜合 PMI 由 46.6 降到 46.2，預期 48.1，是 5 月以來最快萎縮；國內需求疲弱，企業對明年的看法是 2012 年以來最悲觀（疫情月份除外）。\n        ④ 價格與信心：投入成本漲幅降到三個月低點，售價漲幅是 8 月以來最慢；企業對未來一年信心降到 5 月以來最低。\n        結論：ING 認為歐元區今年不會衰退，法國是唯一例外。",
-    "public_impact": "S&P Global 11/23 公布，歐元區 11 月綜合 PMI 初值 51.7，與上月持平、略低於預期 51.9，連續第五個月擴張，S&P 估第四季成長約 0.3%。德國綜合 PMI 由 53.4 升到 55.0，是 2022 年 3 月以來最高，服務業需求是一年多來最強；法國則由 46.6 降到 46.2，低於預期 48.1，國內需求疲弱，企業對明年看法是 2012 年以來最悲觀（疫情月份除外）。投入成本與售價漲幅都降到近幾個月低點。對賣家而言，德國旺季消費條件較好，法國需求偏弱；價格壓力趨緩，但成本仍在高檔。",
-    "public_action": "① 多國銷售的賣家，12 月廣告與促銷預算可向德國傾斜，再依實際轉換每週調整；② 法國庫存以 4 到 6 週銷量為上限，避免旺季後滯銷；③ 價格壓力趨緩，不必急著漲價，但促銷深度要守住毛利；④ 留意 11/24 德國 Ifo、11/27 法國 11 月 CPI 初值與 12/17 ECB 會議。",
-    "sources": [
-      {
-        "name": "Reuters（Investing.com 轉載）：Euro zone growth holds steady but France's deepening downturn clouds outlook（11/23）",
-        "url": "https://www.investing.com/news/economic-indicators/euro-zone-growth-holds-steady-but-frances-deepening-downturn-clouds-outlook-pmi-shows-5044744"
-      },
-      {
-        "name": "Investing.com：Germany's composite PMI reaches 56-month high in November（11/23）",
-        "url": "https://www.investing.com/news/economic-indicators/germanys-composite-pmi-reaches-56month-high-in-november-93CH-5044674"
-      },
-      {
-        "name": "Trading Economics：France Composite PMI（11 月初值）",
-        "url": "https://tradingeconomics.com/france/composite-pmi"
-      },
-      {
-        "name": "ING THINK：Eurozone growth maintains its pace as France weakens further（11/23）",
-        "url": "https://think.ing.com/snaps/eurozone-growth-maintains-pace-while-france-weakens-further/"
-      }
-    ],
-    "color": "#ea580c"
-  },
-  {
-    "date": "2026-11-24",
-    "type": "daily",
-    "tags": [
-      "平台"
-    ],
-    "title": "【11/23 ECDB】歐洲線上市集排名：Amazon GMV $2,661 億居首、高於後四名總和，Temu 成長 35.5% 升到第 4",
-    "summary": "德國數據商 ECDB 估算 2026 年歐洲（含俄羅斯）線上市集 GMV：\n        ① 前三名（ECDB）：Amazon $2,661 億，約是第二名 Wildberries（$869 億）的三倍，也高於第 2–5 名合計 $2,411 億；第三名 Ozon $563 億。\n        ② 中國平台：Temu $539 億 排第 4，成長 35.5% 為前十最快；AliExpress $439 億第 5。Shein 歐洲營收大減，跌出前十（Ecommerce News）。\n        ③ 老牌掉隊：eBay $346 億第 6，成長僅 2.9%，2023 年還是第 2。Amazon 成長 10.6%。\n        ④ 歐洲本土：Allegro 第 7、Zalando 第 8，Vinted 首次進榜，後段四家 GMV 在 $147–198 億之間。\n        結論：Amazon 領先地位穩固，第二梯隊由俄羅斯與中國平台主導，成長最快的是低價跨境平台。",
-    "public_impact": "德國電商數據商 ECDB 估算 2026 年歐洲（含俄羅斯）線上市集 GMV，Amazon 以 2,661 億美元居首，約為第二名 Wildberries（869 億美元）的三倍，也高於第二到第五名合計。Temu 以 539 億美元排第四，成長 35.5% 為前十名最快；AliExpress 第五；eBay 排第六，成長僅 2.9%。Allegro、Zalando 分居第七、第八，Vinted 首次進入前十，Shein 則因歐洲營收大減跌出前十。數字為 ECDB 依交易、流量與財報資料的估算值，以美元計。對賣家而言，歐洲市集集中度高，低價跨境平台仍在快速成長，價格競爭不會因關稅措施立即消失。",
-    "public_action": "① 評估歐洲通路時，以各平台規模與成長率排序投入優先順序，並注意排名含俄羅斯市場；② 與低價跨境平台重疊度高的品類，以品牌、品質、配送時效與評價做差異化，不要只拚價格；③ 只在單一平台經營歐洲的賣家，可評估分散到第二個通路；④ 留意低價平台下半年受歐盟關稅與處理費影響後的實際表現。",
-    "sources": [
-      {
-        "name": "ECDB：Top Online Marketplaces in Europe: GMV, Revenue & Market Share（研究原文）",
-        "url": "https://ecdb.com/blog/top-5-biggest-online-marketplaces-in-europe/3044"
-      },
-      {
-        "name": "Ecommerce News Europe：Allegro and Zalando climb European top 10（11/23）",
-        "url": "https://ecommercenews.eu/allegro-and-zalando-climb-european-top-10/"
-      }
-    ],
-    "color": "#7c3aed"
-  },
-  {
-    "date": "2026-11-24",
-    "type": "daily",
-    "tags": [
-      "合規"
-    ],
-    "title": "【11/20–11/23】海牙法院禁止 BYD Ti7 在歐盟販售：認定抄襲 Land Rover Defender 歐盟設計，禁令及於 27 國",
-    "summary": "一個國家法院的設計權禁令，就能讓商品在整個歐盟下架：\n        ① 判決（Reuters，11/20）：海牙地方法院在假處分程序中認定，BYD 七人座 SUV Ti7 侵害 Jaguar Land Rover（JLR）Defender 的歐盟設計權，禁止在歐盟販售；禁令於判決一週後生效。\n        ② 範圍（electrive，11/23）：禁止進口、製造、販售、倉儲與交貨，對象包括 10 家 BYD 歐洲子公司，含匈牙利 Szeged 新廠。Euronews 指出，商品跨歐盟銷售時，一國法院的智財判決可適用全歐盟。\n        ③ 英國不在內：法院對 BYD 英國子公司沒有管轄權，也駁回 JLR 依英國設計權的主張，Ti7 仍預計 2027 年 1 月在英國交車。\n        ④ 後續：BYD 表示將上訴；JLR 須在 6 個月內提起本案訴訟，否則 BYD 可依荷蘭法主張禁令失效。BYD 港股 11/23 收跌 1.9%。\n        結論：歐盟設計權的跨國效力，對做「相似款」的賣家是實質風險。",
-    "public_impact": "荷蘭海牙地方法院 11/20 在假處分程序中認定，BYD 的 Ti7 SUV 侵害 Jaguar Land Rover Defender 的歐盟設計權，禁止 BYD 在歐盟進口、製造、販售、倉儲與交貨 Ti7，對象涵蓋 10 家 BYD 歐洲子公司與匈牙利新廠。商品跨歐盟銷售時，單一國家法院的智財判決可適用全歐盟。判決不及於英國，Ti7 仍預計 2027 年 1 月在英國交車。BYD 表示將上訴，JLR 須在 6 個月內提起本案訴訟。對跨境賣家而言，外觀與知名品牌高度相似的商品，可能因單一國家的禁令在整個歐盟下架；英國與歐盟的設計權需分開評估。",
-    "public_action": "① 新品外觀若接近知名品牌，進入歐盟市場前先查詢 EUIPO 設計資料庫；② 自有原創設計可申請歐盟註冊設計，一次涵蓋 27 國，英國需另外申請；③ 外觀爭議風險較高的商品，避免庫存集中在單一倉庫；④ 留意 BYD 上訴結果與本案訴訟進度。",
-    "sources": [
-      {
-        "name": "Reuters（Investing.com 轉載）：Dutch court bars Chinese SUV in Europe over resemblance to Land Rover Defender（11/20）",
-        "url": "https://www.investing.com/news/stock-market-news/dutch-court-bars-chinese-suv-in-europe-over-resemblance-to-land-rover-defender-5042739"
-      },
-      {
-        "name": "Euronews：Dutch court bans BYD model from EU over likeness to Land Rover's Defender（11/23）",
-        "url": "https://www.euronews.com/2026/11/23/dutch-court-bans-byd-model-from-eu-over-likeness-to-land-rovers-defender"
-      },
-      {
-        "name": "electrive：Court deems BYD Ti7 too similar to JLR Defender（11/23）",
-        "url": "https://www.electrive.com/2026/11/23/court-deems-byd-ti7-too-similar-to-jlr-defender/"
       }
     ],
     "color": "#0891b2"

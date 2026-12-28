@@ -1,5 +1,159 @@
 [
   {
+    "date": "2026-12-28",
+    "type": "daily",
+    "tags": [
+      "平台"
+    ],
+    "title": "【1/5–1/6 起】法國冬季折扣季破例延長到五週（至 2/9），網路賣家同樣適用；義大利 1/5 開跑，原價看前 30 天最低價",
+    "summary": "1 月第一週，法、義兩站同時進入法定折扣季：\n        ① 法國日期（Service Public，12/23 更新）：1/6 早上 8 點到 2/9。平常是四週，12/22 部長令破例延為 五週。電商照全國日期走，不論公司設在哪裡。\n        ② 為什麼延長（FranceTransactions）：政府要幫受秋季社會運動影響的商家。今年初的冬季折扣季，服飾連鎖門市銷售年減 1.8%，線上年增 1.4%。\n        ③ 法國規則（Mediaterranee）：打折品須已上架至少一個月，賣完不能再補貨用折扣價賣。非法定期間使用「soldes」字樣，公司最高罰 €75,000（官方原文未核對）。\n        ④ 義大利日期（Confcommercio）：多數大區 1/5 開始、約 60 天；奧斯塔谷 1/2 開始。原價要寫開跑前 30 天內的最低價。多數大區在開跑前 15–40 天禁止促銷。\n        ⑤ 搶跑爭議（Confesercenti，12/27）：業者用郵件、WhatsApp 提前打折，估計分走最多 €5 億買氣；協會要求加強查核線上促銷。\n        結論：檔期變長，但標價規則沒有放寬。",
+    "public_impact": "法國 2027 年冬季折扣季為 1 月 6 日早上 8 點至 2 月 9 日，因部長令破例由四週延為五週。電商適用全國日期，不論公司設在哪個國家。義大利多數大區自 1 月 5 日開始，多為期約 60 天，各地結束日不同。義大利的原價標示，要以開跑前 30 天內的最低價為準，因此 12 月做過深折促銷的商品，1 月可標示的折扣幅度會變小。法國規定折扣季商品須已販售至少一個月，且不能中途補貨再以折扣價銷售；在法定期間以外使用「soldes」字樣可能受罰。",
+    "public_action": "① 先查法、義站主力商品在 12 月 7 日至 1 月 5 日的最低售價，再決定 1 月折扣；② 法國活動設在 1 月 6 日至 2 月 9 日，義大利由 1 月 5 日開始，結束日依大區確認；③ 商品圖文若使用「Soldes」或「Saldi」，只在法定期間露出，結束後撤下；④ 開跑前確認歐洲倉庫存足以支撐活動；⑤ 不符合折扣季條件的商品，改用一般促銷，並避免使用折扣季字樣。",
+    "sources": [
+      {
+        "name": "Service Public（法國官方）：Dates des soldes d’hiver 2027（12/23 更新）",
+        "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17952"
+      },
+      {
+        "name": "Confcommercio：Saldi invernali 2027, calendario regione per regione",
+        "url": "https://www.confcommercio.it/-/saldi-invernali-regole-e-calendario"
+      },
+      {
+        "name": "Mediaterranee：Les soldes d’hiver 2027 dureront cinq semaines（12/23）",
+        "url": "https://www.mediaterranee.com/2332026-les-soldes-dhiver-2027-dureront-cinq-semaines-jusquau-9-fevrier.html"
+      },
+      {
+        "name": "FranceTransactions：Une semaine supplémentaire, vraiment utile ?（12/21）",
+        "url": "https://www.francetransactions.com/actus/actualites-socio-economiques/soldes-d-hiver-2027.html"
+      },
+      {
+        "name": "Sestopotere：Fismo Confesercenti, caos pre-saldi（12/27）",
+        "url": "https://sestopotere.com/saldi-invernali-2027-fismo-confesercenti-e-di-nuovo-caos-pre-saldi-fino-a-500-milioni-di-euro-di-acquisti-anticipati/"
+      }
+    ],
+    "color": "#0369a1"
+  },
+  {
+    "date": "2026-12-28",
+    "type": "daily",
+    "tags": [
+      "合規"
+    ],
+    "title": "【12/23 公報、12/26 生效】包裝授權代表豁免上路：只限歐盟境內業者、單一國年投放 <1 噸；境外賣家仍看各國規定",
+    "summary": "進展：12/18 期報導議會通過，現在公報已刊登，(EU) 2026/2859 正式生效：\n        ① 生效日（EUR-Lex）：12/23 刊登，刊登後第三天生效，即 12/26；豁免到 2032/1/1 為止。這個期限先前標「官方原文未核對」，現已核對。\n        ② 誰可免（第 1 條第 1 項）：設在某一會員國的生產者，在另一會員國一個曆年投放的包裝 不到 1 噸，在該國就不必指定 EPR 授權代表。超過門檻的微型企業，由各國決定是否豁免，且要自行舉證。\n        ③ 誰不適用（前言第 9 點）：歐盟境外業者維持原規定，會員國可以要求他們指定授權代表。理由是境外業者較難追查與執法。\n        ④ 會被收回（第 1 條第 2 項）：主管機關若認定業者違反 EPR 義務，或為了壓在 1 噸以下而拆分業務，可以要求重新指定。\n        ⑤ 沒變的（前言第 7、8 點）：其他 EPR 義務照舊；已有代表的業者可以自願保留。\n        結論：這是省一筆代表費，不是免除包裝 EPR。",
+    "public_impact": "歐盟法規 2026/2859 於 12 月 23 日刊登公報、12 月 26 日生效，豁免至 2032 年 1 月 1 日。設在歐盟會員國的業者，若在另一會員國每年投放的包裝不到 1 噸，就不必在該國指定包裝 EPR 授權代表。歐盟境外設立的業者不適用這項豁免，各會員國仍可要求其指定代表。其他包裝 EPR 義務沒有改變。主管機關若發現業者違反 EPR 義務，或為了低於門檻而拆分業務，可以要求重新指定代表。",
+    "public_action": "① 先確認簽約公司設立地；以歐盟境外公司銷售者，維持現有授權代表安排，並向各國 EPR 服務商確認要求；② 有歐盟公司的賣家，逐國估算全年包裝重量，低於 1,000 公斤的國家才評估是否停用代表；③ 終止合約前，先確認 EPR 登記是否會受影響、之後由誰負責申報；④ 保留重量計算紀錄，以備主管機關查核；⑤ 不要為了符合門檻而拆分業務。",
+    "sources": [
+      {
+        "name": "EUR-Lex：Regulation (EU) 2026/2859（OJ L, 23.12.2026）",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202602859"
+      },
+      {
+        "name": "The Brussels Times：New exemption of EU packaging rules enters into force（12/25）",
+        "url": "https://www.brusselstimes.com/eu-affairs/2463758/new-exemption-of-eu-packaging-rules-for-small-firms-enters-into-force/"
+      },
+      {
+        "name": "EUR-Lex：Regulation (EU) 2025/40（PPWR 本文，前言第 123 點）",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202500040"
+      }
+    ],
+    "color": "#dc2626"
+  },
+  {
+    "date": "2026-12-28",
+    "type": "daily",
+    "tags": [
+      "合規"
+    ],
+    "title": "【12/24】阿姆斯特丹法院禁止 Meta 在荷蘭賣智慧眼鏡：外觀像普通眼鏡、錄影燈不夠有效，違者 1/18 起每天罰 €10 萬",
+    "summary": "荷蘭法院以隱私為由，用臨時裁定要求一款消費電子產品停售：\n        ① 判決（荷蘭法院官網）：Meta 須 立即停止 在荷蘭提供這款眼鏡，也不得再用荷蘭居民的影像訓練 AI。不遵守者，2027/1/18 起每天罰 €10 萬、上限 €1,000 萬。\n        ② 理由（同上）：外型不顯眼、LED 錄影燈效果不足，降低偷拍門檻。使用者要為自己的行為負責，但 Meta 仍要為「沒有足夠防護就上市」負責。\n        ③ 範圍說法不一：官網寫的是禁止 Meta；NOS 報導其他公司也不能再賣這款眼鏡。對鏡框商 Luxottica 的請求因舉證不足遭駁回。\n        ④ 後續（RTÉ）：Meta 表示會上訴。這是快速程序的暫時裁定，雙方還可以打本案訴訟。\n        ⑤ 不只一個牌子（荷蘭個資機關 AP，11/19）：實測六款 AI 眼鏡，幾乎每款的錄影燈都不明顯、容易遮住，因此建議消費者先不要買。\n        結論：判的是 Meta，但「旁人看不出在錄影」這個問題，同類產品也會被檢驗。",
+    "public_impact": "阿姆斯特丹法院 12 月 24 日以臨時裁定，禁止 Meta 在荷蘭提供智慧眼鏡，理由是外型不顯眼、錄影指示燈效果不足，可能造成大規模隱私侵害。若不遵守，2027 年 1 月 18 日起每天罰 10 萬歐元，上限 1,000 萬歐元。Meta 表示將上訴。裁定針對的是 Meta 的眼鏡，並未直接禁止其他品牌的同類產品，但荷蘭個資機關 11 月測試六款 AI 眼鏡時，也指出幾乎每款的錄影燈都不明顯且容易遮蔽。銷售含鏡頭穿戴裝置或隱藏式攝影機的賣家，宜提高對荷蘭市場的合規警覺。",
+    "public_action": "① 盤點含鏡頭眼鏡、穿戴式攝影機與偽裝型攝影機，優先檢查荷蘭站；② 確認錄影時旁人看得見指示燈，且遮住指示燈後會停止錄影；③ 備妥影像儲存位置、處理者與用途的說明文件；④ 商品文案避免使用「隱藏錄影」「不被察覺」等字眼；⑤ 荷蘭站大量備貨前，先觀察 1 月 18 日後的執行與上訴進度，必要時諮詢當地律師。",
+    "sources": [
+      {
+        "name": "Rechtspraak.nl（荷蘭法院官網）：Verkoop Meta-bril in Nederland verboden（12/24）",
+        "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden"
+      },
+      {
+        "name": "NOS：Rechter verbiedt verkoop van Meta-camerabrillen（12/24）",
+        "url": "https://nos.nl/artikel/2645225-rechter-verbiedt-verkoop-van-meta-camerabrillen-in-nederland"
+      },
+      {
+        "name": "RTÉ：Dutch court orders Meta to halt sales of smart glasses（12/24）",
+        "url": "https://www.rte.ie/news/2026/1224/1603985-meta-dutch-ban/"
+      },
+      {
+        "name": "荷蘭個資機關 AP：AP advises against purchasing AI smart glasses（11/19）",
+        "url": "https://www.autoriteitpersoonsgegevens.nl/en/current/ap-advises-against-purchasing-ai-camera-glasses-serious-risks-for-users-and-bystanders"
+      }
+    ],
+    "color": "#ea580c"
+  },
+  {
+    "date": "2026-12-28",
+    "type": "daily",
+    "tags": [
+      "總經"
+    ],
+    "title": "【12/28】歐元今年對美元貶約 9%、2015 年以來最差；對台幣約貶 4%，銀行對 2027 年底的預測從 1.05 到 1.17",
+    "summary": "進展：11/13 期歐元跌到 1.10 附近，現在剩 1.07：\n        ① 匯率（ECB 參考匯率）：12/24 為 1.0695，去年底 1.1750，貶約 9.0%；今年高點是 1/28 的 1.1974。12/28 早盤約 1.0705（Reuters）。\n        ② 對台幣（Yahoo Finance 收盤）：去年底約 36.70、12/24 約 35.28，貶約 3.9%。台幣對美元也走弱，抵掉一部分。\n        ③ 原因（Euronews）：ECB 今年升息三次到 2.75%，但 Fed 利率在 4–4.25%，還預告 2027 年再升兩次；AI 投資熱潮也把資金吸到美國。\n        ④ 升息預期（Reuters）：市場估 Fed 1 月再升一碼的機率 85%；ECB 委員 Stournaras 稱 2 月很可能不動。\n        ⑤ 2027 年底預測（Euronews、Exchange Rates UK）：摩根大通 1.05、德銀 1.15、ING 與 UBS 1.16、東方匯理 1.17。Euronews 整理的分析師，都沒有把平價當成主要情境。\n        結論：美元成本的賣家最吃緊，台幣成本的賣家影響小得多。",
+    "public_impact": "歐元今年對美元貶值約 9%，12 月 24 日 ECB 參考匯率為 1.0695，正朝 2015 年以來最差的一年邁進。同期歐元對台幣約由 36.70 降到 35.28，貶幅約 4%。同樣 1 萬歐元銷售額，換回美元約少 1,055 元，換回台幣約少 1.4 萬元（未計手續費）。以美元支付料件或運費的賣家，毛利壓力最大；以台幣成本為主的賣家影響較小。各銀行對 2027 年底的預測從 1.05 到 1.17 不等，方向並不一致，不宜只押單一情境。",
+    "public_action": "① 檢視歐洲業績時，分開看歐元原幣與換算後數字，避免把匯率影響誤認為銷售下滑；② 美元成本占比高的商品，以 1.05、1.07、1.15 三種匯率試算毛利；③ 與供應商或貨代討論改用歐元或台幣報價；④ 大額匯回前，先與往來銀行討論避險工具；⑤ 留意 1 月 Fed 會議與 2 月 3 至 4 日 ECB 會議。",
+    "sources": [
+      {
+        "name": "ECB：Euro reference exchange rate – US dollar（12/24）",
+        "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
+      },
+      {
+        "name": "Reuters（Moneycontrol 轉載）：Euro set for worst year since 2015（12/28）",
+        "url": "https://www.moneycontrol.com/news/currency/euro-set-for-worst-year-since-2015-yen-on-intervention-watch-14112099.html"
+      },
+      {
+        "name": "Euronews：The ‘AI dollar’ is crushing the euro（12/26）",
+        "url": "https://www.euronews.com/2026/12/26/the-ai-dollar-is-crushing-the-euro-could-parity-be-next-in-2027"
+      },
+      {
+        "name": "Exchange Rates UK：Five banks and their 2027 predictions（12/24）",
+        "url": "https://www.exchangerates.org.uk/news/48046/2026-12-24-euro-to-dollar-end-of-year-forecasts-five-banks-and-their-2027-predictions.html"
+      },
+      {
+        "name": "Yahoo Finance：EUR/TWD 每日收盤（原始資料）",
+        "url": "https://query1.finance.yahoo.com/v8/finance/chart/EURTWD=X?range=1y&amp;interval=1d"
+      }
+    ],
+    "color": "#7c3aed"
+  },
+  {
+    "date": "2026-12-28",
+    "type": "daily",
+    "tags": [
+      "總經"
+    ],
+    "title": "【12/26】英國 Boxing Day 人流年減 9.4%、商店街減 13%；八成折扣季買家打算上網買，65% 的人準備逛 1 月特賣",
+    "summary": "實體人流掉得明顯，買家則表示會更常上網買、也會逛 1 月特賣：\n        ① 人流（MRI Software）：全天年減 9.4%；商店街 −13%、零售園區 −9%、購物中心 −2.7%。中午前只差 0.2%，下午天氣轉壞後拉開。去年基期也高（+4.4%）。\n        ② 另一家統計（Sensormatic，Guardian 12/27）：年減 6.5%。12 月到目前只有一天的人流高於去年。\n        ③ 預算（Barclays／Opinium 事前調查）：當天預估花 £30 億，低於去年 £36 億；82% 的人說生活成本會影響消費。\n        ④ 線上與 1 月（同上）：Boxing Day 買家有 80% 打算上網買，去年 69%；65% 的成年人要逛 1 月特賣，去年 39%。\n        ⑤ 不信折扣（同上）：51% 不相信標示的折扣是真的；41% 購物時會用 AI 或智慧工具。\n        結論：人流不等於銷售額，12 月實際零售要等 1/22 ONS 公布。",
+    "public_impact": "MRI Software 統計，英國 Boxing Day 實體人流年減 9.4%，商店街減 13%；另一家統計 Sensormatic 為年減 6.5%。天氣轉壞與家庭預算吃緊可能都是原因。Barclays 事前調查顯示，Boxing Day 買家有 80% 打算上網買，高於去年的 69%；65% 的成年人準備逛 1 月特賣，去年是 39%。另有 51% 不相信標示的折扣是真的。這些是人流與意向數據，不等於實際銷售，英國 12 月零售額要到 2027 年 1 月 22 日才公布。",
+    "public_action": "① 英國站廣告與促銷預算可延續到 1 月中，不必在年底前用完；② 折扣以真實的近期售價為基準，避免先漲後降；③ 優先推服飾配件、美妝、居家與科技類，並設計客單價在 £169 以內的組合；④ 商品頁清楚標示規格與價格，方便使用 AI 或比價工具的消費者比較；⑤ 1 月 22 日官方零售數據公布後，再調整第一季的備貨。",
+    "sources": [
+      {
+        "name": "365 Retail：UK Boxing Day Footfall Falls 9.4%（MRI Software，12/27 更新）",
+        "url": "https://365retail.co.uk/uk-boxing-day-footfall-2026-mri-software/"
+      },
+      {
+        "name": "The Guardian：Boxing Day shopper numbers down almost 10%（12/27）",
+        "url": "https://www.theguardian.com/business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather"
+      },
+      {
+        "name": "365 Retail：Shoppers to spend £3bn, says Barclays（12/26）",
+        "url": "https://365retail.co.uk/barclays-boxing-day-sales-2026-spending-forecast/"
+      },
+      {
+        "name": "BBC：Boxing Day sales footfall down 11% year on year（12/26，截至下午 5 點）",
+        "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo"
+      }
+    ],
+    "color": "#0891b2"
+  },
+  {
     "date": "2026-12-24",
     "type": "daily",
     "tags": [
