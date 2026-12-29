@@ -1,5 +1,191 @@
 [
   {
+    "date": "2026-12-29",
+    "type": "daily",
+    "tags": [
+      "合規"
+    ],
+    "title": "【12/30 起適用】歐盟毀林條例明天上路：進口木材、橡膠等涵蓋商品，報關單要填聲明參考號；匈牙利單次最高罰約 €4.1 萬",
+    "summary": "進展：EUDR 明天起對大中型業者適用，會員國罰則陸續到位：\n        ① 誰從明天起適用（執委會）：大中型業者，以及原本受歐盟木材法規管的小微業者。其他在 2024 年底前設立的小微業者，延到 2027/6/30。\n        ② 要做什麼（執委會）：首次把涵蓋商品投放歐盟的業者，先做盡職調查、在歐盟系統送出聲明，拿到參考號才能投放；進口時參考號要填進報關單。\n        ③ 歐盟境外業者（執委會）：以自己名義進口並放行自由流通，一般就算「業者」，要有 EORI 並註冊系統。接手轉賣的第一家歐盟公司，也要另送一份聲明。\n        ④ 罰則（EUR-Lex、Lesprom）：各國對法人的罰款上限，至少要訂到歐盟年營業額 4%。匈牙利每次違規最高 1,500 萬福林（約 €4.1 萬），罰則 1/8 生效；波蘭法案待總統簽署。\n        ⑤ Amazon 提醒（賣家論壇）：經 Lily Maas 清關的貨件，小微業者也從 12/30 起適用；不合規時海關可拒絕入境。\n        結論：商品在附件一清單內又已適用者，沒有參考號就先別出貨。",
+    "public_impact": "歐盟毀林條例（EUDR）12 月 30 日起對大中型業者適用，原本受歐盟木材法規管的小微業者也同步適用；其他在 2024 年底前設立的小微業者延到 2027 年 6 月 30 日。商品含牛、可可、咖啡、棕櫚油、橡膠、大豆或木材，且列在附件一時，首次投放歐盟市場的業者要先送出盡職調查聲明，進口報關要填參考號。以自己名義進口的境外業者，一般也算申報義務人。1 月到港的補貨若缺參考號，可能無法入境。",
+    "public_action": "① 用 HS 編碼核對附件一，確認商品是否涵蓋；② 盤點 12 月 30 日後才報關的在途貨件，確認參考號；③ 向工廠索取生產國、地塊座標與合法採伐證明，文件保存 5 年；④ 與報關行確認進口人是誰、由誰申報，必要時委託歐盟境內授權代表；⑤ 即使是小微業者，若經 Amazon 合作報關行 Lily Maas 清關，也要以 12 月 30 日為準。",
+    "sources": [
+      {
+        "name": "歐盟執委會 Green Forum：EUDR roles and responsibilities",
+        "url": "https://green-forum.ec.europa.eu/roles-and-responsibilities_en"
+      },
+      {
+        "name": "歐盟執委會 Green Forum：EUDR implementation（適用日期）",
+        "url": "https://green-forum.ec.europa.eu/nature-and-biodiversity/deforestation-regulation-implementation_en"
+      },
+      {
+        "name": "EUR-Lex：Regulation (EU) 2025/2650（適用日、罰則）",
+        "url": "https://eur-lex.europa.eu/eli/reg/2025/2650/oj/eng"
+      },
+      {
+        "name": "Amazon 賣家論壇：Submit EUDR due diligence statements by 30 December 2026",
+        "url": "https://sellercentral.amazon.co.uk/seller-forums/discussions/t/86a97203-aade-429c-a536-accc1ff40032"
+      },
+      {
+        "name": "Lesprom：Hungary sets fines（12/29，全文付費牆）",
+        "url": "https://www.lesprom.com/en/news/Hungary_sets_fines_for_breaking_EU_deforestation_rules_126132/"
+      },
+      {
+        "name": "Lesprom：Poland’s deforestation law（12/22，全文付費牆）",
+        "url": "https://www.lesprom.com/en/news/Polands_deforestation_law_with_fines_up_to_4_of_EU_turnover_awaits_presidents_signature_126021/"
+      },
+      {
+        "name": "La Libre：Europe: entrée en vigueur de la loi sur les forêts（12/28）",
+        "url": "https://www.lalibre.be/planete/environnement/2026/12/28/europe-entree-en-vigueur-de-la-loi-sur-les-forets-une-etape-importante-pour-greenpeace-7K2R5FP4HNGHFANPMZLQLVCQRM/"
+      }
+    ],
+    "color": "#0369a1"
+  },
+  {
+    "date": "2026-12-29",
+    "type": "daily",
+    "tags": [
+      "平台"
+    ],
+    "title": "【12/21 上線、12/25 FT 報導】Amazon 開放首個外部 AI 助理 Instinct 推薦商品，並與 OpenAI、Meta 洽談；結帳仍留在 Amazon",
+    "summary": "Amazon 從封鎖外部購物代理，轉為有條件開放；Instinct 已上線，另兩家還在談：\n        ① 已確定（Amazon 官方，12/21）：美國用戶在 Instinct 聊天時，會看到 Alexa for Shopping 提供的 Amazon 商品。看細節與付款仍要回到 Amazon 網站或 App。\n        ② 還在談（FT 12/25，多家轉述）：對象是 OpenAI 與 Meta，進度緩慢、未簽約。Amazon 9 月才封鎖 Meta 的 Muse。\n        ③ 卡在哪（VCPost）：Amazon 想對商品資料收「合理費用」，也對把購物數據交給 Meta 有疑慮；Meta 則打算對成交抽佣。\n        ④ 為什麼在意（Memeburn）：Amazon 第三季廣告收入 $196.4 億，約占營收 9.7%；AI 代理可以直接跳過贊助商品。\n        ⑤ 封鎖的代價（BrightEdge）：網購星期一當週，ChatGPT 購物回答的連結中 Amazon 只占 2.6%，去年 61.7%。這家公司賣 AI 能見度工具，數字要保守看。\n        結論：目前只限美國，歐洲站沒有公布時程。",
+    "public_impact": "Amazon 12 月 21 日宣布與 AI 助理 Instinct 合作，美國用戶可在聊天中看到 Amazon 商品推薦，但付款仍要回到 Amazon。金融時報 12 月 25 日報導，Amazon 也在與 OpenAI、Meta 洽談，目前沒有簽約。推薦名單由 Amazon 自家的 Alexa for Shopping 提供，商品規格、價格、評論與配送資訊因此更值得顧好。這項服務目前只在美國，歐洲站沒有公布時程。",
+    "public_action": "① 把主力商品的材質、尺寸、相容性與適用情境填進規格欄位；② 檢查各國語言版本的規格數字是否一致；③ 歐洲站廣告預算暫時不必調整，2 月初 Amazon 財報後再評估；④ 有賣美國站的品牌可自行測試 AI 助理會不會推薦自家商品；⑤ OpenAI、Meta 的合作仍屬報導階段，不要據此做長期投資決定。",
+    "sources": [
+      {
+        "name": "Amazon 官方：Amazon and Instinct partner to make agentic shopping easier",
+        "url": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping"
+      },
+      {
+        "name": "ChannelX：After blocking other AI Agents, Amazon partners with Instinct",
+        "url": "https://channelx.world/2026/12/after-blocking-other-ai-agents-amazon-partners-with-instinct/"
+      },
+      {
+        "name": "VCPost：Amazon Is in Talks… FT Reports（12/28）",
+        "url": "https://www.vcpost.com/articles/131436/20261228/amazon-talks-let-ai-shopping-agents-openai-meta-use-its-store-ft-reports.htm"
+      },
+      {
+        "name": "Memeburn：Now It’s Negotiating With Meta and OpenAI（12/28）",
+        "url": "https://memeburn.com/amazon-blocked-metas-shopping-ai-now-its-negotiating-with-meta-and-openai/"
+      },
+      {
+        "name": "Yahoo Finance：You can ask an outside AI bot to shop on Amazon now（12/28）",
+        "url": "https://finance.yahoo.com/technology/ai/articles/ask-outside-ai-bot-shop-202619573.html"
+      },
+      {
+        "name": "PYMNTS：Amazon and Walmart Prepare…（12/28）",
+        "url": "https://www.pymnts.com/news/retail/2026/amazon-and-walmart-prepare-for-a-world-where-shopping-starts-somewhere-else/"
+      }
+    ],
+    "color": "#dc2626"
+  },
+  {
+    "date": "2026-12-29",
+    "type": "daily",
+    "tags": [
+      "平台"
+    ],
+    "title": "【12/28】Amazon 德國今年再逼退 11 家假評論業者，2018 年以來共 58 家；開始鎖定替假評論導流的合作網站",
+    "summary": "Amazon 德國公布假評論打擊成果，執法對象擴大到導流網站：\n        ① 今年（Amazon 德國）：11 家 業者停止服務。3 個網站下線，包括 Testazon 與 Global Feedback；另 8 家只移除 Amazon 相關服務，其他業務照做。\n        ② 累計（同上）：2018 年以來共 58 家，其中 36 個網站完全下線、22 家移除 Amazon 相關服務。手段包括訴訟與庭外措施。\n        ③ 新目標（同上）：近期加強追查靠付費連結替假評論服務導流的合作網站。\n        ④ 事前攔截（同上）：2026 年攔下「數億則」疑似假評論，沒有給確切數字。\n        ⑤ 執法難點（dpa，ChannelPartner）：不少業者設在東南亞或南美，提告不容易。\n        ⑥ 賣家後果（Amazon 德國同頁舊文）：操縱評論或委託他人操縱，可能遭暫時或永久停權，甚至被提告。\n        結論：數字都是 Amazon 自己公布的，沒有第三方驗證。",
+    "public_impact": "Amazon 德國公布，今年有 11 家假評論業者因法律行動停止服務，2018 年以來累計 58 家。近期也加強追查靠付費連結替這類服務導流的網站。Amazon 表示，操縱評論或委託他人操縱，可能遭暫時或永久停權，甚至面臨法律行動。把評論外包給代操公司的賣家，也要確認對方的做法。以上數字由 Amazon 自行公布，沒有第三方驗證。",
+    "public_action": "① 請代操與行銷公司書面說明評論來源，合約明訂不得以金錢或贈品換評論；② 停止包裹小卡換好評、退款換評論等做法；③ 新品改用 Amazon Vine 與後台的要求評論功能；④ 發現競品疑似操縱評論時，透過後台檢舉，不要自行反制；⑤ 定期檢查評論是否異常暴增，保留合規做法的紀錄。",
+    "sources": [
+      {
+        "name": "Amazon 德國官方：Amazons neueste Maßnahmen gegen Anbieter von Fake-Bewertungen",
+        "url": "https://www.aboutamazon.de/news/amazon-prime-und-shopping/amazon-massnahmen-fake-bewertungen"
+      },
+      {
+        "name": "Golem：Amazon stoppt 58 Angebote in Deutschland（12/28）",
+        "url": "https://www.golem.de/news/gefaelschte-rezensionen-amazons-kampf-gegen-fake-bewertungen-2612-216776.html"
+      },
+      {
+        "name": "ChannelPartner／dpa：Amazon sperrt Anbieter von Fake-Rezensionen（12/28）",
+        "url": "https://www.channelpartner.de/article/4265370/amazon-sperrt-anbieter-von-fake-rezensionen.html"
+      },
+      {
+        "name": "t3n：Hunderte Millionen Fake-Rezensionen blockiert（12/28）",
+        "url": "https://t3n.de/news/hunderte-millionen-fake-rezensionen-blockiert-so-raeumt-amazon-auf-dem-marktplatz-auf-1780094/"
+      },
+      {
+        "name": "Caschys Blog：Elf Anbieter von Fake-Bewertungen geben 2026 auf（12/28）",
+        "url": "https://stadt-bremerhaven.de/amazon-elf-anbieter-von-fake-bewertungen-geben-2026-auf/"
+      }
+    ],
+    "color": "#ea580c"
+  },
+  {
+    "date": "2026-12-29",
+    "type": "daily",
+    "tags": [
+      "稅務"
+    ],
+    "title": "【12/22 國會確認】西班牙 Verifactu 開票軟體規定延到 2028/10/6；營業額逾 €800 萬企業的 B2B 電子發票仍是 2027/10/6",
+    "summary": "原定 1/1 上路的西班牙開票軟體規定延後 21 個月，但電子發票時程沒有跟著延：\n        ① 延期內容（BOE，11/25 刊登）：Real Decreto-ley 43/2026 修改期限。公司原定 2027/1/1、自營者 2027/7/1，現在都改到 2028/10/6（稅局公告）。\n        ② 國會確認（Cuatrecasas、ENTER.CO）：眾院常設委員會 12/22 以 36 比 6 通過。\n        ③ 兩件事別混淆：Verifactu 管「開票軟體」，紀錄不能竄改；B2B 電子發票管「發票格式」，要用結構化檔案。\n        ④ 電子發票時程（稅局）：前一年營業額逾 €800 萬者 2027/10/6 起；其他企業 2028/10/6 起。\n        ⑤ 誰適用 Verifactu（稅局 FAQ）：在西班牙設立、用軟體開發票的業者。境外公司在西班牙有常設機構時才適用；已走 SII 即時申報者排除。\n        結論：只有西班牙 VAT 號、沒有常設機構的賣家，不在 Verifactu 範圍。",
+    "public_impact": "西班牙把 Verifactu 開票軟體規定的期限延到 2028 年 10 月 6 日，國會常設委員會 12 月 22 日已確認。原定公司 2027 年 1 月 1 日、自營者 7 月 1 日。B2B 電子發票是另一套規定，前一年營業額逾 €800 萬的企業仍從 2027 年 10 月 6 日開始，其他企業 2028 年 10 月 6 日。境外公司在西班牙有常設機構時，才適用 Verifactu；只登記當地 VAT 號、沒有常設機構的賣家不在範圍內。",
+    "public_action": "① 先確認自己在西班牙只有 VAT 號，還是有公司或常設機構；② 有當地公司的賣家，用前一年營業額判斷電子發票從哪一天開始；③ 收到「1 月 1 日前必須升級」的推銷時，先核對新期限；④ 採購開票軟體時，確認同時支援 Verifactu 與電子發票；⑤ 在西班牙有倉儲或人員的賣家，請稅務顧問判斷是否構成常設機構。",
+    "sources": [
+      {
+        "name": "BOE：Real Decreto-ley 43/2026（11/25）",
+        "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24701"
+      },
+      {
+        "name": "西班牙稅局：Ampliación del plazo de adaptación de los SIF",
+        "url": "https://www3.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu/nota-informativa-ampliacion-plazo-adaptacion-facturacion.html"
+      },
+      {
+        "name": "西班牙稅局：電子發票 Calendario de implantación",
+        "url": "https://sede.agenciatributaria.gob.es/Sede/iva/factura-electronica/calendario-implantacion.html"
+      },
+      {
+        "name": "西班牙稅局：Verifactu FAQ 適用範圍",
+        "url": "https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu/preguntas-frecuentes/cuestiones-generales-ambitos-aplicacion.html"
+      },
+      {
+        "name": "Cuatrecasas：Ampliado el plazo del Veri*factu",
+        "url": "https://www.cuatrecasas.com/es/spain/fiscalidad/art/rdl-43-2026-veri-factu"
+      },
+      {
+        "name": "ENTER.CO：Verifactu ya no empieza en enero（12/28）",
+        "url": "https://www.enter.co/empresas/verifactu-ya-no-empieza-en-enero-las-nuevas-fechas-en-espana/"
+      }
+    ],
+    "color": "#7c3aed"
+  },
+  {
+    "date": "2026-12-29",
+    "type": "daily",
+    "tags": [
+      "總經"
+    ],
+    "title": "【12/28】德國聖誕檔收得弱：黑森邦 54% 受訪零售商說比去年差；巴伐利亞估線上仍增 4.5%，買氣續往電商移",
+    "summary": "實體店失望、線上小增，德國整體銷售額還沒有定案數字：\n        ① 黑森邦（邦零售公會，12/24–12/27 調查近 60 家）：54% 認為聖誕檔比 2025 年差。最後一個週六有回溫，但補不回前幾週的缺口。\n        ② 巴伐利亞（邦零售公會，dpa）：買禮物「明顯克制」，最後衝刺偏弱。線上銷售估名目成長 4.5%，約 €25 億；總銷售額是否達標仍不清楚。\n        ③ 全國（HDE，12/18–12/20 調查約 300 家）：71% 不滿意聖誕檔表現，只有 13% 滿意。\n        ④ 全國預估（HDE）：11–12 月零售額 €1,292 億、名目年增 2%；禮物支出每人 €262，去年 €263。這是預估，不是結算。\n        ⑤ 買什麼：巴伐利亞以禮券與現金最熱門。HDE 估二手商品今年約 €200 億，一半以上在線上成交。\n        結論：問卷反映的是店家感受，不等於銷售額。",
+    "public_impact": "德國聖誕檔對實體店不理想。黑森邦零售公會調查，54% 的受訪業者認為比去年差；全國公會 HDE 12 月 18 至 20 日的調查，71% 不滿意。巴伐利亞公會估線上銷售仍名目成長 4.5%，買氣持續往電商移動。禮券與現金是熱門禮物，1 月可能帶來自用購買。這些多為問卷與預估，不是最終銷售額。",
+    "public_action": "① 1 月德國站可主推收納、廚房、運動與電腦周邊等自用品；② 設定折扣前，重新核對過去 30 天最低價，黑五價格 12 月 28 日起已不在回看範圍，但之後若有更低價仍要計入；③ 預留延長退貨期間的退款現金；④ 中低價電子與服飾要留意二手商品競爭；⑤ 等官方零售數據公布後，再調整第一季備貨。",
+    "sources": [
+      {
+        "name": "hessenschau：Geschenke-Endspurt kann das Weihnachtsgeschäft nicht retten（12/28）",
+        "url": "https://www.hessenschau.de/wirtschaft/handelsverband-hessen-geschenke-endspurt-kann-das-weihnachtsgeschaeft-nicht-retten-v2,handel-bilanz-weihnachten-100.html"
+      },
+      {
+        "name": "n-tv／dpa：Bayerns Bürger sparen an Weihnachtsgeschenken（12/28）",
+        "url": "https://www.n-tv.de/regionales/bayern/Bayerns-Buerger-sparen-an-Weihnachtsgeschenken-id31683879.html"
+      },
+      {
+        "name": "HDE：Weihnachtsgeschäft bleibt schwach",
+        "url": "https://einzelhandel.de/presse/aktuellemeldungen/15484-aktuelle-hde-unternehmensumfrage-vor-viertem-advent-weihnachtsgeschaeft-bleibt-schwach-mehr-als-70-prozent-der-haendler-unzufrieden"
+      },
+      {
+        "name": "HDE：Second Hand 2026 rund 20 Milliarden Euro",
+        "url": "https://einzelhandel.de/presse/aktuellemeldungen/15485-umsatz-von-second-hand-waren-im-einzelhandel-2026-bei-rund-20-milliarden-euro"
+      },
+      {
+        "name": "Wortfilter：KW 53（PAngV 30 天回看，12/28）",
+        "url": "https://wortfilter.de/onlinehaendler-horoskop-kw-53/"
+      }
+    ],
+    "color": "#0891b2"
+  },
+  {
     "date": "2026-12-28",
     "type": "daily",
     "tags": [
