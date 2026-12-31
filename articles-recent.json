@@ -1,5 +1,151 @@
 [
   {
+    "date": "2026-12-31",
+    "type": "daily",
+    "tags": [
+      "合規"
+    ],
+    "title": "【1/12 生效】西班牙產品安全新規：主管機關可令平台下架危險商品；缺負責人或警語等必要資料，可視為危險跡象",
+    "summary": "西班牙把歐盟《一般產品安全法規》（GPSR）的執法權限寫進國內法，1/12 起生效：\n        ① 公布（BOE，12/23）：Real Decreto 1111/2026，刊登後 20 天生效，取代 2003 年舊令。\n        ② 平台下架（第 7 條）：主管機關可命令平台移除危險商品的刊登、停止顯示或加上警告，也可要求移除相同內容。平台依 GPSR 最晚 2 個工作天 內處理。\n        ③ 缺資料就有風險（第 3 條）：商品缺少識別資料、安全警語、業者或歐盟負責人資料，可視為危險跡象，主管機關得採取措施。\n        ④ 查核方式（第 7 條）：可匿名買樣品、不預告檢查，並調閱技術文件與供應鏈資料。\n        ⑤ 補正時間（第 11 條）：發現違規時，原則上給至少 10 個工作天 申辯；風險嚴重、緊急或屢次違規時，可直接採取措施。\n        ⑥ 語言（附加條款二）：法規要求的資訊，至少要有西班牙文。\n        結論：賣家的義務多半早已存在，新的是西班牙的執法工具。",
+    "public_impact": "西班牙 Real Decreto 1111/2026 於 12 月 23 日刊登公報，2027 年 1 月 12 日生效，補上歐盟《一般產品安全法規》在當地的執法規定。主管機關可命令線上平台移除危險商品的刊登，也可匿名購買樣品、調閱技術文件。商品若缺少識別資料、安全警語或歐盟負責人資料，可被視為危險跡象。發現違規時，原則上給業者至少 10 個工作天申辯，但風險嚴重或緊急時可直接採取措施。安全資訊至少要有西班牙文。",
+    "public_action": "① 1 月 12 日前檢查西班牙站商品頁，確認製造商、歐盟負責人、型號、圖片與警語齊全；② 警語與安全說明補上西班牙文；③ 整理技術文件、測試報告與供應商名單，以便在期限內回覆；④ 充電器、玩具、兒童用品等先查，並同時確認該品類的專門法規；⑤ 收到主管機關或平台通知時，先保留庫存批號資料，再與負責人一起回覆。",
+    "sources": [
+      {
+        "name": "BOE：Real Decreto 1111/2026（12/23 公報）",
+        "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26919"
+      },
+      {
+        "name": "EUR-Lex：Regulation (EU) 2023/988（GPSR 第 19、22 條）",
+        "url": "https://eur-lex.europa.eu/eli/reg/2023/988/oj/eng"
+      },
+      {
+        "name": "Noticiero Textil：España refuerza el control de los productos vendidos por internet（12/29）",
+        "url": "https://noticierotextil.net/e-commerce/seguridad-productos-consumo-comercio-electronico/"
+      },
+      {
+        "name": "Mundo Deportivo：El Gobierno cambia las normas…（12/29）",
+        "url": "https://www.mundodeportivo.com/actualidad/20261229/1004267801/gobierno-cambia-normas-partir-12-enero-autoridades-podran-ordenar-retirada-productos-considerados-peligrosos-restringir-acceso-plataformas-venta-online-finanzas-dct.html"
+      }
+    ],
+    "color": "#0369a1"
+  },
+  {
+    "date": "2026-12-31",
+    "type": "daily",
+    "tags": [
+      "平台"
+    ],
+    "title": "【12/29】Amazon 價格政策案 1/26 在加州選陪審團、2/1 開庭；英國同類集體訴訟排在 2028/4/25",
+    "summary": "三件官司都在問：Amazon 的價格規則，是否讓別的通路不敢賣更便宜？\n        ① 加州（Investing.com，12/29）：1/26 開始選陪審團，2/1 開場陳述。州政府指 Amazon 施壓供應商，讓 Walmart、Target 等對手漲價。\n        ② 金額（同上）：州方專家估消費者多付 $42 億，並求償三倍，媒體換算約 $126 億。陪審團尚未認定，金額可能更低。\n        ③ FTC 案（同上）：3/29 在西雅圖開庭，由法官審理。爭點包括 Amazon 對賣家的價格規則。\n        ④ 英國（競爭上訴法庭）：Hammond 代表消費者的集體訴訟，已在 2025/7 獲准進行，第一階段審理訂於 2028/4/25。\n        ⑤ Amazon 立場（IBTimes）：否認指控，稱自己常被評為美國最低價的線上零售商，並批評州方專家的方法未經驗證。\n        結論：三案法律依據不同，一案勝敗不會決定其他案。",
+    "public_impact": "美國加州控告 Amazon 影響其他通路價格的案件，1 月 26 日開始選陪審團、2 月 1 日開場陳述。美國聯邦貿易委員會的另一案，預定 3 月 29 日開庭。英國也有代表消費者的集體訴訟，第一階段審理訂於 2028 年 4 月 25 日。Amazon 否認指控，目前都沒有判決。這些案件不會立刻改變歐洲站的定價規則，但判決結果可能影響品牌日後的多通路定價空間。",
+    "public_action": "① 歐洲站定價目前不必因訴訟調整；② 整理官網、Amazon 與其他平台的售價，找出長期價差大的商品；③ 若要在不同通路採不同價格，可用組合、容量或贈品區隔；④ 有賣美國站的品牌，留意 1 月 26 日與 3 月 29 日之後的進展；⑤ 調整定價前，以平台公開的規則頁面為準，不要依據新聞推測。",
+    "sources": [
+      {
+        "name": "Investing.com（Yahoo Finance 轉載）：Amazon’s low-price promise is about to go on trial（12/29）",
+        "url": "https://ca.finance.yahoo.com/news/amazon-low-price-promise-trial-040212068.html"
+      },
+      {
+        "name": "IBTimes Australia：$12.6 Billion Price-Fixing Trial Approaches（12/30）",
+        "url": "https://www.ibtimes.com.au/amazon-shares-aws-growth-ai-spending-court-cases-1882419"
+      },
+      {
+        "name": "英國競爭上訴法庭：1595/7/7/23 Robert Hammond v Amazon（案件頁）",
+        "url": "https://www.catribunal.org.uk/cases/15957723-robert-hammond"
+      },
+      {
+        "name": "Solicitor News：Tribunal Rules on Confidentiality Ring（12/24）",
+        "url": "https://solicitornews.co.uk/amazon-competition-case-confidentiality-ruling/"
+      }
+    ],
+    "color": "#dc2626"
+  },
+  {
+    "date": "2026-12-31",
+    "type": "daily",
+    "tags": [
+      "平台"
+    ],
+    "title": "【12/30】德國電商系統 JTL-Shop 遭攻擊：自架網店若還留著 install 資料夾，可能被接管並竊取帳密",
+    "summary": "JTL 11 月公布的嚴重漏洞，現在已有人利用；用 JTL 架官網的賣家今天就要檢查：\n        ① 最新進展（wortfilter，12/30）：JTL 寄信給客戶，說已觀察到攻擊。11 月公告時還沒有發現。\n        ② 怎麼被入侵（JTL 公告）：網店裝好後沒有刪掉 install/ 資料夾，攻擊者不用登入就能重跑安裝，建立管理員帳號並執行程式。\n        ③ 誰受影響（JTL 公告）：5.0.0 到 5.8.3 版，且該資料夾仍可從網路連到。使用 JTL 代管的網店，官方已處理。\n        ④ 嚴重程度（JTL 公告）：CVE-2026-123058，CVSS 3.1 評分 9.0，屬「嚴重」。\n        ⑤ 修補版本（JTL 公告）：5.8.4、5.7.6、5.6.6、5.5.5；5.0 到 5.4 版沒有修補檔，只能升級。\n        ⑥ 還不知道的（wortfilter）：JTL 沒說有多少網店受害，也沒有明確證實客戶資料外洩。\n        結論：更新不會刪掉既有的 install 資料夾，要自己動手刪。",
+    "public_impact": "德國電商系統商 JTL 於 12 月 30 日通知客戶，已觀察到針對 JTL-Shop 的攻擊。自架網店若在安裝後沒有刪除 install 資料夾，攻擊者不必登入就能重跑安裝、建立管理員帳號，進而取得帳密。受影響的是 5.0.0 至 5.8.3 版，且該資料夾仍可從網路連到的網店；使用 JTL 代管服務者，官方表示已處理。受害網店數量與是否有客戶資料外洩，目前都沒有公布。",
+    "public_action": "① 確認品牌官網是否使用 JTL-Shop，委外經營者請代理商書面回覆；② 立即刪除 install 資料夾，再升級到已修補的版本；③ 檢查存取紀錄與管理員名單，尋找異常；④ 若懷疑遭入侵，更換管理員、資料庫、付款與平台串接的金鑰；⑤ 若可能涉及客戶個資，請資料保護顧問判斷是否需要依 GDPR 通報。",
+    "sources": [
+      {
+        "name": "JTL 官方安全公告：Shop Web-Installer nach der Installation nicht gesperrt（11/12）",
+        "url": "https://www.jtl-software.com/de/security/sicherheitshinweis-web-installer_nicht_gesperrt/"
+      },
+      {
+        "name": "wortfilter：Erfolgreiche Hackerangriffe bei JTL-Shops（12/30，附 JTL 客戶信截圖）",
+        "url": "https://wortfilter.de/jtl-shops-hackerangriffe/"
+      }
+    ],
+    "color": "#ea580c"
+  },
+  {
+    "date": "2026-12-31",
+    "type": "daily",
+    "tags": [
+      "平台"
+    ],
+    "title": "【12/29–12/30】德英通路再縮：Praktiker 市集 1 月關閉、Galeria 進入破產程序，英國 Poundstretcher 準備接管",
+    "summary": "三個通路在兩天內接連傳出壞消息，在這些通路有貨或帳款的賣家要先處理：\n        ① Praktiker 市集（wortfilter，12/30）：1/4 當週 起不再接新訂單，1 月底完全關站。官方列有約 1,080 家賣家、175 萬件商品。創辦人說市場定位不成功，也提到法規負擔與賣家數位化不足。\n        ② Galeria（dpa，12/30）：德國百貨 1/1 正式進入破產程序，六年內第四次。約 1.2 萬名員工，有多組買家出價；分店去留 1 月決定，網店照常營運。\n        ③ Poundstretcher（Guardian，12/29）：英國折扣連鎖已遞交擬任命管理人的通知，約 300 家店、3,000 個職缺受影響。到 6/28 的 15 個月，營收 £2.47 億、稅前虧損 £4,400 萬。\n        ④ 債權凍結（Guardian）：通知遞出後有 10 個工作天 保護期，債權人暫時不能追討。\n        結論：Praktiker 是主動收掉市集，另外兩家是財務重整，性質不同。",
+    "public_impact": "德國 Praktiker 線上市集將在 1 月 4 日當週停止接單、1 月底關站，官方列有約 1,080 家賣家。德國百貨 Galeria 於 1 月 1 日進入破產程序，網店與分店暫時照常營運。英國折扣連鎖 Poundstretcher 已遞交擬任命管理人的通知，接下來有 10 個工作天的債權保護期。在這些通路供貨或上架的品牌，可能面臨訂單中斷或帳款延後。",
+    "public_action": "① 在 Praktiker 市集銷售者，於 1 月底前下載訂單、發票與退貨紀錄；② 供貨給 Galeria 或 Poundstretcher 的品牌，先盤點未收帳款並暫緩新出貨，再洽律師或管理人；③ 透過代理商銷售者，請代理商說明對這些通路的曝險；④ 評估把部分庫存轉到其他線上通路；⑤ 新合約可加入保留所有權或縮短付款天數的條款。",
+    "sources": [
+      {
+        "name": "wortfilter：Praktiker Marktplatz Aus（12/30，附公告信全文）",
+        "url": "https://wortfilter.de/praktiker-marktplatz-aus/"
+      },
+      {
+        "name": "Praktiker 官方：賣家招募頁（賣家數、商品數）",
+        "url": "https://www.praktiker.de/partner/"
+      },
+      {
+        "name": "ChannelPartner／dpa：Galeria-Insolvenzverfahren eröffnet am 1. Januar（12/30）",
+        "url": "https://www.channelpartner.de/article/4265653/galeria-insolvenzverfahren-eroffnet-am-1-januar.html"
+      },
+      {
+        "name": "WDR：Insolvenzverfahren beginnt im Januar（12/29）",
+        "url": "https://www1.wdr.de/wirtschaft/galeria-beginn-insolvenzverfahren-100.html"
+      },
+      {
+        "name": "The Guardian：Poundstretcher puts administrators on notice（12/29）",
+        "url": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk"
+      }
+    ],
+    "color": "#7c3aed"
+  },
+  {
+    "date": "2026-12-31",
+    "type": "daily",
+    "tags": [
+      "總經"
+    ],
+    "title": "【12/30 INE】西班牙 12 月通膨降到 3.5%、六個月最低；但 11 月零售量年減 0.9%，連五個月下滑",
+    "summary": "物價壓力變小，買氣卻還沒回來，黑五也沒有救到服飾：\n        ① 通膨（INE 快估）：12 月 CPI 年增 3.5%，11 月是 4.0%；市場原估 3.7%。主因是車用燃料價格下跌。\n        ② 核心通膨（INE 快估）：2.6%，與 11 月相同，代表能源以外的漲幅沒有跟著放慢。\n        ③ 歐盟口徑（dpa）：HICP 年增 3.4%，低於預期的 3.9%。\n        ④ 零售（INE）：11 月實質零售量年減 0.9%，與 10 月相同。經季節調整後月增 0.6%，食品 +0.6%、非食品 +0.4%。\n        ⑤ 服飾（Acotex，12/29）：11 月銷售年減 4.6%，連三個月下滑且跌幅最大。公會說買家更看價格，集中在促銷時買。\n        結論：年增率還在負值，月增 0.6% 是好轉跡象，但只有一個月。",
+    "public_impact": "西班牙統計局 12 月 30 日公布，12 月消費者物價年增 3.5%，低於 11 月的 4.0%，是六月以來最低，主因是燃料價格下跌；核心通膨維持 2.6%。同日公布的 11 月實質零售量年減 0.9%，連續五個月下滑，但月增 0.6%。服飾業公會 Acotex 統計，11 月服飾銷售年減 4.6%，黑色星期五沒有扭轉走勢，買家更看重價格並集中在促銷時購買。這些數據涵蓋整體零售，不等於線上銷售。",
+    "public_action": "① 西班牙站第一季預估先以持平為基準，再依 1 月實績調整；② 評估黑五成效時，合看 11 月與 12 月，避免把提前購買誤認為成長；③ 服飾賣家利用 1 月折扣季清理秋冬庫存；④ 主力商品以小額折價券測試價格反應，避免長期深折；⑤ 留意 1 月 6 日歐元區通膨快估。",
+    "sources": [
+      {
+        "name": "INE：Flash estimate of the CPI, December 2026（12/30）",
+        "url": "https://www.ine.es/en/index.htm"
+      },
+      {
+        "name": "INE：Retail Trade Indices, November 2026（12/30）",
+        "url": "https://www.ine.es/dyngs/Prensa/en/ICM1126.htm"
+      },
+      {
+        "name": "dpa（Yahoo Finance）：Spanish inflation slows to six-month low（12/30）",
+        "url": "https://finance.yahoo.com/economy/articles/spanish-inflation-slows-six-month-124821023.html"
+      },
+      {
+        "name": "Forbes España／Europa Press：Ventas del sector textil −4,6%（12/29）",
+        "url": "https://forbes.es/ultima-hora/1098168/las-ventas-del-sector-textil-se-desploman-un-46-en-noviembre-en-plena-campana-de-black-friday/"
+      }
+    ],
+    "color": "#0891b2"
+  },
+  {
     "date": "2026-12-29",
     "type": "daily",
     "tags": [
@@ -2569,156 +2715,6 @@
       {
         "name": "歐盟理事會：Foreign Affairs Council (Trade), 30 November 2026（議程）",
         "url": "https://www.consilium.europa.eu/en/meetings/fac/2026/11/30/"
-      }
-    ],
-    "color": "#0891b2"
-  },
-  {
-    "date": "2026-11-30",
-    "type": "daily",
-    "tags": [
-      "合規"
-    ],
-    "title": "【12/9 適用】德國新產品責任法：境外製造商沒有歐盟進口商時，履約服務商與賣家可被求償，須 1 個月內指認上游",
-    "summary": "歐盟新產品責任指令（2024/2853）在德國的轉換法 12/9 起適用，距今 9 天，商會與律所上週集中提醒：\n        ① 適用範圍（IHK 斯圖加特，11/27 前後）：新法 10/27 公布（BGBl. 2026 I Nr. 321），舊法同日失效。12/8 前投放市場的商品仍適用舊法；「投放」以每一件商品計算，不是以型號計算（labelbeacon 引歐盟 Blue Guide）。\n        ② 求償順序（IHK）：製造商在歐盟境外時，可向進口商與歐盟授權代表求償；兩者都沒有時，可找履約服務商（倉儲、包裝、貼標、出貨四項做兩項以上，單純快遞不算）；仍找不到時，賣家若在被要求後 1 個月內說不出上游，自己要負責。平台的呈現若讓買家以為是平台自己在賣，也適用同樣規則。\n        ③ 責任加重（e-commerce-magazin，11/25）：取消 €8,500 萬的賠償上限與 €500 自負額；軟體與 App 算產品；私人資料毀損也能求償；用自有品牌銷售就是製造商。\n        結論：無過失責任不變，但責任鏈一路延伸到倉儲與賣家，商品來源資料變成免責證據。",
-    "public_impact": "德國依歐盟新產品責任指令（2024/2853）修訂的產品責任法 12 月 9 日起適用，適用於當天起投放市場的每一件商品，之前投放的仍適用舊法。製造商在歐盟境外時，受害者可依序向進口商、歐盟授權代表、提供倉儲與出貨等服務的履約服務商求償；都找不到時，經銷商若在被要求後一個月內無法指認上游，須自行負責。新法取消 8,500 萬歐元賠償上限與 500 歐元自負額，軟體與 App 也算產品，用自有品牌銷售即視為製造商。對境外自有品牌賣家而言，歐盟境內沒有進口商或授權代表的情況，風險最高。",
-    "public_action": "① 逐一確認每個 SKU 的製造商、歐盟進口商或授權代表，以及自己在責任鏈中的角色；② 與保險經紀確認產品責任險是否涵蓋德國、軟體與資料毀損，以及保額是否足夠；③ 保留供應商名稱、地址、採購單與批次紀錄，確保一個月內可以調出；④ 已委任歐盟授權代表的賣家，確認合約中產品責任求償的分擔方式；⑤ 個案責任請洽律師。",
-    "sources": [
-      {
-        "name": "IHK Region Stuttgart：Das neue Produkthaftungsrecht ab 9. Dezember 2026",
-        "url": "https://www.ihk.de/stuttgart/fuer-unternehmen/recht-und-steuern/wirtschaftsrecht/vertragsrecht/produkthaftung-7251550"
-      },
-      {
-        "name": "e-commerce-magazin：Neues Produkthaftungsgesetz 2026（11/25）",
-        "url": "https://www.e-commerce-magazin.de/produkthaftungsgesetz-prodhaftg-2026-wer-nicht-aufpasst-haftet-wie-hersteller-a-2d1391b62bc27d844744db00356420e3/"
-      },
-      {
-        "name": "labelbeacon：Fristen für Online-Händler 2026（11/23 更新）",
-        "url": "https://www.labelbeacon.de/fristen-online-haendler/"
-      },
-      {
-        "name": "Hähnel Assekuranzmakler：Neues Produkthaftungsrecht ab Dezember 2026（11/24）",
-        "url": "https://www.haehnel-am.de/neues-produkthaftungsrecht-ab-dezember-2026-was-unternehmen-jetzt-pruefen-sollten/"
-      }
-    ],
-    "color": "#0369a1"
-  },
-  {
-    "date": "2026-11-30",
-    "type": "daily",
-    "tags": [
-      "平台"
-    ],
-    "title": "【11/26 執委會】Temu 對歐盟承諾整改：拿掉「快賣完」、分清真降價與參考價，14 天內退款，違約最高罰當地營收 4%",
-    "summary": "歐盟消費者保護合作網絡（CPC）11/26 接受 Temu 的承諾，這是 CPC 至今調查項目最多的一案：\n        ① 價格（執委會新聞稿）：區分「真的降價」和「只是跟參考價比較」；結帳前顯示所有稅費；結帳鈕改為「下單並付款」。\n        ② 促購話術（執委會）：首頁與商品頁不再出現「快賣完」；網站、App 與廣告取消「轉盤」等強迫遊戲。\n        ③ 評論與售後（RTÉ）：評論發布前先過假評論偵測，並提供檢舉工具；退款 14 天內處理，撤回表單提供所有歐盟與歐洲經濟區官方語言。\n        ④ 後續（Retail Gazette）：由比利時、德國、愛爾蘭主管機關主導，各國將監督執行；違約最高可罰該國年營收 4% 以上。這與 11/17 的 DSA 商品安全初步認定是兩個不同程序。\n        結論：低價平台靠倒數、假折扣衝轉換的手法，在歐盟被正式要求收手。",
-    "public_impact": "歐盟消費者保護合作網絡 11 月 26 日接受 Temu 的整改承諾，內容包括區分真實降價與參考價比較、結帳前顯示所有稅費、取消「快賣完」等促購訊息與強迫遊戲、假評論偵測、14 天內退款。違約最高可罰當地年營收 4% 以上。承諾依據的不公平商業行為指令、消費者權利指令與價格標示指令適用於所有在歐盟銷售的業者，不只平台本身。執委會 11 月 11 日也已提議強化跨國執法並提出數位公平法，未來對折扣與促購話術的執法可能更一致。",
-    "public_action": "① 在歐盟市場標示降價時，參考價應為降價前 30 天內的最低售價；② 刪除商品標題、描述與圖片中無法證明的「限量」「倒數」字樣；③ 不以贈品換取評論，也不要求買家只留好評；④ 檢查結帳前是否清楚顯示所有稅費與運費。",
-    "sources": [
-      {
-        "name": "European Commission：Temu commits to complying with EU consumer protection rules（IP/26/2594，11/26）",
-        "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2594/IP_26_2594_EN.pdf"
-      },
-      {
-        "name": "RTÉ：Temu commits to making returns and refunds easier in EU（11/26）",
-        "url": "https://www.rte.ie/news/business/2026/1126/1600757-temu-commits-to-changing-some-commercial-practices-in-eu/"
-      },
-      {
-        "name": "Retail Gazette：Temu agrees to drop pressure selling（11/27）",
-        "url": "https://www.retailgazette.co.uk/blog/2026/11/temu-agrees-to-drop-pressure-selling-and-make-discounts-clearer-after-eu-probe/"
-      }
-    ],
-    "color": "#dc2626"
-  },
-  {
-    "date": "2026-11-30",
-    "type": "daily",
-    "tags": [
-      "合規"
-    ],
-    "title": "【11/27 英國國會】下議院委員會要求 2027 黑五前明文禁假折扣：黑五折扣約五分之一為真，CMA 18 個月只罰 £1,200 萬",
-    "summary": "英國下議院商業貿易委員會（BIST）在 Black Friday 當天發布報告，要求政府在 2027 年黑五前修法：\n        ① 五點建議（國會新聞稿）：明文禁止假折扣、捏造的建議售價（RRP）；要求 CMA 12 個月內加強執法、提高罰則；評估把執法權下放給地方 Trading Standards；6 個月內訂出跨部會消費者保護計畫；不論付款方式都有基本保障。\n        ② 修法方式（The Independent）：把各種假價格，特別是「原價／現價」比價，加入 2024 年數位市場、競爭與消費者法（DMCCA）的禁止行為清單。\n        ③ 數據（國會、Retail Gazette）：Which? 追蹤 2025 年黑五 8 家零售商 756 件商品，只有 22% 當天是全年最低價；誤導性定價每年造成消費者約 £106 億損失；CMA 取得新權力 18 個月，調查 20 家、罰款 £1,200 萬。\n        進展：11/20 報過 CMA 滴漏定價、11/25 報過 ASA 監測，本次是國會首度要求修法，政府尚未回應。",
-    "public_impact": "英國下議院商業貿易委員會 11 月 27 日發布報告，要求政府在 2027 年 Black Friday 前明文禁止假折扣與捏造的建議售價，並把「原價／現價」比價等誤導性定價列入數位市場、競爭與消費者法的禁止行為清單；同時要求 CMA 在 12 個月內加強執法與罰則。報告引用 Which? 數據：2025 年黑五追蹤的 756 件商品中，只有 22% 當天是全年最低價。報告本身沒有法律效力，但英國對折扣標示的執法方向已很明確，用建議售價或刪除線價做促銷的賣家，需要能舉證原價確實存在。",
-    "public_action": "① 英國市場有做促銷的賣家，按月保存每個商品的售價與銷售期間，作為原價依據；② 建議售價若從未實際以該價格銷售，不要當作折扣基準；③ 今年旺季結束後，對照折扣幅度與前 30 天售價，先調整容易被質疑的商品；④ 追蹤英國政府對報告的回應與後續修法時程。",
-    "sources": [
-      {
-        "name": "UK Parliament：“Black Fraud-Day”: BIST Committee calls for new rules and enforcement（11/27）",
-        "url": "https://www.parliament.uk/external/committees/news/2026/november/bist_black_friday_report/"
-      },
-      {
-        "name": "The Independent：Black Friday: MPs call for ban on ‘unacceptable’ fake discounts（11/27）",
-        "url": "https://www.independent.co.uk/money/black-friday-deals-2026-2027-mps-b3092322.html"
-      },
-      {
-        "name": "Retail Gazette：MPs call for fake discounts ban by Black Friday 2027（11/27）",
-        "url": "https://www.retailgazette.co.uk/blog/2026/11/mps-call-for-fake-discounts-ban-by-black-friday-2027/"
-      }
-    ],
-    "color": "#ea580c"
-  },
-  {
-    "date": "2026-11-30",
-    "type": "daily",
-    "tags": [
-      "總經"
-    ],
-    "title": "【11/27–11/28】法國 Q3 GDP 下修到 −0.2%、今年連三季萎縮，S&P 展望轉負；11 月 CPI 降到 2.9%",
-    "summary": "法國同時出現衰退確認與信評警訊，但通膨降溫、家庭購買力小幅回升：\n        ① GDP（INSEE，11/27）：Q3 由初值 −0.1% 下修到 −0.2%；出口 −1.6%、投資 −0.9%，家庭消費 +0.3%；家庭購買力每消費單位 +0.2%，儲蓄率 17.4%。ING 指出，加上 Q1 −0.2%、Q2 微幅負成長，法國今年已連三季萎縮；INSEE 國民經濟核算主管說「可以說我們處於衰退」（Euronews）。\n        ② 消費與物價（INSEE）：10 月家庭商品消費持平（9 月 −0.9%），耐久品 +1.3%；11 月 CPI 初值 2.9%（10 月 3.4%），HICP 3.2%，工業製品價格年減。\n        ③ 信評（Euronews，11/28）：S&P 11/27 維持 A+，展望由穩定轉負；預估若不另外撙節，2027 年赤字 5.3%。國民議會已否決 2027 年預算案第一部分，正在參院審議。\n        ④ 預測（ING）：Q4 零成長，今年全年 +0.1%、明年 +0.4%；過去一年受薪就業減 9.4 萬人。\n        結論：法國內需撐不起成長，就業轉弱會壓住明年上半年消費。",
-    "public_impact": "法國統計局 11 月 27 日把第三季 GDP 下修到 −0.2%，加上前兩季，法國今年已連三季萎縮，統計局官員直言處於衰退；S&P 次日維持 A+ 評等，但把展望由穩定轉為負向，2027 年預算案仍卡在國會。消費面沒有崩：第三季家庭消費 +0.3%，10 月商品消費持平；11 月 CPI 初值降到 2.9%，工業製品價格年減。ING 預估法國今年成長 0.1%、明年 0.4%，就業轉弱可能壓抑明年上半年消費，法國市場的高單價耐久品需求恐較弱，漲價空間也有限。",
-    "public_action": "① 法國市場 2027 年第一季的備貨與廣告預算，以持平去年同期作為保守基準；② 商品組合往中低單價、消耗品與替換件傾斜；③ 追蹤 12 月 11 日法國 11 月 CPI 終值、2027 年預算表決與其他信評機構的動作；④ 有歐元收入的賣家可分批換匯，降低法國財政消息帶來的匯率波動。",
-    "sources": [
-      {
-        "name": "INSEE：In Q3 2026, GDP fell (-0.2% after 0.0%)（11/27）",
-        "url": "https://www.insee.fr/en/statistiques/9167414"
-      },
-      {
-        "name": "INSEE：In November 2026, consumer prices should increase by 2.9%（11/27）",
-        "url": "https://www.insee.fr/en/statistiques/9162928"
-      },
-      {
-        "name": "INSEE：Household consumption of goods was stable in October 2026（11/27）",
-        "url": "https://www.insee.fr/en/statistiques/9166718"
-      },
-      {
-        "name": "ING THINK：French economy sinks deeper into gloom（11/27）",
-        "url": "https://think.ing.com/articles/french-economy-sinks-deeper-into-gloom/"
-      },
-      {
-        "name": "Euronews：France's credit outlook cut to negative by S&P（11/28）",
-        "url": "https://www.euronews.com/2026/11/28/frances-credit-outlook-cut-to-negative-by-sp-economy-minister-calls-it-warning"
-      }
-    ],
-    "color": "#7c3aed"
-  },
-  {
-    "date": "2026-11-30",
-    "type": "daily",
-    "tags": [
-      "總經"
-    ],
-    "title": "【11/29】西班牙大選 PP 第一、靠 Vox 過半，右派約 185–187 席；11 月 CPI 降到 4.1%、消費者信心一年最佳",
-    "summary": "11/23 報過選前民調，結果與民調一致；同週的物價與信心數據顯示西班牙需求在 EU5 相對穩：\n        ① 選舉（El País，開票 92%）：PP 得票 32.5%、133 席（少 4 席）；Vox 由 33 席升到 52 席；PSOE 28.9%、116 席。過半門檻 176 席，Sánchez 已致電 Feijóo 祝賀。Euronews 開票 80% 時為 Vox 51 席、右派含 UPN 共 186 席；投票率 78.76%，1982 年以來最高。Vox 是否入閣未定。\n        ② 物價（INE，11/27）：11 月 CPI 初值 4.1%（10 月 4.9%），核心 2.6%，月減 0.6%，主因燃料降價。\n        ③ 信心（執委會調查，Euronews 整理）：西班牙消費者信心 −1.1，一年來最好、高於長期平均；歐元區 −16.9、德國 −14.3、法國 −20.2、義大利 −24.9，義大利大額購買意願由 −40.4 跌到 −46.5。\n        結論：政權輪替確定，但西班牙消費面是 EU5 最穩的一個。",
-    "public_impact": "西班牙 11 月 29 日大選，人民黨以約 133 席居第一，需要 Vox（約 51–52 席）支持才能過半，社會黨的 Sánchez 已承認敗選，投票率創 1982 年以來新高。新政府的政策方向要等組閣，目前沒有針對電商的具體主張。同週數據顯示西班牙消費面相對穩健：11 月 CPI 初值由 4.9% 降到 4.1%，消費者信心 −1.1，是一年來最好；相較之下，義大利消費者對家具、家電、3C 等大額購買的意願降到 −46.5，法國為 −20.2，EU5 之間的需求差異正在擴大。",
-    "public_action": "① 規劃明年進入或加碼歐洲市場時，可把西班牙排在較前面評估；② 已在西班牙銷售的賣家，提前準備 1 月冬季折扣季的庫存；③ 義大利市場高單價品類第一季保守備貨；④ 追蹤西班牙新政府組閣與首份預算，再評估是否影響營運。",
-    "sources": [
-      {
-        "name": "El País：Conservative PP wins Spanish election and will be able to govern with Vox（11/29）",
-        "url": "https://english.elpais.com/spain/2026-11-29/exit-poll-projects-right-wing-majority-in-spain-election.html"
-      },
-      {
-        "name": "Euronews：Spain's Popular Party wins election（11/29）",
-        "url": "https://www.euronews.com/2026/11/29/spains-popular-party-wins-election-secures-majority-with-far-right-vox"
-      },
-      {
-        "name": "INE：Flash estimate of the CPI, November 2026（11/27）",
-        "url": "https://www.ine.es/dyngs/Prensa/en/adIPC1126.htm"
-      },
-      {
-        "name": "European Commission DG ECFIN：Latest business and consumer surveys（11/27）",
-        "url": "https://economy-finance.ec.europa.eu/economic-forecast-and-surveys/business-and-consumer-surveys/latest-business-and-consumer-surveys_en"
-      },
-      {
-        "name": "Euronews：Black Friday: Where in Europe are shoppers the gloomiest?（11/27）",
-        "url": "https://www.euronews.com/2026/11/27/black-friday-where-in-europe-are-shoppers-the-gloomiest"
       }
     ],
     "color": "#0891b2"
