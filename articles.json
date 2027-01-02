@@ -1,5 +1,159 @@
 [
   {
+    "date": "2027-01-02",
+    "type": "daily",
+    "tags": [
+      "平台"
+    ],
+    "title": "【1/19 起】Amazon 上傳圖片時即時檢查：主圖背景不白或有文字、logo，系統會提示並試著用 AI 修圖",
+    "summary": "Amazon 把圖片檢查提前到上傳當下，舊商品一編輯也會碰到：\n        ① 公告（Amazon 德國、美國賣家論壇，12/9）：2027/1/19 起，建立或編輯商品時，圖片會即時檢查，不合規就跳出說明。\n        ② AI 修圖（同上）：主圖若背景不是白色，或有文字、logo、圖形、浮水印，Amazon 會「嘗試」提供 AI 修正圖。賣家可以接受，也可以改傳別張。\n        ③ 使用位置（同上）：管理庫存、圖片管理員、刊登商品等 Seller Central 工具。\n        ④ 主圖規則（wortfilter 整理，12/31）：背景純白 RGB 255, 255, 255、商品佔畫面 85%、最長邊至少 500 像素，建議 1,000 像素。\n        ⑤ 不改的後果（wortfilter）：主圖不合規，商品可能從搜尋結果隱藏，直到換上合格主圖。\n        ⑥ 還不清楚的：公告沒說是否涵蓋全部品類，也沒說沒編輯過的舊商品會不會被檢查。\n        結論：公告沒有提到主圖規則變嚴，變的是檢查時間點。",
+    "public_impact": "Amazon 於 12 月 9 日在賣家論壇公告，2027 年 1 月 19 日起，賣家建立或編輯商品時，圖片會即時檢查。主圖若背景不是白色，或含有文字、logo、圖形、浮水印，系統會說明問題，並嘗試提供 AI 修正圖；賣家可以接受或改傳其他圖片。既有商品在編輯時也可能被檢查到。公告沒有說明是否涵蓋所有品類，目前核對到德國與美國站的公告，其他歐洲站點請以各站公告為準。",
+    "public_action": "① 1 月 19 日前先檢查主力商品的主圖，確認背景為純白、沒有額外文字或浮水印；② 商品約佔畫面 85%，最長邊建議 1,000 像素以上；③ 系統提供的 AI 修正圖，要逐張比對顏色、數量與包裝字樣，避免與實物不符；④ 更換主圖時直接上傳新圖取代，並預留約一天的更新時間；⑤ 保留去背原始檔，方便之後重傳。",
+    "sources": [
+      {
+        "name": "Amazon 德國賣家論壇：1/19 起圖片合規檢查（官方公告）",
+        "url": "https://sellercentral.amazon.de/seller-forums/discussions/t/c6cc49aa-70de-4a0f-a70e-eb458ca0fae6"
+      },
+      {
+        "name": "Amazon 美國賣家論壇：1/19 起圖片合規檢查（官方公告）",
+        "url": "https://sellercentral.amazon.com/seller-forums/discussions/t/33aab8d4-43d5-4ada-92fd-de90bfe79782"
+      },
+      {
+        "name": "wortfilter：Amazon 主圖檢查（12/31）",
+        "url": "https://wortfilter.de/amazon-hauptbild-pruefung/"
+      }
+    ],
+    "color": "#0369a1"
+  },
+  {
+    "date": "2027-01-02",
+    "type": "daily",
+    "tags": [
+      "稅務"
+    ],
+    "title": "【1/1 起】法國取消增值稅簡易申報制：原本一年報一次的企業，改按季或按月申報；稅務網站停機到 1/4 早上",
+    "summary": "法國增值稅申報變頻繁，稅務網站又剛好在新年假期關閉：\n        ① 新制（法國政府 Service Public）：1/1 起取消簡易申報制（régime simplifié）。原適用者自動轉為一般制，不用申請，改報 CA3 表。\n        ② 申報頻率（同上）：前一年營業額低於 €100 萬、當年低於 €110 萬，按季申報；超過就按月。查不到營業額資料時，預設按季。\n        ③ 銜接（同上）：會計年度跟曆年相同者，最後一份年度申報 CA12 要在 5/4 前交，第一份 CA3 從 1 月或第一季算起。\n        ④ 網站停機（法國稅務總局 DGFiP）：為防範網攻，網站與企業帳戶關到 1/4 早上。\n        ⑤ 有沒有寬限（DGFiP、Sud Radio）：官方說有「寬限措施」，但沒說多久、適用哪些項目。\n        ⑥ 有沒有被入侵（Linternaute）：DGFiP 說該網站沒有發現入侵。\n        結論：只影響原本用簡易制的企業，已經按月或按季報 CA3 的不變。",
+    "public_impact": "法國自 2027 年 1 月 1 日起取消增值稅簡易申報制。原本適用的企業會自動轉入一般制，改用 CA3 表申報：前一年營業額低於 100 萬歐元、且當年低於 110 萬歐元者按季，超過者按月。會計年度與曆年相同者，最後一份年度申報 CA12 要在 5 月 4 日前提交。另外，法國稅務網站因防範網路攻擊關閉到 1 月 4 日早上；官方表示有寬限措施，但範圍與期限尚未公布。",
+    "public_action": "① 向稅務代理確認 2026 年法國申報用的是 CA12 還是 CA3，只有前者需要轉換；② 請稅代書面告知第一份 CA3 的期間與截止日；③ 提早規劃第一季稅款的現金流；④ 停機期間有待辦申報或付款者，保留截圖與時間紀錄，網站恢復後立即補辦；⑤ 對要求重新登入稅務帳戶的郵件提高警覺。",
+    "sources": [
+      {
+        "name": "Service Public：2027/1/1 起取消增值稅簡易制（官方，12/3）",
+        "url": "https://entreprendre.service-public.gouv.fr/actualites/A19171"
+      },
+      {
+        "name": "Service Public：增值稅申報與繳納（官方，1/1 查核版，含 CA12 期限）",
+        "url": "https://www.service-public.gouv.fr/professionnels-entreprises/vosdroits/F23566"
+      },
+      {
+        "name": "法國稅務總局 DGFiP：停機公告（官方）",
+        "url": "https://www.impots.gouv.fr/"
+      },
+      {
+        "name": "Sud Radio：稅務網站關閉（1/1）",
+        "url": "https://www.sudradio.fr/economie/impots-le-site-officiel-ferme-des-contribuables-prives-de-leur-delai-de-reclamation"
+      },
+      {
+        "name": "Linternaute：法國政府網站停機整理（1/1）",
+        "url": "https://www.linternaute.com/actualite/societe/11338279-cyberattaques-site-des-impots-payfip-assemblee-la-serie-noire-continue-des-suspensions-annoncees/"
+      }
+    ],
+    "color": "#dc2626"
+  },
+  {
+    "date": "2027-01-02",
+    "type": "daily",
+    "tags": [
+      "物流"
+    ],
+    "title": "【1/1–1/2】美以恢復空襲伊朗：布蘭特原油年底收 $90.33，中東領空與荷莫茲再受阻，運費附加費要留意",
+    "summary": "戰事重啟，油價與空運航線先受影響，運費還沒有確認的變動：\n        ① 事件（APA／Reuters）：美國與以色列 1/1 起空襲伊朗，伊朗隨後還擊。\n        ② 油價（APA／Reuters）：空襲前的 12/31，布蘭特漲 7.1%，收 $90.33；2026 全年漲約 48%。之後期貨休市，WTI 在 IG 場外週末報價漲近 8%。\n        ③ 油輪禁令（Logistics Insider）：伊朗革命衛隊 1/2 起禁止油輪停靠波斯灣與阿曼灣油港。\n        ④ 海運（同上引英國海事機構 UKMTO）：荷莫茲海峽船流量比戰前少約 75%。\n        ⑤ 空運（Condé Nast Traveller）：伊朗、伊拉克、以色列領空關閉；杜拜機場 1/2 上午逾 150 班延誤。\n        ⑥ 運費：到 1/2 為止，查到的報導都沒有提到業者因這次空襲調價。\n        結論：油價漲勢是否延續，要看期貨恢復交易後的走勢。",
+    "public_impact": "美國與以色列於 1 月 1 日恢復空襲伊朗，伊朗隨後還擊，並禁止油輪停靠波斯灣與阿曼灣的油港。布蘭特原油在空襲前的 12 月 31 日收在每桶 90.33 美元，單日上漲 7.1%。伊朗、伊拉克、以色列領空關閉，杜拜機場出現大量延誤，歐亞空運需要繞行。到 1 月 2 日為止，尚未查到業者因這次空襲調整運費的消息，但燃油與戰爭險成本可能上升。",
+    "public_action": "① 向貨代確認空運貨件是否經中東轉運，並索取更新後的到貨日；② 運費報價註明有效期與燃油附加費算法；③ 庫存偏低的主力商品，可用小量空運搭配海運，分散風險；④ 以較高的運費試算第一季到岸成本，先不急著調整售價；⑤ 留意 1 月 4 日油市走勢與航空公司公告。",
+    "sources": [
+      {
+        "name": "Die Presse（APA／Reuters）：伊朗戰事推升油價（1/2）",
+        "url": "https://www.diepresse.com/41589945/iran-krieg-laesst-oelpreise-kraeftig-steigen-us-sorte-wti-legt-fast-zu"
+      },
+      {
+        "name": "Logistics Insider：美伊戰事重啟，海空運風險升高（1/2）",
+        "url": "https://www.logisticsinsider.in/us-iran-war-resumes-shipping-aviation-risks/"
+      },
+      {
+        "name": "The National：布蘭特創五年最大年漲幅（1/1）",
+        "url": "https://www.thenationalnews.com/business/energy/2027/01/01/brent-posts-biggest-annual-gain-in-five-years-as-iran-looms-over-2027/"
+      },
+      {
+        "name": "Condé Nast Traveller Middle East：中東航班異動（1/2）",
+        "url": "https://www.cntravellerme.com/story/dubai-and-middle-east-flight-disruption-the-latest-updates-as-passengers-warned-rain-could-impact-schedules"
+      }
+    ],
+    "color": "#ea580c"
+  },
+  {
+    "date": "2027-01-02",
+    "type": "daily",
+    "tags": [
+      "合規"
+    ],
+    "title": "【1/1 起】法國禁止替「超快時尚」打廣告，網紅免費推薦也算；但認定門檻還沒公布，公開諮詢到 1/15",
+    "summary": "禁令已經上路，判定誰算「超快時尚」的細則卻還是草案：\n        ① 禁令（Méditerranée 引 2026-602 號法律）：1/1 起禁止替超快時尚的商品與品牌打廣告。網紅直接或間接推薦都算，不論有沒有收錢。\n        ② 罰款（France-Antilles、La Nouvelle République）：最高 €10 萬。法律條文的官方原文未核對。\n        ③ 看兩件事（環境部法令草案）：款式數量多不多、買家有沒有誘因送修。\n        ④ 款式門檻（部令草案）：女裝、男裝、童裝等分開算。每類少於 1,000 款 拿滿分，超過 16,000 款得零分。不同顏色各算一款，尺寸不算。\n        ⑤ 平台（法令草案）：也會評估線上平台，被認定的平台要在購買時顯示提示訊息。\n        ⑥ 時程（Méditerranée）：公開諮詢 12/9 到 1/15，目前沒有官方品牌名單。\n        結論：門檻定案前，沒有人能確定哪些品牌在範圍內。",
+    "public_impact": "法國自 2027 年 1 月 1 日起禁止替「超快時尚」商品與品牌打廣告，網紅免費推薦也包含在內，媒體引述罰款最高 10 萬歐元（法律條文的官方原文未核對）。不過認定門檻仍是草案，公開諮詢到 1 月 15 日，目前沒有官方名單。草案看款式數量與維修誘因：每個類別少於 1,000 款可得滿分，超過 16,000 款得零分，不同顏色分開計算。草案也把線上平台納入評估。",
+    "public_action": "① 服飾賣家先統計女裝、男裝、童裝、嬰兒、內衣各類的款式數，顏色分開計算；② 與法國網紅合作時，準備款式數與售價資料，供對方確認；③ 需要出具聲明時，註明依據的是草案或正式版門檻；④ 門檻公布前，避免在廣告中自稱「非超快時尚」；⑤ 1 月 15 日諮詢結束後，留意法國公報的正式版本。",
+    "sources": [
+      {
+        "name": "法國環境部：超快時尚法令草案（官方諮詢文件，docx）",
+        "url": "https://www.consultations-publiques.developpement-durable.gouv.fr/IMG/docx/2026.11.10_-_projet_de_decret_relatif_aux_pratiques_de_mode_ultra_express_vclean-2.docx"
+      },
+      {
+        "name": "法國環境部：認定門檻部令草案（官方諮詢文件，docx）",
+        "url": "https://www.consultations-publiques.developpement-durable.gouv.fr/IMG/docx/2026.11.10_-_projet_d_arrete_relatif_aux_pratiques_de_mode_ultra_express_vcleanv2.docx"
+      },
+      {
+        "name": "Méditerranée：禁令上路，法令還沒公布（1/1）",
+        "url": "https://www.mediaterranee.com/0152027-mode-ultra-express-la-pub-est-interdite-aux-influenceurs-le-decret-manque.html"
+      },
+      {
+        "name": "France-Antilles：1/1 起的新規定（1/1）",
+        "url": "https://www.martinique.franceantilles.fr/actualite/economie/impots-retraites-colis-ce-qui-change-au-1er-janvier-1104793.php"
+      },
+      {
+        "name": "La Nouvelle République：2027 年新規定整理",
+        "url": "https://www.lanouvellerepublique.fr/a-la-une/insecticides-bagages-a-main-batteries-influenceurs-tout-ce-qui-va-changer-au-fil-de-l-annee-2027-1798641678"
+      }
+    ],
+    "color": "#7c3aed"
+  },
+  {
+    "date": "2027-01-02",
+    "type": "daily",
+    "tags": [
+      "總經"
+    ],
+    "title": "【12/31】英國耶誕檔零售額年增 4.8%、線上增 9%：電子與軟體增 15.9% 最強，珠寶只增 0.5%",
+    "summary": "英國買家年底有花錢，線上成長比實體店快，但數字含漲價：\n        ① 整體（Mastercard SpendingPulse 初估，11/1–12/26）：零售額年增 4.8%；線上 +9.0%，實體店 +3.5%。線上略低於原估的 9.3%。\n        ② 強項（同上）：電子與軟體 +15.9%；服飾 +5.6%，其中線上 +6.3%；線上雜貨 +17.4%。\n        ③ 弱項（同上）：珠寶 +0.5%，雜貨整體 +1.9%。\n        ④ 人流（MRI Software，1/1）：跨年夜人流年減 1.6%，商店街減 4.3%，購物中心增 2.4%。\n        ⑤ AI 購物（Omnisend，1,000 名英國人）：三分之二在過去半年用過 AI 購物；只有 15% 願意讓 AI 不經確認自動回購。\n        ⑥ 口徑：Mastercard 數字不含汽車與汽油，未扣除通膨，屬初估。\n        結論：線上比實體店強的方向明確，實際多賣多少件還不知道。",
+    "public_impact": "Mastercard 初估，英國 11 月 1 日至 12 月 26 日零售額年增 4.8%，線上增 9.0%，實體店增 3.5%。電子與軟體年增 15.9%，服飾增 5.6%，珠寶僅增 0.5%。這些數字沒有扣除通膨，屬於初估。MRI Software 統計，跨年夜商店街人流年減 4.3%。另有調查顯示，三分之二的英國受訪者半年內用過 AI 購物，但只有 15% 願意讓 AI 不經確認自動回購。",
+    "public_action": "① 用 11 月 1 日至 12 月 26 日同期間檢討英國站業績，並與線上整體年增 9% 對照；② 電子類數字含軟體，硬體賣家不宜直接套用；③ 補齊規格、相容性與到貨時間，方便買家與 AI 工具比較；④ 1 月補貨以 12 月下旬的實際銷量為基準；⑤ 等 1 月 22 日英國統計局公布 12 月扣除通膨的零售量，再調整第一季預估。",
+    "sources": [
+      {
+        "name": "365 Retail：英國耶誕檔零售增 4.8%（Mastercard 數據）",
+        "url": "https://365retail.co.uk/uk-festive-retail-sales-2026-tech-spending/"
+      },
+      {
+        "name": "RTIH：科技產品居英國耶誕消費之首（12/31，Mastercard 數據）",
+        "url": "https://retailtechinnovationhub.com/home/2026/12/31/technology-tops-uks-christmas-and-boxing-day-list-as-festive-spending-rises-mastercard"
+      },
+      {
+        "name": "365 Retail：英國跨年夜人流減 1.6%（MRI Software 數據）",
+        "url": "https://365retail.co.uk/uk-new-years-eve-footfall-2026/"
+      },
+      {
+        "name": "RTIH：英國 AI 購物調查（12/31，Omnisend 數據）",
+        "url": "https://retailtechinnovationhub.com/home/2026/12/31/ai-shopping-agents-land-in-the-uk-but-challenges-remain-for-retailers-omnisend-research"
+      }
+    ],
+    "color": "#0891b2"
+  },
+  {
     "date": "2026-12-31",
     "type": "daily",
     "tags": [
